@@ -41,11 +41,11 @@ const WhyUs = () => {
   );
 
   return (
-    <div className="my-24">
+    <div className="my-6">
       <div className="flex flex-col justify-center items-center gap-8 p-12 lg:px-56 lg:py-24">
         {/* title */}
         <div className="text-4xl lg:text-5xl font-bold text-center">
-          Why Choose Nooks of Eden?
+          Why Nooks of Eden?
         </div>
         {/* description */}
         <div className="text-center text-lg lg:w-2/3">
@@ -55,8 +55,8 @@ const WhyUs = () => {
         <Carousel
           plugins={[plugin.current]}
           className="w-full mt-12"
-          onMouseEnter={plugin.current.play}
-          onMouseLeave={plugin.current.stop}
+          onMouseEnter={() => plugin.current.play()}
+          onMouseLeave={() => plugin.current.stop()}
         >
           <CarouselContent>
             {reasons.map((reason, index) => (

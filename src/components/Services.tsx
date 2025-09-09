@@ -62,9 +62,9 @@ const Services = () => {
         </div>
         {/* cards */}
         <div>
-          <div className="w-full sticky">
+          <div className="w-full">
             {/* card 1 */}
-            <div className="rounded-xl shadow-md bg-[#f8f8f8] flex flex-col gap-2 p-6 mb-10 sticky top-0 z-0" id="spaces">
+            <div className="rounded-xl shadow-md bg-[#f8f8f8] flex flex-col gap-2 p-6 mb-10 sticky top-0" id="spaces">
               <div className="p-5 bg-[#f1f1ec] w-fit rounded-lg text-green-900 text-xl">
                 <FaCouch />
               </div>
@@ -118,7 +118,7 @@ const Services = () => {
               </div>
             </div>
             {/* card 2 */}
-            <div className="rounded-xl shadow-md bg-[#f8f8f8] flex flex-col gap-2 p-6 mb-10 z-10" id="meetings">
+            <div className="rounded-xl shadow-md bg-[#f8f8f8] flex flex-col gap-2 p-6 mb-10 sticky top-16" id="meetings">
               <div className="p-5 bg-[#f1f1ec] w-fit rounded-lg text-green-900 text-xl">
                 <FaUsers />
               </div>
@@ -173,7 +173,7 @@ const Services = () => {
               </div>
             </div>
             {/* card 3 */}
-            <div className="rounded-xl shadow-md bg-[#f8f8f8] flex flex-col gap-2 p-6 mb-10 z-20" id="games">
+            <div className="rounded-xl shadow-md bg-[#f8f8f8] flex flex-col gap-2 p-6 mb-10 sticky top-32" id="games">
               <div className="p-5 bg-[#f1f1ec] w-fit rounded-lg text-green-900 text-xl">
                 <IoGameController />
               </div>
@@ -227,7 +227,7 @@ const Services = () => {
               </div>
             </div>
             {/* card 4 */}
-            <div className="rounded-xl shadow-md bg-[#f8f8f8] flex flex-col gap-2 p-6 mb-10 z-30" id="coaching">
+            <div className="rounded-xl shadow-md bg-[#f8f8f8] flex flex-col gap-2 p-6 mb-10 sticky top-48" id="coaching">
               <div className="p-5 bg-[#f1f1ec] w-fit rounded-lg text-green-900 text-xl">
                 <FaBrain />
               </div>
@@ -281,7 +281,7 @@ const Services = () => {
               </div>
             </div>
             {/* card 5 */}
-            <div className="rounded-xl shadow-md bg-[#f8f8f8] flex flex-col gap-2 p-6 mb-10 z-40" id="nursing">
+            <div className="rounded-xl shadow-md bg-[#f8f8f8] flex flex-col gap-2 p-6 mb-10 sticky top-64" id="nursing">
               <div className="p-5 bg-[#f1f1ec] w-fit rounded-lg text-green-900 text-xl">
                 <FaBaby />
               </div>
