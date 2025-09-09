@@ -17,11 +17,6 @@ const config: Config = {
         lg: "1024px",
         xl: "1280px",
     },
-    fontFamily:{
-      primary : "var(--font-montserrat)",
-      secondary : "var(--font-felipa)",
-    },
-    
     extend: { 
         colors: {
             primary: "#F4EBD1",

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Script from "next/script";
-import { Montserrat, Felipa} from "next/font/google";
+import { Montserrat} from "next/font/google";
 import "./globals.css";
 import FloatingNav from "@/components/FloatingNav";
 import Footer from "@/components/Footer";
@@ -9,12 +9,6 @@ import Header from "@/components/Header";
 const montserrat = Montserrat({
   variable: "--font-montserrat",
   subsets: ["latin"],
-});
-
-const felipa = Felipa({
-  variable: "--font-felipa",
-  subsets: ["latin"],
-  weight: ["400"],
 });
 
 export const metadata: Metadata = {
@@ -63,7 +57,7 @@ export default function RootLayout({
         {/* End Google Analytics */}
       </head>
       <body
-        className={`${montserrat.variable} ${felipa.variable} antialiased`}
+        className={`${montserrat.variable} antialiased`}
       >
         {/* Google Tag Manager (noscript) */}
         <noscript><iframe src={`https://www.googletagmanager.com/ns.html?id=${process.env.NEXT_PUBLIC_GTM_ID}`}
