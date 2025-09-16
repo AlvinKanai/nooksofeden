@@ -347,7 +347,7 @@ const Services = () => {
                 <FaArrowRight />
               </button>
               <button className='text-green-900 px-6 py-3 rounded-full flex gap-2 items-center bg-green-100 hover:gap-3 transition-all duration-300 ease-in-out'>
-                Our Services
+                Our Nooks
                 <FaArrowRight />
               </button>
             </div>

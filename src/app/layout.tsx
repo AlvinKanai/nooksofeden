@@ -57,7 +57,7 @@ export default function RootLayout({
         {/* End Google Analytics */}
       </head>
       <body
-        className={`${montserrat.variable} antialiased`}
+        className={`${montserrat.variable} antialiased `}
       >
         {/* Google Tag Manager (noscript) */}
         <noscript><iframe src={`https://www.googletagmanager.com/ns.html?id=${process.env.NEXT_PUBLIC_GTM_ID}`}
