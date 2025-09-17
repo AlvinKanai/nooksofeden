@@ -26,11 +26,11 @@ export default function Footer() {
   }, []);
 
   return (
-    <footer id="site-footer" className="relative mt-4 h-[30vh]">
+    <footer id="site-footer" className="relative mt-4  w-full ">
       <div
         ref={revealRef}
         className={[
-          "mx-auto max-w-4xl px-4 py-6",
+          "mx-auto max-w-6xl px-4 py-6 ",
           "opacity-0 translate-y-6 transition-all duration-500",
           revealed ? "opacity-100 translate-y-0" : "",
         ].join(" ")}
