@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Script from "next/script";
-import { Montserrat} from "next/font/google";
+import { Montserrat } from "next/font/google";
 import "./globals.css";
 import FloatingNav from "@/components/FloatingNav";
 import Footer from "@/components/Footer";
@@ -14,8 +14,50 @@ const montserrat = Montserrat({
 
 export const metadata: Metadata = {
   title: "Nooks of Eden",
-  description: "Nooks of Eden are serene sanctuaries for the soul designed to help you step away from life’s demands and embrace solitude and stillness.",
-  keywords: ["serene sanctuaries nairobi", "retreat centers in nairobi", "wellness center kilimani", "personal retreat spaces kenya", "mindfulness and meditation nairobi", "quiet co-working spaces kilimani", "therapy session rooms nairobi", "private reflection nooks", "small group meeting venues nairobi", "book club spaces kilimani", "rest spaces for caregivers nairobi", "nursing mothers rooms kenya", "urban sanctuary nairobi", "holistic wellness spaces", "creative collaboration spots", "guided self-discovery venues", "nooks of eden", "eden wellness", "solitude spaces nairobi", "inner peace retreats kenya", "retreat centers in kilimani", "co-working spaces in kilimani", "co-working spaces in nairobi", "nooks of eden kilimani", "nooks of eden nairobi", "places to reflect in nairobi", "wellness center nairobi", "mindfulness kenya", "meditation space nairobi", "quiet places nairobi", "personal retreat kenya", "quiet co-working nairobi", "creative space kilimani", "kilimani wellness", "nairobi retreat", "serenity", "stillness", "reflection", "creativity", "quiet rest"],
+  description:
+    "Nooks of Eden are serene sanctuaries for the soul designed to help you step away from life’s demands and embrace solitude and stillness.",
+  keywords: [
+    "serene sanctuaries nairobi",
+    "retreat centers in nairobi",
+    "wellness center kilimani",
+    "personal retreat spaces kenya",
+    "mindfulness and meditation nairobi",
+    "quiet co-working spaces kilimani",
+    "therapy session rooms nairobi",
+    "private reflection nooks",
+    "small group meeting venues nairobi",
+    "book club spaces kilimani",
+    "rest spaces for caregivers nairobi",
+    "nursing mothers rooms kenya",
+    "urban sanctuary nairobi",
+    "holistic wellness spaces",
+    "creative collaboration spots",
+    "guided self-discovery venues",
+    "nooks of eden",
+    "eden wellness",
+    "solitude spaces nairobi",
+    "inner peace retreats kenya",
+    "retreat centers in kilimani",
+    "co-working spaces in kilimani",
+    "co-working spaces in nairobi",
+    "nooks of eden kilimani",
+    "nooks of eden nairobi",
+    "places to reflect in nairobi",
+    "wellness center nairobi",
+    "mindfulness kenya",
+    "meditation space nairobi",
+    "quiet places nairobi",
+    "personal retreat kenya",
+    "quiet co-working nairobi",
+    "creative space kilimani",
+    "kilimani wellness",
+    "nairobi retreat",
+    "serenity",
+    "stillness",
+    "reflection",
+    "creativity",
+    "quiet rest",
+  ],
 };
 
 export default function RootLayout({
@@ -57,18 +99,28 @@ export default function RootLayout({
         />
         {/* End Google Analytics */}
       </head>
-      <body
-        className={`${montserrat.variable} antialiased `}
-      >
+      <body className={`${montserrat.variable} antialiased `}>
         {/* Google Tag Manager (noscript) */}
-        <noscript><iframe src={`https://www.googletagmanager.com/ns.html?id=${process.env.NEXT_PUBLIC_GTM_ID}`}
-            height="0" width="0" style={{display: 'none', visibility: 'hidden'}}></iframe></noscript>
+        <noscript>
+          <iframe
+            src={`https://www.googletagmanager.com/ns.html?id=${process.env.NEXT_PUBLIC_GTM_ID}`}
+            height="0"
+            width="0"
+            style={{ display: "none", visibility: "hidden" }}
+          ></iframe>
+        </noscript>
         {/* End Google Tag Manager (noscript) */}
         <Header />
         {children}
-        <FloatingFooterNav/>
-         <div id="footer-sentry" aria-hidden />
-        <Footer/>
+       <div 
+          id="footer-sentry" 
+          className="h-px w-full relative -mb-px" 
+          style={{ top: '-200px' }}
+          aria-hidden="true" 
+        />
+        
+        <Footer />
+        <FloatingFooterNav />
       </body>
     </html>
   );

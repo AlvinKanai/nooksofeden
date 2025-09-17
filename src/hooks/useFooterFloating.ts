@@ -1,19 +1,55 @@
-// hooks/useFooterFloating.ts
+"use client";
 import { useEffect, useState } from "react";
 
-export function useFloatingById(targetId: string, rootMargin = "0px 0px -95% 0px") {
-  const [active, setActive] = useState(false);
+export function useFloatingById(sentryId: string, rootMargin: string = "0px") {
+  const [show, setShow] = useState(false);
+  const [isFooterVisible, setIsFooterVisible] = useState(false);
+  const [hasScrolled, setHasScrolled] = useState(false);
 
   useEffect(() => {
-    const el = document.getElementById(targetId);
-    if (!el) return; // this element always exists now
-    const io = new IntersectionObserver(
-      ([e]) => setActive(e.isIntersecting),
-      { root: null, rootMargin, threshold: 0 }
-    );
-    io.observe(el);
-    return () => io.disconnect();
-  }, [targetId, rootMargin]);
+    const sentry = document.getElementById(sentryId);
+    if (!sentry) {
+      console.warn(`Footer sentry element with id "${sentryId}" not found`);
+      return;
+    }
 
-  return active;
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        setIsFooterVisible(entry.isIntersecting);
+      },
+      {
+        root: null,
+        rootMargin: "100px 0px 0px 0px", 
+        threshold: 0,
+      }
+    );
+
+    let ticking = false;
+    const handleScroll = () => {
+      if (!ticking) {
+        requestAnimationFrame(() => {
+          const scrollY = window.scrollY;
+          setHasScrolled(scrollY > 150); 
+          ticking = false;
+        });
+        ticking = true;
+      }
+    };
+
+    observer.observe(sentry);
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    
+    handleScroll();
+
+    return () => {
+      observer.unobserve(sentry);
+      window.removeEventListener('scroll', handleScroll);
+    };
+  }, [sentryId]);
+
+  useEffect(() => {
+    setShow(hasScrolled && !isFooterVisible);
+  }, [hasScrolled, isFooterVisible]);
+
+  return show;
 }
