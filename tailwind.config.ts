@@ -22,7 +22,9 @@ const config: Config = {
             primary: "#F4EBD1",
             secondary: "#BA6D4E",
             accent: "#2D553D",
-            border: "#D7D7D7"
+            border: "#D7D7D7",
+            // make the text dark
+            text:"#"
         },
         boxShadow: {
             "custom": "0 4px 54px 10px rgba(18, 19, 21, 0.06)",
