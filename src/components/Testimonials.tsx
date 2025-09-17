@@ -51,7 +51,7 @@ const Testimonials = () => {
   };
   return (
     <section className="my-6 bg-[#ecebe4] w-full">
-      <div className="flex flex-col justify-center items-center gap-4 p-12 lg:px-56 lg:py-36">
+      <div className="flex flex-col justify-center items-center gap-4 p-6 lg:px-56 lg:py-36">
         <h1 className="text-center text-3xl font-bold capitalize  lg:text-4xl">
           Trusted by our clients
         </h1>
@@ -60,7 +60,7 @@ const Testimonials = () => {
           Our commitment to excellence has earned us the trust and satisfaction of our valued clients. Here's what they have to say about their experiences with us.
         </div>
         <div
-          className="gap-8 flex flex-col items-center"
+          className="gap-8 flex flex-col items-center w-full"
           onMouseEnter={handleMouseEnter}
         >
           <Carousel
@@ -96,8 +96,8 @@ const Testimonials = () => {
             </CarouselContent>
           </Carousel>
           {/* counter */}
-          <div className="mt-4 border-2 border-gray-50 rounded-xl w-2/5 md:w-4/5 lg:w-full">
-            <div className="px-10 lg:px-24 py-16 gap-6 lg:gap-24 flex flex-col md:flex-row justify-center items-center rounded-xl bg-[#f6f4ed]">
+          <div className="mt-4 border-2 border-gray-50 rounded-xl w-full md:w-4/5 lg:w-full">
+            <div className="px-4 lg:px-24 py-16 gap-6 lg:gap-24 flex flex-wrap md:flex-row justify-center items-center rounded-xl bg-[#f6f4ed]">
               {/* 1 */}
               <div className="flex flex-col items-center justify-center text-center gap-2">
                 <h2 className="text-4xl font-bold text-gray-800">

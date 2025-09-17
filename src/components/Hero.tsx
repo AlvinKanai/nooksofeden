@@ -38,7 +38,7 @@ const people = [
 
 const Hero = () => {
   return (
-    <div className='mx-12 lg:mx-36'>
+    <div className='mx-12 lg:mx-36  sm:py-20 container max-w-6xl px-4'>
       <div className="rounded-4xl flex flex-col lg:flex-row justify-between items-start lg:items-center lg:gap-24 gap-10 p-10 lg:p-28 bg-[#f5f5f1] w-full">
 
         {/* content */}

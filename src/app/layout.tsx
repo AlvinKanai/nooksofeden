@@ -5,6 +5,7 @@ import "./globals.css";
 import FloatingNav from "@/components/FloatingNav";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
+import FloatingFooterNav from "@/components/FloatingFooterNav";
 
 const montserrat = Montserrat({
   variable: "--font-montserrat",
@@ -65,7 +66,8 @@ export default function RootLayout({
         {/* End Google Tag Manager (noscript) */}
         <Header />
         {children}
-        <FloatingNav/>
+        <FloatingFooterNav/>
+         <div id="footer-sentry" aria-hidden />
         <Footer/>
       </body>
     </html>
