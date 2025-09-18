@@ -7,11 +7,12 @@ import {
 import { Card, CardContent } from "@/components/ui/card"
 import Autoplay from "embla-carousel-autoplay"
 import Image from "next/image"
-import { FaCouch, FaBaby, FaUsers, FaBrain } from "react-icons/fa";
-import { IoGameController } from "react-icons/io5";
-import { FaArrowRight } from 'react-icons/fa'
-import TagsCarousel from "./TagsCarousel";
 import {FaStar} from "react-icons/fa"
+import {
+  Avatar,
+  AvatarFallback,
+  AvatarImage,
+} from "@/components/ui/avatar"
 
 const images1 = [
   {
@@ -114,7 +115,13 @@ const Nooks = () => {
                           “Every detail from concept to execution was flawless. The space feels both elevated and deeply personal.”
                         </div>
                         <div className="flex gap-44">
-                          <div>Avatar</div>
+                          <Avatar className="rounded-lg">
+                            <AvatarImage
+                              src="https://github.com/evilrabbit.png"
+                              alt="@evilrabbit"
+                            />
+                            <AvatarFallback>ER</AvatarFallback>
+                          </Avatar> 
                           <div>~ Sarah K</div>
                         </div>
                         <div className="flex gap-2">
@@ -168,10 +175,10 @@ const Nooks = () => {
                   {/* content */}
                   <div className="flex flex-col gap-2 p-4 lg:w-1/2">
                     <div className="text-lg lg:text-2xl font-semibold">
-                      Mwanga(Light)
+                      Amani (Peace)
                     </div>
                     <div className="lg:text-lg text-md">
-                      A bright and uplifting nook that sparks creativity and clarity. Perfect for journaling, planning, or reflection, Mwanga inspires fresh ideas and mindful moments.
+                      A soothing sanctuary that embodies calm. Amani offers a restful space for quiet work, relaxation, or peaceful concentration.
                     </div>
                     {/* testimonial */}
                     <div className="mt-4 p-4 rounded-lg border-2 border-gray-300 bg-[#f3f3f1]">
@@ -234,10 +241,10 @@ const Nooks = () => {
                   {/* content */}
                   <div className="flex flex-col gap-2 p-4 lg:w-1/2">
                     <div className="text-lg lg:text-2xl font-semibold">
-                      Mwanga(Light)
+                      Imani (Faith)
                     </div>
                     <div className="lg:text-lg text-md">
-                      A bright and uplifting nook that sparks creativity and clarity. Perfect for journaling, planning, or reflection, Mwanga inspires fresh ideas and mindful moments.
+                      A nurturing nook that grounds and reassures. Ideal for reflection, self-discovery, or mindful planning, Imani encourages openness and inner balance.
                     </div>
                     {/* testimonial */}
                     <div className="mt-4 p-4 rounded-lg border-2 border-gray-300 bg-[#f3f3f1]">
@@ -300,10 +307,10 @@ const Nooks = () => {
                   {/* content */}
                   <div className="flex flex-col gap-2 p-4 lg:w-1/2">
                     <div className="text-lg lg:text-2xl font-semibold">
-                      Mwanga(Light)
+                      Baraka (Blessing)
                     </div>
                     <div className="lg:text-lg text-md">
-                      A bright and uplifting nook that sparks creativity and clarity. Perfect for journaling, planning, or reflection, Mwanga inspires fresh ideas and mindful moments.
+                      A bold yet serene space with a masculine touch. Designed for focus and strength, Baraka is perfect for deep work, strategic planning, or creative exploration.
                     </div>
                     {/* testimonial */}
                     <div className="mt-4 p-4 rounded-lg border-2 border-gray-300 bg-[#f3f3f1]">
@@ -366,10 +373,10 @@ const Nooks = () => {
                   {/* content */}
                   <div className="flex flex-col gap-2 p-4 lg:w-1/2">
                     <div className="text-lg lg:text-2xl font-semibold">
-                      Mwanga(Light)
+                      Shangwe (Joy)
                     </div>
                     <div className="lg:text-lg text-md">
-                      A bright and uplifting nook that sparks creativity and clarity. Perfect for journaling, planning, or reflection, Mwanga inspires fresh ideas and mindful moments.
+                      A restorative nook designed for rest and renewal. While it can support work and journaling, Shangwe is especially suited for quiet pauses, relaxation, and joyful unwinding.
                     </div>
                     {/* testimonial */}
                     <div className="mt-4 p-4 rounded-lg border-2 border-gray-300 bg-[#f3f3f1]">
@@ -432,10 +439,10 @@ const Nooks = () => {
                   {/* content */}
                   <div className="flex flex-col gap-2 p-4 lg:w-1/2">
                     <div className="text-lg lg:text-2xl font-semibold">
-                      Mwanga(Light)
+                      Tumaini (Hope)
                     </div>
                     <div className="lg:text-lg text-md">
-                      A bright and uplifting nook that sparks creativity and clarity. Perfect for journaling, planning, or reflection, Mwanga inspires fresh ideas and mindful moments.
+                      A dedicated space for personal therapy sessions and coaching. Tumaini’s supportive ambience encourages safe, open, and transformative conversations.
                     </div>
                     {/* testimonial */}
                     <div className="mt-4 p-4 rounded-lg border-2 border-gray-300 bg-[#f3f3f1]">
