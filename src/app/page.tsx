@@ -16,6 +16,8 @@ export default function Home() {
       <Testimonials />
       <Nooks />
       <Faqs />
+      {/* <Rates /> */}
+      <Team />
       {/* <Team /> */}
     </div>
   );
