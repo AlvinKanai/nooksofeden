@@ -136,6 +136,7 @@ const Nooks = () => {
                   </div>
                 </div>
               </div>
+              
             </div>
             {/* card 2 */}
             <div className="rounded-xl shadow-md bg-[#ecebe4] border-2 border-gray-400 gap-2 p-6 mb-10 lg:mx-64 sticky top-0" id="spaces">
@@ -469,6 +470,53 @@ const Nooks = () => {
             </div>
           </div>
         </div>
+         <div className="mt-6 flex items-center gap-4">
+                <a
+                  className="inline-flex items-center gap-3 bg-[#123824] text-white px-6 py-3 rounded-full shadow-md text-sm md:text-base"
+                  href="#"
+                >
+                  Contact Us
+                  <svg
+                    width="12"
+                    height="12"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M5 12h14M13 5l7 7-7 7"
+                      stroke="currentColor"
+                      strokeWidth="1.5"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                    />
+                  </svg>
+                </a>
+
+                <a
+                  className="inline-flex items-center gap-3 bg-[#edf6d8] text-[#2b422f] px-6 py-3 rounded-full text-sm md:text-base"
+                  href="#"
+                >
+                  Our Services
+                  <svg
+                    width="12"
+                    height="12"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M5 12h14M13 5l7 7-7 7"
+                      stroke="currentColor"
+                      strokeWidth="1.5"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                    />
+                  </svg>
+                </a>
+
+                <div className="flex-1 border-t border-white/60 ml-6" />
+              </div>
       </div>
     </div>
   )
