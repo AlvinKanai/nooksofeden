@@ -14,6 +14,7 @@ import {
   AvatarImage,
 } from "@/components/ui/avatar"
 
+
 const images1 = [
   {
     id: 1,
@@ -66,14 +67,14 @@ const Nooks = () => {
         <div>
           <div className="w-full">
             {/* card 1 */}
-            <div className="rounded-xl shadow-md bg-[#ecebe4] border-2 border-gray-400 gap-2 p-6 mb-10 lg:mx-64 sticky top-0" id="spaces">
+            <div className="rounded-xl shadow-sm bg-[#ecebe4] border-2 border-gray-300 gap-2 p-6 mb-10 lg:mx-64 sticky top-0" id="spaces">
               <div className="flex flex-col gap-2">
                 {/* divider */}
                 <div className="p-2 w-full flex justify-between items-center">
                   <div className="w-4/5 h-0.5 bg-gray-200"></div>
                   <div className="flex gap-2"> 
-                    <div className="w-6 h-6 rounded-full bg-gray-300 "></div>
-                    <div className="w-6 h-6 rounded-full bg-gray-300 "></div>
+                    <div className="w-6 h-6 rounded-full bg-gray-200 "></div>
+                    <div className="w-6 h-6 rounded-full bg-gray-200 "></div>
                   </div>
                 </div>
                 {/* carousel & content */}
@@ -109,13 +110,13 @@ const Nooks = () => {
                       A bright and uplifting nook that sparks creativity and clarity. Perfect for journaling, planning, or reflection, Mwanga inspires fresh ideas and mindful moments.
                     </div>
                     {/* testimonial */}
-                    <div className="mt-4 p-4 rounded-lg border-2 border-gray-300 bg-[#f3f3f1]">
-                      <div className="flex flex-col gap-2">
+                    <div className="mt-4 p-4 rounded-lg border-2 border-gray-200 bg-[#f3f3f1]">
+                      <div className="flex flex-col gap-4">
                         <div>
                           “Every detail from concept to execution was flawless. The space feels both elevated and deeply personal.”
                         </div>
-                        <div className="flex gap-44">
-                          <Avatar className="rounded-lg">
+                        <div className="flex gap-4">
+                          <Avatar className="rounded-full">
                             <AvatarImage
                               src="https://github.com/evilrabbit.png"
                               alt="@evilrabbit"
@@ -124,7 +125,7 @@ const Nooks = () => {
                           </Avatar> 
                           <div>~ Sarah K</div>
                         </div>
-                        <div className="flex gap-2">
+                        <div className="flex gap-2 text-green-900">
                           <FaStar />
                           <FaStar />
                           <FaStar />
@@ -138,14 +139,14 @@ const Nooks = () => {
               </div>
             </div>
             {/* card 2 */}
-            <div className="rounded-xl shadow-md bg-[#ecebe4] border-2 border-gray-400 gap-2 p-6 mb-10 lg:mx-64 sticky top-0" id="spaces">
+            <div className="rounded-xl shadow-sm bg-[#ecebe4] border-2 border-gray-300 gap-2 p-6 mb-10 lg:mx-64 sticky top-0" id="spaces">
               <div className="flex flex-col gap-2">
                 {/* divider */}
                 <div className="p-2 w-full flex justify-between items-center">
                   <div className="w-4/5 h-0.5 bg-gray-200"></div>
                   <div className="flex gap-2"> 
-                    <div className="w-6 h-6 rounded-full bg-gray-300 "></div>
-                    <div className="w-6 h-6 rounded-full bg-gray-300 "></div>
+                    <div className="w-6 h-6 rounded-full bg-gray-200 "></div>
+                    <div className="w-6 h-6 rounded-full bg-gray-200 "></div>
                   </div>
                 </div>
                 {/* carousel & content */}
@@ -181,16 +182,22 @@ const Nooks = () => {
                       A soothing sanctuary that embodies calm. Amani offers a restful space for quiet work, relaxation, or peaceful concentration.
                     </div>
                     {/* testimonial */}
-                    <div className="mt-4 p-4 rounded-lg border-2 border-gray-300 bg-[#f3f3f1]">
-                      <div className="flex flex-col gap-2">
+                    <div className="mt-4 p-4 rounded-lg border-2 border-gray-200 bg-[#f3f3f1]">
+                      <div className="flex flex-col gap-4">
                         <div>
                           “Every detail from concept to execution was flawless. The space feels both elevated and deeply personal.”
                         </div>
-                        <div className="flex gap-44">
-                          <div>Avatar</div>
+                        <div className="flex gap-4">
+                          <Avatar className="rounded-full">
+                            <AvatarImage
+                              src="https://github.com/evilrabbit.png"
+                              alt="@evilrabbit"
+                            />
+                            <AvatarFallback>ER</AvatarFallback>
+                          </Avatar> 
                           <div>~ Sarah K</div>
                         </div>
-                        <div className="flex gap-2">
+                        <div className="flex gap-2 text-green-900">
                           <FaStar />
                           <FaStar />
                           <FaStar />
@@ -204,14 +211,14 @@ const Nooks = () => {
               </div>
             </div>
             {/* card 3 */}
-            <div className="rounded-xl shadow-md bg-[#ecebe4] border-2 border-gray-400 gap-2 p-6 mb-10 lg:mx-64 sticky top-0" id="spaces">
+            <div className="rounded-xl shadow-sm bg-[#ecebe4] border-2 border-gray-300 gap-2 p-6 mb-10 lg:mx-64 sticky top-0" id="spaces">
               <div className="flex flex-col gap-2">
                 {/* divider */}
                 <div className="p-2 w-full flex justify-between items-center">
                   <div className="w-4/5 h-0.5 bg-gray-200"></div>
                   <div className="flex gap-2"> 
-                    <div className="w-6 h-6 rounded-full bg-gray-300 "></div>
-                    <div className="w-6 h-6 rounded-full bg-gray-300 "></div>
+                    <div className="w-6 h-6 rounded-full bg-gray-200 "></div>
+                    <div className="w-6 h-6 rounded-full bg-gray-200 "></div>
                   </div>
                 </div>
                 {/* carousel & content */}
@@ -247,16 +254,22 @@ const Nooks = () => {
                       A nurturing nook that grounds and reassures. Ideal for reflection, self-discovery, or mindful planning, Imani encourages openness and inner balance.
                     </div>
                     {/* testimonial */}
-                    <div className="mt-4 p-4 rounded-lg border-2 border-gray-300 bg-[#f3f3f1]">
-                      <div className="flex flex-col gap-2">
+                    <div className="mt-4 p-4 rounded-lg border-2 border-gray-200 bg-[#f3f3f1]">
+                      <div className="flex flex-col gap-4">
                         <div>
                           “Every detail from concept to execution was flawless. The space feels both elevated and deeply personal.”
                         </div>
-                        <div className="flex gap-44">
-                          <div>Avatar</div>
+                        <div className="flex gap-4">
+                          <Avatar className="rounded-full">
+                            <AvatarImage
+                              src="https://github.com/evilrabbit.png"
+                              alt="@evilrabbit"
+                            />
+                            <AvatarFallback>ER</AvatarFallback>
+                          </Avatar> 
                           <div>~ Sarah K</div>
                         </div>
-                        <div className="flex gap-2">
+                        <div className="flex gap-2 text-green-900">
                           <FaStar />
                           <FaStar />
                           <FaStar />
@@ -270,14 +283,14 @@ const Nooks = () => {
               </div>
             </div>
             {/* card 4 */}
-            <div className="rounded-xl shadow-md bg-[#ecebe4] border-2 border-gray-400 gap-2 p-6 mb-10 lg:mx-64 sticky top-0" id="spaces">
+            <div className="rounded-xl shadow-sm bg-[#ecebe4] border-2 border-gray-300 gap-2 p-6 mb-10 lg:mx-64 sticky top-0" id="spaces">
               <div className="flex flex-col gap-2">
                 {/* divider */}
                 <div className="p-2 w-full flex justify-between items-center">
                   <div className="w-4/5 h-0.5 bg-gray-200"></div>
                   <div className="flex gap-2"> 
-                    <div className="w-6 h-6 rounded-full bg-gray-300 "></div>
-                    <div className="w-6 h-6 rounded-full bg-gray-300 "></div>
+                    <div className="w-6 h-6 rounded-full bg-gray-200 "></div>
+                    <div className="w-6 h-6 rounded-full bg-gray-200 "></div>
                   </div>
                 </div>
                 {/* carousel & content */}
@@ -313,16 +326,22 @@ const Nooks = () => {
                       A bold yet serene space with a masculine touch. Designed for focus and strength, Baraka is perfect for deep work, strategic planning, or creative exploration.
                     </div>
                     {/* testimonial */}
-                    <div className="mt-4 p-4 rounded-lg border-2 border-gray-300 bg-[#f3f3f1]">
-                      <div className="flex flex-col gap-2">
+                    <div className="mt-4 p-4 rounded-lg border-2 border-gray-200 bg-[#f3f3f1]">
+                      <div className="flex flex-col gap-4">
                         <div>
                           “Every detail from concept to execution was flawless. The space feels both elevated and deeply personal.”
                         </div>
-                        <div className="flex gap-44">
-                          <div>Avatar</div>
+                        <div className="flex gap-4">
+                          <Avatar className="rounded-full">
+                            <AvatarImage
+                              src="https://github.com/evilrabbit.png"
+                              alt="@evilrabbit"
+                            />
+                            <AvatarFallback>ER</AvatarFallback>
+                          </Avatar> 
                           <div>~ Sarah K</div>
                         </div>
-                        <div className="flex gap-2">
+                        <div className="flex gap-2 text-green-900">
                           <FaStar />
                           <FaStar />
                           <FaStar />
@@ -336,14 +355,14 @@ const Nooks = () => {
               </div>
             </div>
             {/* card 5 */}
-            <div className="rounded-xl shadow-md bg-[#ecebe4] border-2 border-gray-400 gap-2 p-6 mb-10 lg:mx-64 sticky top-0" id="spaces">
+            <div className="rounded-xl shadow-sm bg-[#ecebe4] border-2 border-gray-300 gap-2 p-6 mb-10 lg:mx-64 sticky top-0" id="spaces">
               <div className="flex flex-col gap-2">
                 {/* divider */}
                 <div className="p-2 w-full flex justify-between items-center">
                   <div className="w-4/5 h-0.5 bg-gray-200"></div>
                   <div className="flex gap-2"> 
-                    <div className="w-6 h-6 rounded-full bg-gray-300 "></div>
-                    <div className="w-6 h-6 rounded-full bg-gray-300 "></div>
+                    <div className="w-6 h-6 rounded-full bg-gray-200 "></div>
+                    <div className="w-6 h-6 rounded-full bg-gray-200 "></div>
                   </div>
                 </div>
                 {/* carousel & content */}
@@ -379,16 +398,22 @@ const Nooks = () => {
                       A restorative nook designed for rest and renewal. While it can support work and journaling, Shangwe is especially suited for quiet pauses, relaxation, and joyful unwinding.
                     </div>
                     {/* testimonial */}
-                    <div className="mt-4 p-4 rounded-lg border-2 border-gray-300 bg-[#f3f3f1]">
-                      <div className="flex flex-col gap-2">
+                    <div className="mt-4 p-4 rounded-lg border-2 border-gray-200 bg-[#f3f3f1]">
+                      <div className="flex flex-col gap-4">
                         <div>
                           “Every detail from concept to execution was flawless. The space feels both elevated and deeply personal.”
                         </div>
-                        <div className="flex gap-44">
-                          <div>Avatar</div>
+                        <div className="flex gap-4">
+                          <Avatar className="rounded-full">
+                            <AvatarImage
+                              src="https://github.com/evilrabbit.png"
+                              alt="@evilrabbit"
+                            />
+                            <AvatarFallback>ER</AvatarFallback>
+                          </Avatar> 
                           <div>~ Sarah K</div>
                         </div>
-                        <div className="flex gap-2">
+                        <div className="flex gap-2 text-green-900">
                           <FaStar />
                           <FaStar />
                           <FaStar />
@@ -402,14 +427,14 @@ const Nooks = () => {
               </div>
             </div>
             {/* card 6 */}
-            <div className="rounded-xl shadow-md bg-[#ecebe4] border-2 border-gray-400 gap-2 p-6 mb-10 lg:mx-64 sticky top-0" id="spaces">
+            <div className="rounded-xl shadow-sm bg-[#ecebe4] border-2 border-gray-300 gap-2 p-6 mb-10 lg:mx-64 sticky top-0" id="spaces">
               <div className="flex flex-col gap-2">
                 {/* divider */}
                 <div className="p-2 w-full flex justify-between items-center">
                   <div className="w-4/5 h-0.5 bg-gray-200"></div>
                   <div className="flex gap-2"> 
-                    <div className="w-6 h-6 rounded-full bg-gray-300 "></div>
-                    <div className="w-6 h-6 rounded-full bg-gray-300 "></div>
+                    <div className="w-6 h-6 rounded-full bg-gray-200 "></div>
+                    <div className="w-6 h-6 rounded-full bg-gray-200 "></div>
                   </div>
                 </div>
                 {/* carousel & content */}
@@ -445,16 +470,22 @@ const Nooks = () => {
                       A dedicated space for personal therapy sessions and coaching. Tumaini’s supportive ambience encourages safe, open, and transformative conversations.
                     </div>
                     {/* testimonial */}
-                    <div className="mt-4 p-4 rounded-lg border-2 border-gray-300 bg-[#f3f3f1]">
-                      <div className="flex flex-col gap-2">
+                    <div className="mt-4 p-4 rounded-lg border-2 border-gray-200 bg-[#f3f3f1]">
+                      <div className="flex flex-col gap-4 m-2">
                         <div>
                           “Every detail from concept to execution was flawless. The space feels both elevated and deeply personal.”
                         </div>
-                        <div className="flex gap-44">
-                          <div>Avatar</div>
+                        <div className="flex gap-4">
+                          <Avatar className="rounded-full">
+                            <AvatarImage
+                              src="https://github.com/evilrabbit.png"
+                              alt="@evilrabbit"
+                            />
+                            <AvatarFallback>ER</AvatarFallback>
+                          </Avatar> 
                           <div>~ Sarah K</div>
                         </div>
-                        <div className="flex gap-2">
+                        <div className="flex gap-2 text-green-900">
                           <FaStar />
                           <FaStar />
                           <FaStar />

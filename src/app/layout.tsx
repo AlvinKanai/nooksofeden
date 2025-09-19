@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Script from "next/script";
 import { Montserrat } from "next/font/google";
 import "./globals.css";
-import FloatingNav from "@/components/FloatingNav";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import FloatingFooterNav from "@/components/FloatingFooterNav";
