@@ -19,7 +19,9 @@ export default function FAQHero() {
             Your Questions, Answered Clearly
           </h1>
           <p className="mt-4 max-w-2xl mx-auto text-lg md:text-base text-gray-600">
-            Description text
+            Find answers to common questions about our spaces, bookings, and what
+            to expect during your visit. If you don't find what you're looking
+            for, please get in touch!
           </p>
         </div>
 

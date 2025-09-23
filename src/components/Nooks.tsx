@@ -146,19 +146,19 @@ const Nooks = () => {
 
                     <Tag
                       icon={<BadgeCheck size={16} />}
-                      text="Worked With 100+ Clients"
+                      text="Creativity"
                     />
                     <span className="hidden sm:inline-block w-[2px] h-[20px] bg-white" />
-                    <Tag icon={<Users size={16} />} text="Industry Expert" />
+                    <Tag icon={<Users size={16} />} text="Reflection" />
                     <span className="hidden sm:inline-block w-[2px] h-[20px] bg-white" />
 
                     <Tag
                       icon={<Hammer size={16} />}
-                      text="Rennovation Experts"
+                      text="Journaling"
                     />
                     <span className="hidden sm:inline-block w-[2px] h-[20px] bg-white" />
 
-                    <Tag icon={<Ruler size={16} />} text="Interior design" />
+                    <Tag icon={<Ruler size={16} />} text="Meditation" />
                     <Divider />
                   </div>
                 </div>
@@ -253,19 +253,19 @@ const Nooks = () => {
 
                     <Tag
                       icon={<BadgeCheck size={16} />}
-                      text="Worked With 100+ Clients"
+                      text="Planning"
                     />
                     <span className="hidden sm:inline-block w-[2px] h-[20px] bg-white" />
-                    <Tag icon={<Users size={16} />} text="Industry Expert" />
+                    <Tag icon={<Users size={16} />} text="Focursed work" />
                     <span className="hidden sm:inline-block w-[2px] h-[20px] bg-white" />
 
                     <Tag
                       icon={<Hammer size={16} />}
-                      text="Rennovation Experts"
+                      text="Creativity"
                     />
                     <span className="hidden sm:inline-block w-[2px] h-[20px] bg-white" />
 
-                    <Tag icon={<Ruler size={16} />} text="Interior design" />
+                    <Tag icon={<Ruler size={16} />} text="Relaxation" />
                     <Divider />
                   </div>
                 </div>
@@ -357,19 +357,19 @@ const Nooks = () => {
 
                     <Tag
                       icon={<BadgeCheck size={16} />}
-                      text="Worked With 100+ Clients"
+                      text="Rest & Relaxtion"
                     />
                     <span className="hidden sm:inline-block w-[2px] h-[20px] bg-white" />
-                    <Tag icon={<Users size={16} />} text="Industry Expert" />
+                    <Tag icon={<Users size={16} />} text="Prefect for work" />
                     <span className="hidden sm:inline-block w-[2px] h-[20px] bg-white" />
 
                     <Tag
                       icon={<Hammer size={16} />}
-                      text="Rennovation Experts"
+                      text="Cozy Retreat"
                     />
                     <span className="hidden sm:inline-block w-[2px] h-[20px] bg-white" />
 
-                    <Tag icon={<Ruler size={16} />} text="Interior design" />
+                    <Tag icon={<Ruler size={16} />} text="Journaling" />
                     <Divider />
                   </div>
                 </div>
@@ -461,19 +461,19 @@ const Nooks = () => {
 
                     <Tag
                       icon={<BadgeCheck size={16} />}
-                      text="Worked With 100+ Clients"
+                      text="Masculine energy"
                     />
                     <span className="hidden sm:inline-block w-[2px] h-[20px] bg-white" />
-                    <Tag icon={<Users size={16} />} text="Industry Expert" />
+                    <Tag icon={<Users size={16} />} text="Great for planning" />
                     <span className="hidden sm:inline-block w-[2px] h-[20px] bg-white" />
 
                     <Tag
                       icon={<Hammer size={16} />}
-                      text="Rennovation Experts"
+                      text="Perfect for work"
                     />
                     <span className="hidden sm:inline-block w-[2px] h-[20px] bg-white" />
 
-                    <Tag icon={<Ruler size={16} />} text="Interior design" />
+                    <Tag icon={<Ruler size={16} />} text="Reflection" />
                     <Divider />
                   </div>
                 </div>
@@ -565,19 +565,19 @@ const Nooks = () => {
 
                     <Tag
                       icon={<BadgeCheck size={16} />}
-                      text="Worked With 100+ Clients"
+                      text="Great for rest"
                     />
                     <span className="hidden sm:inline-block w-[2px] h-[20px] bg-white" />
-                    <Tag icon={<Users size={16} />} text="Industry Expert" />
+                    <Tag icon={<Users size={16} />} text="Journalling" />
                     <span className="hidden sm:inline-block w-[2px] h-[20px] bg-white" />
 
                     <Tag
                       icon={<Hammer size={16} />}
-                      text="Rennovation Experts"
+                      text="Meditation"
                     />
                     <span className="hidden sm:inline-block w-[2px] h-[20px] bg-white" />
 
-                    <Tag icon={<Ruler size={16} />} text="Interior design" />
+                    <Tag icon={<Ruler size={16} />} text="Creativity" />
                     <Divider />
                   </div>
                 </div>
@@ -669,19 +669,19 @@ const Nooks = () => {
 
                     <Tag
                       icon={<BadgeCheck size={16} />}
-                      text="Worked With 100+ Clients"
+                      text="Private Nook"
                     />
                     <span className="hidden sm:inline-block w-[2px] h-[20px] bg-white" />
-                    <Tag icon={<Users size={16} />} text="Industry Expert" />
+                    <Tag icon={<Users size={16} />} text="Therapy Sessions" />
                     <span className="hidden sm:inline-block w-[2px] h-[20px] bg-white" />
 
                     <Tag
                       icon={<Hammer size={16} />}
-                      text="Rennovation Experts"
+                      text="Coaching sessions"
                     />
                     <span className="hidden sm:inline-block w-[2px] h-[20px] bg-white" />
 
-                    <Tag icon={<Ruler size={16} />} text="Interior design" />
+                    <Tag icon={<Ruler size={16} />} text="Planning and reflection" />
                     <Divider />
                   </div>
                 </div>
