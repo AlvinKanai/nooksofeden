@@ -31,8 +31,8 @@ import {
 import { FaComment, FaPhone, FaMapMarkerAlt } from "react-icons/fa";
 
 const FormSchema = z.object({
-  name: z.string().min(2, {
-    message: "Full Name must be at least 2 characters.",
+  name: z.string().min(5, {
+    message: "Full Name must be at least 5 characters.",
   }),
   email: z.string().email({
     message: "Please enter a valid email.",
@@ -40,12 +40,8 @@ const FormSchema = z.object({
   phone: z.string().min(10, {
     message: "Phone number must be at least 10 characters.",
   }),
-  nook: z.string({
-    required_error: "Please select a nook.",
-  }),
-  date: z.date({
-    required_error: "A date is required.",
-  }),
+  nook: z.string().min(1, { message: "Please select a nook." }),
+  date: z.date(),
   timeFrom: z.string(),
   timeTo: z.string(),
   message: z.string().optional(),
@@ -120,7 +116,7 @@ const BookingPage = () => {
                       <FaMapMarkerAlt className="text-lg" />
                     </button>
                   </div>
-                  <div className="lg:w-56 lg:h-56 bg-amber-700 rounded-lg">
+                  <div className="lg:w-56 lg:h-56 rounded-lg">
                     <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1756453318/Lounge_agqdhy.jpg" className="object-cover w-full lg:w-56 lg:h-56 rounded-lg" alt="Nooks video" width={100} height={100} />
                   </div>
                 </div>

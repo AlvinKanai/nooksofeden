@@ -58,7 +58,7 @@ const TagsCarousel = () => {
         </CarouselContent>
       </Carousel>
       <Carousel
-        plugins={[Autoplay({ delay: 2000, stopOnInteraction: false, direction: "backward" })]}
+        plugins={[Autoplay({ delay: 2000, stopOnInteraction: false })]}
         opts={{
           align: "start",
           loop: true,
