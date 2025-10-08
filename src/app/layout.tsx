@@ -5,6 +5,8 @@ import "./globals.css";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import FloatingFooterNav from "@/components/FloatingFooterNav";
+import { SpeedInsights } from "@vercel/speed-insights/next"
+import { Analytics } from "@vercel/analytics/next"
 
 const montserrat = Montserrat({
   variable: "--font-montserrat",
@@ -117,6 +119,8 @@ export default function RootLayout({
           style={{ top: '-200px' }}
           aria-hidden="true" 
         />
+        <SpeedInsights/>
+        <Analytics/>
         
         <Footer />
         <FloatingFooterNav />
