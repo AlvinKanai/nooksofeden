@@ -11,7 +11,6 @@ import { FaStar } from "react-icons/fa";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { BadgeCheck, Hammer, Ruler, Users } from "lucide-react";
 
-
 const images1 = [
   {
     id: 1,
