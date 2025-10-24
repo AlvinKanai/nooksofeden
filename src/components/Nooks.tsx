@@ -44,7 +44,7 @@ const images2 = [
 const Nooks = () => {
   return (
     <div className="my-24">
-      <div className="flex flex-col justify-center items-center gap-8 p-2 md:p-4px lg:px-2 lg:py-24 mx-auto">
+      <div className="flex flex-col justify-center items-center gap-8 p-3 md:p-4 lg:px-2 lg:py-24 mx-auto">
         {/* title */}
         <div className="text-4xl lg:text-5xl font-bold">Explore our Nooks</div>
         {/* description */}
