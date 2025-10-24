@@ -51,7 +51,7 @@ const images2 = [
 const Services = () => {
   return (
     <div className="my-24 bg-[#f1f1ec] ">
-      <div className="flex flex-col justify-center items-center gap-8 p-12 lg:px-56 lg:py-24">
+      <div className="flex flex-col justify-center items-center gap-8 md:p-8 p-4 lg:px-56 lg:py-24">
         {/* title */}
         <div className="text-4xl lg:text-5xl font-bold">
           What we offer
@@ -64,7 +64,7 @@ const Services = () => {
         <div>
           <div className="w-full">
             {/* card 1 */}
-            <div className="rounded-xl shadow-md bg-[#f8f8f8] flex flex-col gap-2 p-6 mb-10 sticky top-0" id="spaces">
+            <div className="rounded-xl shadow-md bg-[#f8f8f8] flex flex-col gap-2 md:p-6 p-4 mb-10 sticky top-0" id="spaces">
               <div className="p-5 bg-[#f1f1ec] w-fit rounded-lg text-green-900 text-xl">
                 <FaCouch />
               </div>
@@ -338,7 +338,7 @@ const Services = () => {
         {/* tags */}
         <TagsCarousel />
         {/* inquiries */}
-        <div className="w-full lg:w-1/2 p-10 bg-[#f5f5f1] border-white border-1 rounded-2xl ">
+        <div className="w-full lg:w-1/2 md:p-10 p-4 bg-[#f5f5f1] border-white border-1 rounded-2xl ">
           <div className="flex flex-col items-center gap-4">
             <span className="text-4xl font-bold flex items-center gap-2 text-center">Reach out for custom enquiries</span>
             <div className='flex gap-4'>

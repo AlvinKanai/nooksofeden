@@ -1,8 +1,8 @@
-'use client'
+"use client";
 
-import Image from 'next/image'
-import { FaArrowRight, FaStar } from 'react-icons/fa'
-import {GoVerified} from 'react-icons/go'
+import Image from "next/image";
+import { FaArrowRight, FaStar } from "react-icons/fa";
+import { GoVerified } from "react-icons/go";
 import { AnimatedTooltip } from "./ui/animated-tooltip";
 
 const people = [
@@ -38,46 +38,49 @@ const people = [
 
 const Hero = () => {
   return (
-    <div className='mx-12 lg:mx-36'>
-      <div className="rounded-4xl flex flex-col lg:flex-row justify-between items-start lg:items-center lg:gap-24 gap-10 p-10 lg:p-28 bg-[#f5f5f1] w-full">
-
+    <div className="md:mx-10 lg:mx-36 mx-4">
+      <div className="rounded-4xl flex flex-col lg:flex-row justify-between items-center  lg:gap-24 gap-10 p-4 md:p-7 lg:p-28 bg-[#f5f5f1] w-full">
         {/* content */}
-        <div className='flex flex-col gap-6 w-full lg:w-1/2 bg-prmimary'>
-          <div className='flex gap-2 items-center p-2 rounded-full border-1 border-grey-50 w-fit'>
+        <div className="flex flex-col gap-6 w-full lg:w-1/2 bg-prmimary">
+          <div className="flex gap-2 items-center p-2 rounded-full border-1 border-grey-50 w-fit">
             <div>
               <GoVerified />
             </div>
-            <span className='uppercase tracking-wide'>Nooks of Eden</span>
+            <span className="uppercase tracking-wide">Nooks of Eden</span>
           </div>
-          <div className='text-5xl lg:text-7xl font-bold flex font-primary items-center gap-2'>
+          <div className="text-5xl lg:text-7xl font-bold flex font-primary items-center gap-2">
             Where serenity meets inner peace
-          </div> 
+          </div>
           {/* description */}
-          <div className='text-md lg:text-lg text-justify text-gray-700'>
-            
-            Nooks of Eden are serene sanctuaries located in Kilimani, Nairobi area designed to help you step away from life’s demands and embrace solitude and stillness. Each nook is a calm corner, thoughtfully curated to invite mindful moments of reflection, creativity, or quiet rest.
+          <div className="text-md lg:text-lg text-justify text-gray-700">
+            Nooks of Eden are serene sanctuaries located in Kilimani, Nairobi
+            area designed to help you step away from life’s demands and embrace
+            solitude and stillness. Each nook is a calm corner, thoughtfully
+            curated to invite mindful moments of reflection, creativity, or
+            quiet rest.
             <p className="my-2"></p>
-            Whether for work, prayer and meditation, journaling, or simply breathing in the quiet, Nooks of Eden create the perfect balance of peace, ambience, and calm, guiding you gently back to yourself.
-
+            Whether for work, prayer and meditation, journaling, or simply
+            breathing in the quiet, Nooks of Eden create the perfect balance of
+            peace, ambience, and calm, guiding you gently back to yourself.
           </div>
           {/* buttons */}
-          <div className='flex gap-4'>
-            <button className='text-white px-6 py-3 rounded-full flex gap-2 items-center p-4 bg-green-900 hover:gap-3 transition-all duration-300 ease-in-out'>
+          <div className="flex gap-4">
+            <button className="text-white px-6 py-3 rounded-full flex gap-2 items-center p-4 bg-green-900 hover:gap-3 transition-all duration-300 ease-in-out">
               Book now
               <FaArrowRight />
             </button>
-            <button className='text-white px-6 py-3 rounded-full flex gap-2 items-center bg-[#BA6D4E] hover:gap-3 transition-all duration-300 ease-in-out'>
+            <button className="text-white px-6 py-3 rounded-full flex gap-2 items-center bg-[#BA6D4E] hover:gap-3 transition-all duration-300 ease-in-out">
               Our Services
               <FaArrowRight />
             </button>
           </div>
           {/* line */}
           <div>
-            <hr className='border-t-1 border-gray-400 lg:w-2/3 ' />
+            <hr className="border-t-1 border-gray-400 lg:w-2/3 " />
           </div>
           {/* rating */}
-          <div className='flex gap-4 items-center text-gray-700'>
-            <div className='flex gap-2 text-green-900 '>
+          <div className="flex gap-4 items-center text-gray-700">
+            <div className="flex gap-2 text-green-900 ">
               <FaStar />
               <FaStar />
               <FaStar />
@@ -85,32 +88,42 @@ const Hero = () => {
               <FaStar />
             </div>
             <div>|</div>
-            <div className='text-md lg:text-lg'>Rated by loving clients</div>
+            <div className="text-md lg:text-lg">Rated by loving clients</div>
           </div>
         </div>
 
         {/* videos */}
-        <div className='w-full lg:w-1/2 gap-4 flex flex-col items-start'>
+        <div className="w-full lg:w-1/2 gap-4 flex flex-col items-start">
           {/* videos */}
-          <div className='flex gap-4 w-1/2 lg:w-full'>
-            <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1756453318/Lounge_agqdhy.jpg" className="rounded-2xl lg:w-1/2" alt="Nooks video" width={200} height={500} />
-            <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1756453328/Imani_j55gp7.jpg" className="rounded-2xl lg:w-1/2" alt="Nooks video" width={200} height={500} />
+          <div className="flex gap-4 w-1/2 lg:w-full">
+            <Image
+              src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1756453318/Lounge_agqdhy.jpg"
+              className="rounded-2xl lg:w-1/2"
+              alt="Nooks video"
+              width={200}
+              height={500}
+            />
+            <Image
+              src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1756453328/Imani_j55gp7.jpg"
+              className="rounded-2xl lg:w-1/2"
+              alt="Nooks video"
+              width={200}
+              height={500}
+            />
           </div>
           {/* clients section */}
-          <div className='flex items-center gap-8 mt-6 text-gray-500 w-full'>
+          <div className="flex items-center gap-8 mt-6 text-gray-500 w-full">
             <div className="flex items-center justify-center mb-5">
               <AnimatedTooltip items={people} />
             </div>
-            <div className='text-md lg:text-lg text-gray-700'>
+            <div className="text-md lg:text-lg text-gray-700">
               Join 1,000+ other awesome clients
             </div>
           </div>
-
         </div>
-        
       </div>
     </div>
-  )
-}
+  );
+};
 
-export default Hero
+export default Hero;
