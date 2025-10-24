@@ -44,7 +44,7 @@ const images2 = [
 const Nooks = () => {
   return (
     <div className="my-24">
-      <div className="flex flex-col justify-center items-center gap-8 p-3 md:p-4 lg:px-2 lg:py-24 mx-auto">
+      <div className="flex flex-col justify-center items-center gap-8 p-4 lg:px-2 lg:py-24 mx-auto">
         {/* title */}
         <div className="text-4xl lg:text-5xl font-bold">Explore our Nooks</div>
         {/* description */}
@@ -60,7 +60,7 @@ const Nooks = () => {
         <div className="w-full">
           <div className="w-full">
             {/* card 1 */}
-            <div className="rounded-xl shadow-sm bg-[#ecebe4] border-2 border-gray-300 gap-2 md:p-6 p-2 mb-10 lg:mx-64 sticky top-0" id="spaces">
+            <div className="rounded-xl shadow-sm bg-[#ecebe4] border-2 border-gray-300 gap-2 md:p-6 p-1 mb-10 lg:mx-64 sticky top-0" id="spaces">
               <div className="flex flex-col gap-2">
                 {/* divider */}
                 <div className="p-2 w-full flex justify-between items-center">
@@ -165,7 +165,7 @@ const Nooks = () => {
             </div>
             {/* card 2 */}
             <div
-              className="rounded-xl shadow-sm bg-[#ecebe4] border-2 border-gray-300 gap-2 md:p-6 mb-10 lg:mx-64 sticky top-0 p-2"
+              className="rounded-xl shadow-sm bg-[#ecebe4] border-2 border-gray-300 gap-2 md:p-6 mb-10 lg:mx-64 sticky top-0 p-1"
               id="spaces"
             >
               <div className="flex flex-col gap-2">
@@ -271,7 +271,7 @@ const Nooks = () => {
               </div>
             </div>
             {/* card 3 */}
-            <div className="rounded-xl shadow-sm bg-[#ecebe4] border-2 border-gray-300 gap-2 md:p-6 p-2 mb-10 lg:mx-64 sticky top-0" id="spaces">
+            <div className="rounded-xl shadow-sm bg-[#ecebe4] border-2 border-gray-300 gap-2 md:p-6 p-1 mb-10 lg:mx-64 sticky top-0" id="spaces">
               <div className="flex flex-col gap-2">
                 {/* divider */}
                 <div className="p-2 w-full flex justify-between items-center">
@@ -375,7 +375,7 @@ const Nooks = () => {
               </div>
             </div>
             {/* card 4 */}
-            <div className="rounded-xl shadow-sm bg-[#ecebe4] border-2 border-gray-300 gap-2 md:p-6 p-2 mb-10 lg:mx-64 sticky top-0" id="spaces">
+            <div className="rounded-xl shadow-sm bg-[#ecebe4] border-2 border-gray-300 gap-2 md:p-6 p-1 mb-10 lg:mx-64 sticky top-0" id="spaces">
               <div className="flex flex-col gap-2">
                 {/* divider */}
                 <div className="p-2 w-full flex justify-between items-center">
@@ -479,7 +479,7 @@ const Nooks = () => {
               </div>
             </div>
             {/* card 5 */}
-            <div className="rounded-xl shadow-sm bg-[#ecebe4] border-2 border-gray-300 gap-2 md:p-6 p-2 mb-10 lg:mx-64 sticky top-0" id="spaces">
+            <div className="rounded-xl shadow-sm bg-[#ecebe4] border-2 border-gray-300 gap-2 md:p-6 p-1 mb-10 lg:mx-64 sticky top-0" id="spaces">
               <div className="flex flex-col gap-2">
                 {/* divider */}
                 <div className="p-2 w-full flex justify-between items-center">
