@@ -10,6 +10,7 @@ import Image from "next/image";
 import { FaStar } from "react-icons/fa";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { BadgeCheck, Hammer, Ruler, Users } from "lucide-react";
+import Link from "next/link";
 
 const images1 = [
   {
@@ -43,10 +44,10 @@ const images2 = [
 
 const Nooks = () => {
   return (
-    <div className="my-24 ">
+    <section id="nooks" className="my-24 ">
       <div className="flex flex-col justify-center items-center gap-8 p-12 lg:px-56 lg:py-24">
         {/* title */}
-        <div className="text-4xl lg:text-5xl font-bold">Explore our Nooks</div>
+        <div className="text-4xl lg:text-5xl font-bold font-serif">Explore our Nooks</div>
         {/* description */}
         <div className="text-center text-lg lg:w-2/3">
           At Nooks of Eden, every room is thoughtfully designed to blend
@@ -693,7 +694,7 @@ const Nooks = () => {
             className="inline-flex items-center gap-3 bg-[#123824] text-white px-6 py-3 rounded-full shadow-md text-sm md:text-base"
             href="#"
           >
-            Contact Us
+            <Link href="/book">Contact us</Link>
             <svg
               width="12"
               height="12"
@@ -715,7 +716,7 @@ const Nooks = () => {
             className="inline-flex items-center gap-3 bg-[#edf6d8] text-[#2b422f] px-6 py-3 rounded-full text-sm md:text-base"
             href="#"
           >
-            Our Services
+            <Link href="#services">Our Services</Link>
             <svg
               width="12"
               height="12"
@@ -736,7 +737,7 @@ const Nooks = () => {
           <div className="flex-1 border-t border-white/60 ml-6" />
         </div>
       </div>
-    </div>
+    </section>
   );
 };
 

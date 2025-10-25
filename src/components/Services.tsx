@@ -11,6 +11,7 @@ import { FaCouch, FaBaby, FaUsers, FaBrain } from "react-icons/fa";
 import { IoGameController } from "react-icons/io5";
 import { FaArrowRight } from 'react-icons/fa'
 import TagsCarousel from "./TagsCarousel";
+import Link from "next/link"
 
 const images1 = [
   {
@@ -50,10 +51,10 @@ const images2 = [
 
 const Services = () => {
   return (
-    <div className="my-24 bg-[#f1f1ec] ">
+    <section className="my-24 bg-[#f1f1ec] " id="services">
       <div className="flex flex-col justify-center items-center gap-8 p-12 lg:px-56 lg:py-24">
         {/* title */}
-        <div className="text-4xl lg:text-5xl font-bold">
+        <div className="text-4xl lg:text-5xl font-bold font-serif">
           What we offer
         </div>
         {/* description */}
@@ -343,18 +344,18 @@ const Services = () => {
             <span className="text-4xl font-bold flex items-center gap-2 text-center">Reach out for custom enquiries</span>
             <div className='flex gap-4'>
               <button className='text-white px-6 py-3 rounded-full flex gap-2 items-center p-4 bg-green-900 hover:gap-3 transition-all duration-300 ease-in-out'>
-                Book now
+                <Link href="/book">Book now</Link>
                 <FaArrowRight />
               </button>
               <button className='text-green-900 px-6 py-3 rounded-full flex gap-2 items-center bg-green-100 hover:gap-3 transition-all duration-300 ease-in-out'>
-                Our Nooks
+                <Link href="#nooks">Our Nooks</Link>
                 <FaArrowRight />
               </button>
             </div>
           </div>
         </div>
       </div>
-    </div>
+    </section>
   )
 }
 

@@ -1,9 +1,13 @@
 'use client'
 
 import Image from 'next/image'
+import React from 'react'
+import Link from 'next/link'
 import { FaArrowRight, FaStar } from 'react-icons/fa'
 import {GoVerified} from 'react-icons/go'
 import { AnimatedTooltip } from "./ui/animated-tooltip";
+
+import LazyVideo from './LazyVideo';
 
 const people = [
   {
@@ -39,7 +43,7 @@ const people = [
 const Hero = () => {
   return (
     <div className='mx-12 lg:mx-36'>
-      <div className="rounded-4xl flex flex-col lg:flex-row justify-between items-start lg:items-center lg:gap-24 gap-10 p-10 lg:p-28 bg-[#f5f5f1] w-full">
+      <div className="rounded-4xl flex flex-col lg:flex-row justify-between items-start lg:items-center lg:gap-24 gap-10 p-10 lg:p-28 bg-linear-180 from-[#ecebe4e7] to-[#f7f4f200] w-full">
 
         {/* content */}
         <div className='flex flex-col gap-6 w-full lg:w-1/2 bg-prmimary'>
@@ -49,7 +53,7 @@ const Hero = () => {
             </div>
             <span className='uppercase tracking-wide'>Nooks of Eden</span>
           </div>
-          <div className='text-5xl lg:text-7xl font-bold flex font-primary items-center gap-2'>
+          <div className='text-4xl lg:text-6xl font-bold flex font-primary items-center gap-2 font-serif'>
             Where serenity meets inner peace
           </div> 
           {/* description */}
@@ -63,11 +67,11 @@ const Hero = () => {
           {/* buttons */}
           <div className='flex gap-4'>
             <button className='text-white px-6 py-3 rounded-full flex gap-2 items-center p-4 bg-green-900 hover:gap-3 transition-all duration-300 ease-in-out'>
-              Book now
+              <Link href="/book">Book now</Link>
               <FaArrowRight />
             </button>
             <button className='text-white px-6 py-3 rounded-full flex gap-2 items-center bg-[#BA6D4E] hover:gap-3 transition-all duration-300 ease-in-out'>
-              Our Services
+              <Link href="#services">Our Services</Link>
               <FaArrowRight />
             </button>
           </div>
@@ -93,8 +97,8 @@ const Hero = () => {
         <div className='w-full lg:w-1/2 gap-4 flex flex-col items-start'>
           {/* videos */}
           <div className='flex gap-4 w-1/2 lg:w-full'>
-            <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1756453318/Lounge_agqdhy.jpg" className="rounded-2xl lg:w-1/2" alt="Nooks video" width={200} height={500} />
-            <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1756453328/Imani_j55gp7.jpg" className="rounded-2xl lg:w-1/2" alt="Nooks video" width={200} height={500} />
+            <LazyVideo src="https://res.cloudinary.com/dz7zc7qvb/video/upload/v1761299042/nooks2_-_Made_with_Clipchamp_c2edbp.mp4" className="rounded-2xl lg:w-1/2" width={200} height={500} autoPlay muted loop playsInline />
+            <LazyVideo src="https://res.cloudinary.com/dz7zc7qvb/video/upload/v1761299050/nooks1_-_Made_with_Clipchamp_qygxhp.mp4" className="rounded-2xl lg:w-1/2" width={200} height={500} autoPlay muted loop playsInline />
           </div>
           {/* clients section */}
           <div className='flex items-center gap-8 mt-6 text-gray-500 w-full'>
