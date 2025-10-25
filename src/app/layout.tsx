@@ -120,8 +120,7 @@ export default function RootLayout({
           aria-hidden="true" 
         />
         <SpeedInsights/>
-        <Analytics/>
-        
+        <Analytics/>        
         <Footer />
         <FloatingFooterNav />
       </body>
