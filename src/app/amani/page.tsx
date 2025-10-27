@@ -15,11 +15,11 @@ const AmaniPage = () => {
           <div className="w-full flex flex-col lg:flex-row gap-4 justify-between items-center mb-4">
             <div className='flex flex-col items-start w-full lg:w-1/2'>
               <h1 className="text-3xl lg:text-4xl font-bold font-serif text-center">
-                Mwanga (Light)
+                Amani (Peace)
               </h1>
               {/* description */}
               <div className="text-sm lg:text-lg text-justify text-gray-700 mt-4">
-                A bright and uplifting nook that sparks creativity and clarity. Perfect for journaling, planning, or reflection, Mwanga inspires fresh ideas and mindful moments.
+                A soothing sanctuary that embodies calm. It offers a restful space for quiet work, relaxation, or peaceful concentration, promoting a sense of tranquility and focus.
               </div>
             </div>
             {/* toc */}
@@ -31,7 +31,7 @@ const AmaniPage = () => {
                 <Link href="#mwanga-content">Content </Link>
               </div>
               <div className="py-2">
-                <Link href="#mwanga-book">Book Mwanga </Link>
+                <Link href="#mwanga-book">Book Amani </Link>
               </div>
             </div>
             
@@ -56,8 +56,8 @@ const AmaniPage = () => {
               {/* Content */}
               <div className="w-full my-2">
                 <div className="p-2 lg:p-4 flex flex-col gap-4 lg:flex-row">
-                  <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428733/DSC06629_tec6rb.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300}height={200} loading="lazy" />
-                  <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428815/DSC06683_vfjnim.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300} height={200} loading="lazy" />
+                  <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428893/DSC06632_lfakca.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300}height={200} loading="lazy" />
+                  <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761542950/DSC06639_wlbith.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300} height={200} loading="lazy" />
                 </div>
               </div>
             </div>
@@ -75,7 +75,7 @@ const AmaniPage = () => {
             </div>
             {/* button end */}            
             <div className='text-sm lg:text-lg lg:w-2/3'>
-              Mwanga, meaning "Light" in Swahili, is a nook designed to illuminate your mind and spirit. This bright and airy space is filled with natural light, creating an uplifting atmosphere that encourages creativity and clarity. Whether you're journaling your thoughts, planning your day, or simply reflecting, Mwanga provides the perfect environment to inspire fresh ideas and mindful moments. The nook's serene ambiance helps you connect with your inner light, fostering a sense of positivity and focus.
+              Amani, meaning "Peace" in Swahili, is a tranquil nook designed to provide a serene escape from the hustle and bustle of daily life. This peaceful sanctuary offers a calming environment where you can unwind, meditate, or simply enjoy quiet moments of reflection. With its soothing ambiance and minimalist decor, Amani invites you to embrace stillness and find inner peace amidst the chaos.
             </div>
           </div>
 
@@ -90,13 +90,13 @@ const AmaniPage = () => {
             </div>
             {/* button end */}            
             <div className='text-sm lg:text-lg lg:w-2/3 flex flex-col gap-2 lg:gap-4'>
-              <p>Each space tells its own story, and Mwanga, meaning “Light” in Swahili, is where illumination meets serenity. Designed for those seeking inspiration and renewal, Mwanga is a bright, sunlit sanctuary that awakens the senses and uplifts the spirit.</p>
+              <p>Every space is designed with intention, and Amani, meaning “Peace” in Swahili, was created especially for those moments when life feels a little too loud. It’s your personal refuge, a serene nook where the world slows down and you can finally exhale.</p>
 
-              <p>Soft daylight pours gently through wide windows, casting golden warmth across minimalist, calming interiors. The gentle interplay of natural light and soothing textures creates an ambience that feels both pure and energizing, an invitation to breathe deeply and think freely. Mwanga’s refined simplicity encourages focus and flow, allowing ideas to unfold with clarity and purpose.</p>
+              <p>The atmosphere inside Amani is soft and soothing. Warm, natural tones and minimal décor create a quiet simplicity that instantly puts your mind at ease. The gentle lighting and uncluttered space allow you to breathe deeply, feel grounded, and let your thoughts settle into stillness. It’s a space that asks nothing of you, except to be present.</p>
 
-              <p>This nook is ideal for moments when your mind seeks openness and direction. Writers, designers, entrepreneurs, and visionaries will find it a perfect space for journaling, creative planning, or envisioning new beginnings. It’s also beautifully suited for morning meditation, gratitude practice, or intention setting, as the first light of day infuses the room with a quiet optimism.</p>
+              <p>Amani is best for moments that call for planning, focused work, creativity, or relaxation. Whether you’re setting new intentions, mapping out ideas, writing, meditating, or simply taking time to rest, this nook offers the perfect blend of calm and clarity. It’s a place where your thoughts can align and your mind can open, free from distraction and noise.</p>
 
-              <p>In Mwanga, stillness feels radiant. Whether you’re reflecting on a fresh chapter, organizing your thoughts, or simply savoring the calm, the space reminds you that clarity often begins with light, and that light, when nurtured, becomes insight.</p>
+              <p>Here, peace becomes personal. It’s not something you chase but something that quietly meets you the moment you step inside.</p>
             </div>
           </div>
 
@@ -119,8 +119,8 @@ const AmaniPage = () => {
               {/* Content */}
               <div className="w-full my-2">
                 <div className="p-2 lg:p-4 flex flex-col gap-4 lg:flex-row">
-                  <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428894/DSC06624_es1fxt.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300}height={200} loading="lazy" />
-                  <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428892/DSC06625_obw6lz.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300} height={200} loading="lazy" />
+                  <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428898/DSC06636_znes9h.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300}height={200} loading="lazy" />
+                  <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761542954/DSC06622_xb57hl.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300} height={200} loading="lazy" />
                 </div>
               </div>
             </div>
@@ -133,7 +133,7 @@ const AmaniPage = () => {
             <div className='my-2 flex items-center justify-center lg:w-1/3'>
               <button className="border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
                 <CgEditBlackPoint />
-                Book Mwanga
+                Book Amani
               </button>
             </div>
             {/* button end */}            
@@ -142,18 +142,18 @@ const AmaniPage = () => {
                 {/* review */}
                 <div className='flex flex-col gap-4 bg-[#f6f4ed] p-6 rounded-xl mb-4'>
                   <div className='text-md'>
-                    Every detail from concept to execution was flawless. The space feels both elevated and deeply personal.
+                    I’m constantly juggling ideas and deadlines, but my time in Amani gave me the quiet focus I didn’t know I needed. The peaceful atmosphere helped me slow down, organize my thoughts, and find fresh inspiration for my next project.
                   </div>
                   <div className='w-full my-2 h-0.5 bg-gray-200'></div>
                   <div className="flex gap-4">
                     <Avatar className="rounded-full">
                       <AvatarImage
-                        src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761423602/2149009406_uk4yie.jpg"
+                        src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761543889/african-young-woman-png-transparent-happy-face-portrait-cut-out_th9v2e.jpg"
                         alt="Avatar"
                       />
-                      <AvatarFallback>ER</AvatarFallback>
+                      <AvatarFallback>MS</AvatarFallback>
                     </Avatar> 
-                    <div className='text-md'>Product Manager, Nairobi Kenya</div>
+                    <div className='text-md'>Naomi Wanjiru, Marketing Strategist</div>
                   </div>
                   <div>
                     {/* rating */}
@@ -171,7 +171,7 @@ const AmaniPage = () => {
                   
                 </div>
                 <div className='text-sm lg:text-lg'>
-                  To experience the uplifting ambiance of the Mwanga nook, simply <Link href="/book" className="text-green-900 underline">book your session </Link> through our website. Mwanga is available for individual use, providing a bright and inspiring space for your personal growth and creativity.
+                  To experience the uplifting ambiance of the Amani nook, simply <Link href="/book" className="text-green-900 underline">book your session </Link> through our website. Amani is available for individual use, providing a bright and inspiring space for your personal growth and creativity.
                 </div>
                 <div className='flex gap-4 my-4'>
                   <button className='text-white text-sm lg:text-lg px-4 lg:px-6 py-3 rounded-full flex gap-2 items-center p-4 bg-green-900 hover:gap-3 transition-all duration-300 ease-in-out'>

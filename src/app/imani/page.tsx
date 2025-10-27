@@ -15,11 +15,11 @@ const ImaniPage = () => {
           <div className="w-full flex flex-col lg:flex-row gap-4 justify-between items-center mb-4">
             <div className='flex flex-col items-start w-full lg:w-1/2'>
               <h1 className="text-3xl lg:text-4xl font-bold font-serif text-center">
-                Mwanga (Light)
+                Imani (Faith)
               </h1>
               {/* description */}
               <div className="text-sm lg:text-lg text-justify text-gray-700 mt-4">
-                A bright and uplifting nook that sparks creativity and clarity. Perfect for journaling, planning, or reflection, Mwanga inspires fresh ideas and mindful moments.
+                A nurturing nook that grounds and reassures. Ideal for reflection and self-discovery, Imani encourages openness, inner balance, and mindful planning for a centered mind.
               </div>
             </div>
             {/* toc */}
@@ -31,7 +31,7 @@ const ImaniPage = () => {
                 <Link href="#mwanga-content">Content </Link>
               </div>
               <div className="py-2">
-                <Link href="#mwanga-book">Book Mwanga </Link>
+                <Link href="#mwanga-book">Book Imani </Link>
               </div>
             </div>
             
@@ -56,8 +56,8 @@ const ImaniPage = () => {
               {/* Content */}
               <div className="w-full my-2">
                 <div className="p-2 lg:p-4 flex flex-col gap-4 lg:flex-row">
-                  <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428733/DSC06629_tec6rb.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300}height={200} loading="lazy" />
-                  <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428815/DSC06683_vfjnim.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300} height={200} loading="lazy" />
+                  <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428950/DSC06666_q0kaj6.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300}height={200} loading="lazy" />
+                  <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428837/DSC06562_y8l5py.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300} height={200} loading="lazy" />
                 </div>
               </div>
             </div>
@@ -75,7 +75,7 @@ const ImaniPage = () => {
             </div>
             {/* button end */}            
             <div className='text-sm lg:text-lg lg:w-2/3'>
-              Mwanga, meaning "Light" in Swahili, is a nook designed to illuminate your mind and spirit. This bright and airy space is filled with natural light, creating an uplifting atmosphere that encourages creativity and clarity. Whether you're journaling your thoughts, planning your day, or simply reflecting, Mwanga provides the perfect environment to inspire fresh ideas and mindful moments. The nook's serene ambiance helps you connect with your inner light, fostering a sense of positivity and focus.
+              Imani, meaning "Faith" in Swahili, is a nook designed to nurture your inner beliefs and spiritual well-being. This tranquil space offers a serene environment for meditation, prayer, or quiet reflection, allowing you to connect deeply with your faith and values. Surrounded by calming decor and soft lighting, Imani provides a sanctuary where you can find solace, strength, and inspiration in your spiritual journey.
             </div>
           </div>
 
@@ -90,13 +90,13 @@ const ImaniPage = () => {
             </div>
             {/* button end */}            
             <div className='text-sm lg:text-lg lg:w-2/3 flex flex-col gap-2 lg:gap-4'>
-              <p>Each space tells its own story, and Mwanga, meaning “Light” in Swahili, is where illumination meets serenity. Designed for those seeking inspiration and renewal, Mwanga is a bright, sunlit sanctuary that awakens the senses and uplifts the spirit.</p>
+              <p>Every space carries its own intention, and Imani, meaning “Faith” in Swahili, was created as a gentle haven for spiritual grounding and inner strength. This tranquil nook offers a peaceful space where you can pause, reflect, and reconnect with what truly anchors you.</p>
 
-              <p>Soft daylight pours gently through wide windows, casting golden warmth across minimalist, calming interiors. The gentle interplay of natural light and soothing textures creates an ambience that feels both pure and energizing, an invitation to breathe deeply and think freely. Mwanga’s refined simplicity encourages focus and flow, allowing ideas to unfold with clarity and purpose.</p>
+              <p>Bathed in soft light and surrounded by calming décor, Imani creates an atmosphere that invites quiet surrender and deep reflection. It is a space where prayer flows naturally, meditation feels effortless, and moments of stillness become deeply restorative. The balance of warmth and simplicity allows your heart to open and your thoughts to settle into calm faith and clarity.</p>
 
-              <p>This nook is ideal for moments when your mind seeks openness and direction. Writers, designers, entrepreneurs, and visionaries will find it a perfect space for journaling, creative planning, or envisioning new beginnings. It’s also beautifully suited for morning meditation, gratitude practice, or intention setting, as the first light of day infuses the room with a quiet optimism.</p>
+              <p>Imani is best suited for moments of spiritual connection, reflection, journaling, and prayer. Whether you seek to begin your day with gratitude, center yourself between tasks, or simply rest in the quiet presence of belief, this nook offers a sacred stillness that replenishes the soul.</p>
 
-              <p>In Mwanga, stillness feels radiant. Whether you’re reflecting on a fresh chapter, organizing your thoughts, or simply savoring the calm, the space reminds you that clarity often begins with light, and that light, when nurtured, becomes insight.</p>
+              <p>Here, faith becomes more than a word. It becomes an experience — gentle, grounding, and alive within you.</p>
             </div>
           </div>
 
@@ -119,8 +119,8 @@ const ImaniPage = () => {
               {/* Content */}
               <div className="w-full my-2">
                 <div className="p-2 lg:p-4 flex flex-col gap-4 lg:flex-row">
-                  <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428894/DSC06624_es1fxt.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300}height={200} loading="lazy" />
-                  <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428892/DSC06625_obw6lz.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300} height={200} loading="lazy" />
+                  <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428728/DSC06581_h4v8bj.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300}height={200} loading="lazy" />
+                  <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428728/DSC06677_lxgheo.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300} height={200} loading="lazy" />
                 </div>
               </div>
             </div>
@@ -133,7 +133,7 @@ const ImaniPage = () => {
             <div className='my-2 flex items-center justify-center lg:w-1/3'>
               <button className="border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
                 <CgEditBlackPoint />
-                Book Mwanga
+                Book Imani
               </button>
             </div>
             {/* button end */}            
@@ -142,18 +142,18 @@ const ImaniPage = () => {
                 {/* review */}
                 <div className='flex flex-col gap-4 bg-[#f6f4ed] p-6 rounded-xl mb-4'>
                   <div className='text-md'>
-                    Every detail from concept to execution was flawless. The space feels both elevated and deeply personal.
+                    The quiet warmth of the space invited reflection and gratitude, allowing me to leave grounded and spiritually refreshed.
                   </div>
                   <div className='w-full my-2 h-0.5 bg-gray-200'></div>
                   <div className="flex gap-4">
                     <Avatar className="rounded-full">
                       <AvatarImage
-                        src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761423602/2149009406_uk4yie.jpg"
+                        src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761543861/2149157617_cnvdge.jpg"
                         alt="Avatar"
                       />
                       <AvatarFallback>ER</AvatarFallback>
                     </Avatar> 
-                    <div className='text-md'>Product Manager, Nairobi Kenya</div>
+                    <div className='text-md'>Grace Mwende, Therapist</div>
                   </div>
                   <div>
                     {/* rating */}
@@ -171,7 +171,7 @@ const ImaniPage = () => {
                   
                 </div>
                 <div className='text-sm lg:text-lg'>
-                  To experience the uplifting ambiance of the Mwanga nook, simply <Link href="/book" className="text-green-900 underline">book your session </Link> through our website. Mwanga is available for individual use, providing a bright and inspiring space for your personal growth and creativity.
+                  To experience the uplifting ambiance of the Imani nook, simply <Link href="/book" className="text-green-900 underline">book your session </Link> through our website. Imani is available for individual use, providing a bright and inspiring space for your personal growth and creativity.
                 </div>
                 <div className='flex gap-4 my-4'>
                   <button className='text-white text-sm lg:text-lg px-4 lg:px-6 py-3 rounded-full flex gap-2 items-center p-4 bg-green-900 hover:gap-3 transition-all duration-300 ease-in-out'>

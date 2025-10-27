@@ -142,7 +142,7 @@ const MwangaPage = () => {
                 {/* review */}
                 <div className='flex flex-col gap-4 bg-[#f6f4ed] p-6 rounded-xl mb-4'>
                   <div className='text-md'>
-                    Every detail from concept to execution was flawless. The space feels both elevated and deeply personal.
+                    Mwanga instantly sparked my creativity, the natural light, calm energy, and open feel made it easy to brainstorm freely and bring my ideas to life with a clear, refreshed mind.
                   </div>
                   <div className='w-full my-2 h-0.5 bg-gray-200'></div>
                   <div className="flex gap-4">
@@ -153,7 +153,7 @@ const MwangaPage = () => {
                       />
                       <AvatarFallback>ER</AvatarFallback>
                     </Avatar> 
-                    <div className='text-md'>Product Manager, Nairobi Kenya</div>
+                    <div className='text-md'>Brian Otieno, Product Manager</div>
                   </div>
                   <div>
                     {/* rating */}
