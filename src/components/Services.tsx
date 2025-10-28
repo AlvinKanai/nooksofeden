@@ -92,7 +92,7 @@ const Services = () => {
                         <div className="p-1">
                           {/* <Card> */}
                             <CardContent className="flex items-center justify-center">
-                              <Image src={image.src} className="object-cover border-2 border-red-500" alt="Nooks video" width={700} height={400} />
+                              <Image src={image.src} className="object-cover" alt="Nooks video" width={700} height={400} />
                             </CardContent>
                           {/* </Card> */}
                         </div>
