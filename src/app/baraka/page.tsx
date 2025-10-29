@@ -153,7 +153,14 @@ const BarakaPage = () => {
                       />
                       <AvatarFallback>ER</AvatarFallback>
                     </Avatar> 
-                    <div className='text-md'>David Njoroge, Startup Founder</div>
+                    <div className='text-md'>
+                      <div className='font-bold'>
+                        James Mwangi
+                      </div>
+                      <div className='text-sm text-gray-600'>
+                        Entrepreneur, Nairobi Kenya.
+                      </div>
+                    </div>
                   </div>
                   <div>
                     {/* rating */}
@@ -163,7 +170,7 @@ const BarakaPage = () => {
                         <FaStar />
                         <FaStar />
                         <FaStar />
-                        <FaStar className='text-gray-300' />
+                        <FaStar />
                       </div>
                       <div className="h-0.5 bg-gray-200 w-full"></div>
                     </div>                    

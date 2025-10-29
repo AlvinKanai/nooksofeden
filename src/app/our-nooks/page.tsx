@@ -136,7 +136,7 @@ const NooksPage = () => {
                   
                   <div className="p-2 lg:p-4">
 
-                    <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428731/DSC06569_rbybww.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300} height={200} loading="lazy" />
+                    <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428837/DSC06562_y8l5py.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300} height={200} loading="lazy" />
                   </div>
                   {/* content */}
                   <div className="flex flex-col gap-2 p-2 lg:p-4">

@@ -148,12 +148,19 @@ const MwangaPage = () => {
                   <div className="flex gap-4">
                     <Avatar className="rounded-full">
                       <AvatarImage
-                        src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761423602/2149009406_uk4yie.jpg"
+                        src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761423601/2148440619_ygx4tr.jpg"
                         alt="Avatar"
                       />
                       <AvatarFallback>ER</AvatarFallback>
                     </Avatar> 
-                    <div className='text-md'>Brian Otieno, Product Manager</div>
+                    <div className='text-md'>
+                      <div className='font-bold'>
+                        Hellen Wairimu
+                      </div>
+                      <div className='text-sm text-gray-600'>
+                        UX Designer, Nairobi Kenya
+                      </div>
+                    </div>
                   </div>
                   <div>
                     {/* rating */}

@@ -15,23 +15,24 @@ const Amenities = () => {
           <div className="w-full flex flex-col lg:flex-row gap-4 justify-between items-center mb-4">
             <div className='flex flex-col items-start w-full lg:w-1/2'>
               <h1 className="text-3xl lg:text-4xl font-bold font-serif text-center">
-                Mwanga (Light)
+                Additional Amenities
               </h1>
               {/* description */}
               <div className="text-sm lg:text-lg text-justify text-gray-700 mt-4">
-                A bright and uplifting nook that sparks creativity and clarity. Perfect for journaling, planning, or reflection, Mwanga inspires fresh ideas and mindful moments.
+                At Nooks of Eden, we believe that true relaxation and productivity go hand in hand. That's why we offer a range of additional amenities designed to enhance your experience and provide the perfect environment for both work and leisure. 
+
               </div>
             </div>
             {/* toc */}
             <div className="bg-[#f7f5ef] border-2 border-white p-6 flex flex-col gap-2 rounded-2xl w-full lg:w-1/3">
               <div className="border-b-2 border-gray-200 py-2">
-                <Link href="#mwanga-introduction">Introduction </Link>
+                <Link href="#amenities-introduction">Introduction </Link>
               </div>
               <div className="border-b-2 border-gray-200 py-2">
-                <Link href="#mwanga-content">Content </Link>
+                <Link href="#amenities-content">Content </Link>
               </div>
               <div className="py-2">
-                <Link href="#mwanga-book">Book Mwanga </Link>
+                <Link href="#amenities-book">Book Your Nook </Link>
               </div>
             </div>
             
@@ -56,8 +57,8 @@ const Amenities = () => {
               {/* Content */}
               <div className="w-full my-2">
                 <div className="p-2 lg:p-4 flex flex-col gap-4 lg:flex-row">
-                  <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428733/DSC06629_tec6rb.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300}height={200} loading="lazy" />
-                  <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428815/DSC06683_vfjnim.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300} height={200} loading="lazy" />
+                  <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428983/DSC02366_zkv5j3.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300}height={200} loading="lazy" />
+                  <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428949/DSC06644_ixjotn.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300} height={200} loading="lazy" />
                 </div>
               </div>
             </div>
@@ -65,7 +66,7 @@ const Amenities = () => {
           {/* End of card 1 */}
           
           {/* Introduction */}
-          <div id='mwanga-introduction' className='w-full flex flex-col lg:flex-row justify-between items-start gap-4 py-4 lg:py-16 border-b-2 border-gray-300'>
+          <div id='amenities-introduction' className='w-full flex flex-col lg:flex-row justify-between items-start gap-4 py-4 lg:py-16 border-b-2 border-gray-300'>
             {/* button */}
             <div className='my-2 flex items-center justify-center lg:w-1/3'>
               <button className="border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
@@ -74,13 +75,14 @@ const Amenities = () => {
               </button>
             </div>
             {/* button end */}            
-            <div className='text-sm lg:text-lg lg:w-2/3'>
-              Mwanga, meaning "Light" in Swahili, is a nook designed to illuminate your mind and spirit. This bright and airy space is filled with natural light, creating an uplifting atmosphere that encourages creativity and clarity. Whether you're journaling your thoughts, planning your day, or simply reflecting, Mwanga provides the perfect environment to inspire fresh ideas and mindful moments. The nook's serene ambiance helps you connect with your inner light, fostering a sense of positivity and focus.
+            <div className='text-sm lg:text-lg lg:w-2/3'>            
+              Welcome to Nooks of Eden, where we redefine the concept of personal and professional spaces. Our additional amenities are thoughtfully designed to cater to your diverse needs, whether you're seeking a quiet retreat for focused work or a serene environment for relaxation and rejuvenation. From high-speed Wi-Fi to cozy reading corners, our amenities are thoughtfully curated to meet your needs and elevate your stay. Whether you're here for a quick escape or an extended retreat, our additional amenities ensure that every moment spent at Nooks of Eden is comfortable, convenient, and truly rejuvenating.
+
             </div>
           </div>
 
           {/* Content */}
-          <div id='mwanga-content' className='w-full flex flex-col lg:flex-row justify-between items-start gap-4 py-4 lg:py-16 '>
+          <div id='amenities-content' className='w-full flex flex-col lg:flex-row justify-between items-start gap-4 py-4 lg:py-16 '>
             {/* button */}
             <div className='my-2 flex items-center justify-center lg:w-1/3'>
               <button className="border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
@@ -90,13 +92,18 @@ const Amenities = () => {
             </div>
             {/* button end */}            
             <div className='text-sm lg:text-lg lg:w-2/3 flex flex-col gap-2 lg:gap-4'>
-              <p>Each space tells its own story, and Mwanga, meaning “Light” in Swahili, is where illumination meets serenity. Designed for those seeking inspiration and renewal, Mwanga is a bright, sunlit sanctuary that awakens the senses and uplifts the spirit.</p>
+              Our additional amenities include:
+              <ul className='list-disc list-inside'>
+                <li>High-Speed Wi-Fi: Stay connected with our reliable and fast internet access, perfect for remote work or streaming your favorite content.</li>
+                <li>Cozy Reading Corners: Immerse yourself in a good book in our comfortable reading nooks, designed for relaxation and quiet contemplation.</li>
+                <li>Refreshment Stations: Enjoy complimentary beverages and snacks at our refreshment stations, keeping you energized throughout your stay.</li>
+                <li>Outdoor Spaces: Experience the beauty of nature in our landscaped outdoor areas, perfect for a leisurely stroll or outdoor work sessions.</li>
+                <li>
+                  Kitchen Access: Take advantage of our fully equipped kitchens, allowing you to prepare your own meals and snacks during your stay.
+                </li>
+              </ul>
+              Our additional amenities are thoughtfully designed to complement your experience at Nooks of Eden. Whether you're seeking a quiet space to focus, a cozy corner to unwind, or convenient facilities to enhance your stay, we have you covered. Explore our range of amenities below and discover how they can elevate your time with us.
 
-              <p>Soft daylight pours gently through wide windows, casting golden warmth across minimalist, calming interiors. The gentle interplay of natural light and soothing textures creates an ambience that feels both pure and energizing, an invitation to breathe deeply and think freely. Mwanga’s refined simplicity encourages focus and flow, allowing ideas to unfold with clarity and purpose.</p>
-
-              <p>This nook is ideal for moments when your mind seeks openness and direction. Writers, designers, entrepreneurs, and visionaries will find it a perfect space for journaling, creative planning, or envisioning new beginnings. It’s also beautifully suited for morning meditation, gratitude practice, or intention setting, as the first light of day infuses the room with a quiet optimism.</p>
-
-              <p>In Mwanga, stillness feels radiant. Whether you’re reflecting on a fresh chapter, organizing your thoughts, or simply savoring the calm, the space reminds you that clarity often begins with light, and that light, when nurtured, becomes insight.</p>
             </div>
           </div>
 
@@ -119,8 +126,8 @@ const Amenities = () => {
               {/* Content */}
               <div className="w-full my-2">
                 <div className="p-2 lg:p-4 flex flex-col gap-4 lg:flex-row">
-                  <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428894/DSC06624_es1fxt.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300}height={200} loading="lazy" />
-                  <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428892/DSC06625_obw6lz.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300} height={200} loading="lazy" />
+                  <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428813/DSC06696_bb0jvd.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300}height={200} loading="lazy" />
+                  <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1756453322/Outdoor_sitting_kvtsnn.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300} height={200} loading="lazy" />
                 </div>
               </div>
             </div>
@@ -128,12 +135,12 @@ const Amenities = () => {
           {/* End of card 2 */}
 
           {/* Book Mwanga */}
-          <div id='mwanga-book' className='w-full flex flex-col lg:flex-row justify-between items-start gap-4 py-4 lg:py-16 border-t-2 border-gray-300'>
+          <div id='amenities-book' className='w-full flex flex-col lg:flex-row justify-between items-start gap-4 py-4 lg:py-16 border-t-2 border-gray-300'>
             {/* button */}
             <div className='my-2 flex items-center justify-center lg:w-1/3'>
               <button className="border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
                 <CgEditBlackPoint />
-                Book Mwanga
+                Book Your nook
               </button>
             </div>
             {/* button end */}            
@@ -142,18 +149,25 @@ const Amenities = () => {
                 {/* review */}
                 <div className='flex flex-col gap-4 bg-[#f6f4ed] p-6 rounded-xl mb-4'>
                   <div className='text-md'>
-                    Every detail from concept to execution was flawless. The space feels both elevated and deeply personal.
+                    I loved the extra touches at Nooks of Eden, the kitchen access was convenient, the coffee and tea station refreshing, and the outdoor lounge the perfect spot to unwind and reflect.
                   </div>
                   <div className='w-full my-2 h-0.5 bg-gray-200'></div>
                   <div className="flex gap-4">
                     <Avatar className="rounded-full">
                       <AvatarImage
-                        src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761423602/2149009406_uk4yie.jpg"
+                        src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761543876/74492_h3rkgx.jpg"
                         alt="Avatar"
                       />
                       <AvatarFallback>ER</AvatarFallback>
                     </Avatar> 
-                    <div className='text-md'>Product Manager, Nairobi Kenya</div>
+                    <div className='text-md'>
+                      <div className='font-bold'>
+                        Lydia Chepkorir
+                      </div>
+                      <div className='text-sm text-gray-600'>
+                        Content Creator, Nairobi Kenya.
+                      </div>
+                    </div>
                   </div>
                   <div>
                     {/* rating */}
@@ -163,7 +177,7 @@ const Amenities = () => {
                         <FaStar />
                         <FaStar />
                         <FaStar />
-                        <FaStar className='text-gray-300' />
+                        <FaStar />
                       </div>
                       <div className="h-0.5 bg-gray-200 w-full"></div>
                     </div>                    
@@ -171,7 +185,7 @@ const Amenities = () => {
                   
                 </div>
                 <div className='text-sm lg:text-lg'>
-                  To experience the uplifting ambiance of the Mwanga nook, simply <Link href="/book" className="text-green-900 underline">book your session </Link> through our website. Mwanga is available for individual use, providing a bright and inspiring space for your personal growth and creativity.
+                  To experience the uplifting ambiance of the Nooks of Eden, simply <Link href="/book" className="text-green-900 underline">book your session </Link> through our website. Our Nooks are available for individual use, providing a bright and inspiring space for your personal growth and creativity.
                 </div>
                 <div className='flex gap-4 my-4'>
                   <button className='text-white text-sm lg:text-lg px-4 lg:px-6 py-3 rounded-full flex gap-2 items-center p-4 bg-green-900 hover:gap-3 transition-all duration-300 ease-in-out'>

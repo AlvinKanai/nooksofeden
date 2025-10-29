@@ -142,7 +142,7 @@ const AmaniPage = () => {
                 {/* review */}
                 <div className='flex flex-col gap-4 bg-[#f6f4ed] p-6 rounded-xl mb-4'>
                   <div className='text-md'>
-                    I’m constantly juggling ideas and deadlines, but my time in Amani gave me the quiet focus I didn’t know I needed. The peaceful atmosphere helped me slow down, organize my thoughts, and find fresh inspiration for my next project.
+                    Amani gave me the quiet focus I didn’t know I needed. The peaceful atmosphere helped me slow down, organize my thoughts, and find fresh inspiration for my next project.
                   </div>
                   <div className='w-full my-2 h-0.5 bg-gray-200'></div>
                   <div className="flex gap-4">
@@ -153,7 +153,10 @@ const AmaniPage = () => {
                       />
                       <AvatarFallback>MS</AvatarFallback>
                     </Avatar> 
-                    <div className='text-md'>Naomi Wanjiru, Marketing Strategist</div>
+                    <div className='text-md'>
+                      <div className='font-bold'>Mary Smith</div>
+                      <div className='text-sm text-gray-600'>Freelance Writer, Nairobi Kenya.</div>
+                    </div>
                   </div>
                   <div>
                     {/* rating */}
@@ -163,7 +166,7 @@ const AmaniPage = () => {
                         <FaStar />
                         <FaStar />
                         <FaStar />
-                        <FaStar className='text-gray-300' />
+                        <FaStar />
                       </div>
                       <div className="h-0.5 bg-gray-200 w-full"></div>
                     </div>                    

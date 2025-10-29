@@ -15,23 +15,23 @@ const ShangwePage = () => {
           <div className="w-full flex flex-col lg:flex-row gap-4 justify-between items-center mb-4">
             <div className='flex flex-col items-start w-full lg:w-1/2'>
               <h1 className="text-3xl lg:text-4xl font-bold font-serif text-center">
-                Mwanga (Light)
+                Shangwe (Joy)
               </h1>
               {/* description */}
               <div className="text-sm lg:text-lg text-justify text-gray-700 mt-4">
-                A bright and uplifting nook that sparks creativity and clarity. Perfect for journaling, planning, or reflection, Mwanga inspires fresh ideas and mindful moments.
+                A restorative nook for rest and renewal. While it supports work and journaling, Shangwe is suited for quiet pauses, relaxation, and joyful unwinding, promoting a sense of calm.
               </div>
             </div>
             {/* toc */}
             <div className="bg-[#f7f5ef] border-2 border-white p-6 flex flex-col gap-2 rounded-2xl w-full lg:w-1/3">
               <div className="border-b-2 border-gray-200 py-2">
-                <Link href="#mwanga-introduction">Introduction </Link>
+                <Link href="#shangwe-introduction">Introduction </Link>
               </div>
               <div className="border-b-2 border-gray-200 py-2">
-                <Link href="#mwanga-content">Content </Link>
+                <Link href="#shangwe-content">Content </Link>
               </div>
               <div className="py-2">
-                <Link href="#mwanga-book">Book Mwanga </Link>
+                <Link href="#shangwe-book">Book Shangwe </Link>
               </div>
             </div>
             
@@ -56,8 +56,8 @@ const ShangwePage = () => {
               {/* Content */}
               <div className="w-full my-2">
                 <div className="p-2 lg:p-4 flex flex-col gap-4 lg:flex-row">
-                  <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428733/DSC06629_tec6rb.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300}height={200} loading="lazy" />
-                  <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428815/DSC06683_vfjnim.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300} height={200} loading="lazy" />
+                  <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428837/DSC06562_y8l5py.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300}height={200} loading="lazy" />
+                  <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428728/DSC06677_lxgheo.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300} height={200} loading="lazy" />
                 </div>
               </div>
             </div>
@@ -65,7 +65,7 @@ const ShangwePage = () => {
           {/* End of card 1 */}
           
           {/* Introduction */}
-          <div id='mwanga-introduction' className='w-full flex flex-col lg:flex-row justify-between items-start gap-4 py-4 lg:py-16 border-b-2 border-gray-300'>
+          <div id='shangwe-introduction' className='w-full flex flex-col lg:flex-row justify-between items-start gap-4 py-4 lg:py-16 border-b-2 border-gray-300'>
             {/* button */}
             <div className='my-2 flex items-center justify-center lg:w-1/3'>
               <button className="border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
@@ -75,12 +75,13 @@ const ShangwePage = () => {
             </div>
             {/* button end */}            
             <div className='text-sm lg:text-lg lg:w-2/3'>
-              Mwanga, meaning "Light" in Swahili, is a nook designed to illuminate your mind and spirit. This bright and airy space is filled with natural light, creating an uplifting atmosphere that encourages creativity and clarity. Whether you're journaling your thoughts, planning your day, or simply reflecting, Mwanga provides the perfect environment to inspire fresh ideas and mindful moments. The nook's serene ambiance helps you connect with your inner light, fostering a sense of positivity and focus.
+              Shangwe, meaning "Joy" in Swahili, is a sanctuary designed for those moments when the soul seeks rest and rejuvenation. This nook invites you to step away from the hustle and bustle of daily life and immerse yourself in an atmosphere of tranquility and delight. From the moment you enter Shangwe, you are enveloped in a sense of calm that encourages you to let go of stress and embrace the present moment. The space is thoughtfully curated with soft lighting, comfortable seating, and natural elements that create a harmonious environment for relaxation.
+
             </div>
           </div>
 
           {/* Content */}
-          <div id='mwanga-content' className='w-full flex flex-col lg:flex-row justify-between items-start gap-4 py-4 lg:py-16 '>
+          <div id='shangwe-content' className='w-full flex flex-col lg:flex-row justify-between items-start gap-4 py-4 lg:py-16 '>
             {/* button */}
             <div className='my-2 flex items-center justify-center lg:w-1/3'>
               <button className="border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
@@ -90,13 +91,11 @@ const ShangwePage = () => {
             </div>
             {/* button end */}            
             <div className='text-sm lg:text-lg lg:w-2/3 flex flex-col gap-2 lg:gap-4'>
-              <p>Each space tells its own story, and Mwanga, meaning “Light” in Swahili, is where illumination meets serenity. Designed for those seeking inspiration and renewal, Mwanga is a bright, sunlit sanctuary that awakens the senses and uplifts the spirit.</p>
+              <p>The Shangwe nook is thoughtfully equipped with a range of amenities designed to enhance your experience of rest and renewal. Each element has been carefully selected to create an environment that nurtures relaxation and joy. Shangwe is more than just a physical space; it's an invitation to reconnect with your inner joy. Here, you can indulge in light journaling, practice mindfulness, or simply sit in stillness and allow yourself to be fully present. The nook is designed to support your journey towards relaxation and happiness, providing a peaceful retreat where joy can flourish.</p>
 
-              <p>Soft daylight pours gently through wide windows, casting golden warmth across minimalist, calming interiors. The gentle interplay of natural light and soothing textures creates an ambience that feels both pure and energizing, an invitation to breathe deeply and think freely. Mwanga’s refined simplicity encourages focus and flow, allowing ideas to unfold with clarity and purpose.</p>
+              <p>Bathed in soft, warm light and adorned with soothing natural tones, Shangwe exudes a sense of calm that encourages relaxation and joyful unwinding. The space is thoughtfully curated with plush seating, gentle textures, and elements of nature that foster a deep connection to serenity. Whether you're curling up with a good book, practicing mindfulness, or simply taking a moment to breathe, Shangwe provides the perfect backdrop for restorative pauses.</p>
 
-              <p>This nook is ideal for moments when your mind seeks openness and direction. Writers, designers, entrepreneurs, and visionaries will find it a perfect space for journaling, creative planning, or envisioning new beginnings. It’s also beautifully suited for morning meditation, gratitude practice, or intention setting, as the first light of day infuses the room with a quiet optimism.</p>
-
-              <p>In Mwanga, stillness feels radiant. Whether you’re reflecting on a fresh chapter, organizing your thoughts, or simply savoring the calm, the space reminds you that clarity often begins with light, and that light, when nurtured, becomes insight.</p>
+              <p>In Shangwe, joy is found in the simplicity of being present. It’s a space that nurtures the heart and soothes the mind, reminding us that sometimes, the most profound happiness comes from embracing stillness and allowing ourselves the grace to simply be.</p>
             </div>
           </div>
 
@@ -119,8 +118,8 @@ const ShangwePage = () => {
               {/* Content */}
               <div className="w-full my-2">
                 <div className="p-2 lg:p-4 flex flex-col gap-4 lg:flex-row">
-                  <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428894/DSC06624_es1fxt.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300}height={200} loading="lazy" />
-                  <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428892/DSC06625_obw6lz.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300} height={200} loading="lazy" />
+                  <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428950/DSC06666_q0kaj6.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300}height={200} loading="lazy" />
+                  <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428728/DSC06581_h4v8bj.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300} height={200} loading="lazy" />
                 </div>
               </div>
             </div>
@@ -128,12 +127,12 @@ const ShangwePage = () => {
           {/* End of card 2 */}
 
           {/* Book Mwanga */}
-          <div id='mwanga-book' className='w-full flex flex-col lg:flex-row justify-between items-start gap-4 py-4 lg:py-16 border-t-2 border-gray-300'>
+          <div id='shangwe-book' className='w-full flex flex-col lg:flex-row justify-between items-start gap-4 py-4 lg:py-16 border-t-2 border-gray-300'>
             {/* button */}
             <div className='my-2 flex items-center justify-center lg:w-1/3'>
               <button className="border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
                 <CgEditBlackPoint />
-                Book Mwanga
+                Book Shangwe
               </button>
             </div>
             {/* button end */}            
@@ -142,18 +141,23 @@ const ShangwePage = () => {
                 {/* review */}
                 <div className='flex flex-col gap-4 bg-[#f6f4ed] p-6 rounded-xl mb-4'>
                   <div className='text-md'>
-                    Every detail from concept to execution was flawless. The space feels both elevated and deeply personal.
+                    Shangwe provided the perfect escape from my busy schedule. The serene environment allowed me to relax and recharge, and I left feeling truly joyful and refreshed.
                   </div>
                   <div className='w-full my-2 h-0.5 bg-gray-200'></div>
                   <div className="flex gap-4">
                     <Avatar className="rounded-full">
                       <AvatarImage
-                        src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761423602/2149009406_uk4yie.jpg"
+                        src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761543894/38086167_8600477_rfit6h.jpg"
                         alt="Avatar"
                       />
                       <AvatarFallback>ER</AvatarFallback>
                     </Avatar> 
-                    <div className='text-md'>Product Manager, Nairobi Kenya</div>
+                    <div className='text-md'>
+                      <div className='font-bold'>Michael Were</div>
+                      <div className='text-sm text-gray-600'>
+                        Wellness Coach, Nairobi Kenya
+                      </div>
+                    </div>
                   </div>
                   <div>
                     {/* rating */}
@@ -163,7 +167,7 @@ const ShangwePage = () => {
                         <FaStar />
                         <FaStar />
                         <FaStar />
-                        <FaStar className='text-gray-300' />
+                        <FaStar />
                       </div>
                       <div className="h-0.5 bg-gray-200 w-full"></div>
                     </div>                    
@@ -171,7 +175,7 @@ const ShangwePage = () => {
                   
                 </div>
                 <div className='text-sm lg:text-lg'>
-                  To experience the uplifting ambiance of the Mwanga nook, simply <Link href="/book" className="text-green-900 underline">book your session </Link> through our website. Mwanga is available for individual use, providing a bright and inspiring space for your personal growth and creativity.
+                  To experience the uplifting ambiance of the Shangwe nook, simply <Link href="/book" className="text-green-900 underline">book your session </Link> through our website. Shangwe is available for individual use, providing a bright and inspiring space for your personal growth and creativity.
                 </div>
                 <div className='flex gap-4 my-4'>
                   <button className='text-white text-sm lg:text-lg px-4 lg:px-6 py-3 rounded-full flex gap-2 items-center p-4 bg-green-900 hover:gap-3 transition-all duration-300 ease-in-out'>
