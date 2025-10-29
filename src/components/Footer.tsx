@@ -3,10 +3,9 @@ import React, { useEffect, useRef, useState } from "react";
 import { ArrowRight } from "lucide-react";
 
 const footerItems = [
-  { label: "Home", href: "#" },
-  { label: "Services", href: "#services" },
-  { label: "Testimonials", href: "#testimonials" },
-  { label: "Nooks", href: "#nooks" },
+  { label: "Home", href: "/" },
+  { label: "Nooks", href: "/our-nooks" },
+  { label: "Contact Us", href: "https://api.whatsapp.com/send/?phone=254740763453&text&type=phone_number&app_absent=0" },
 ];
 
 export default function Footer() {
@@ -87,7 +86,7 @@ export default function Footer() {
 
             {/* CTA */}
             <a
-              href="#get-started"
+              href="/book"
               className={[
                 "ml-2 inline-flex items-center gap-2 rounded-full text-sm sm:text-base font-medium px-5 py-2",
                 "bg-[#123C2E] text-white hover:brightness-105 transition duration-200",

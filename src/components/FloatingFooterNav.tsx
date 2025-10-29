@@ -4,10 +4,9 @@ import { useFloatingById } from "@/hooks/useFooterFloating";
 import { useState, useEffect } from "react";
 
 const items = [
-  { label: "Home", href: "#" },
-  { label: "Services", href: "#services" },
-  { label: "Testimonials", href: "#testimonials" },
-  { label: "Nooks", href: "#nooks" },
+  { label: "Home", href: "/" },
+  { label: "Nooks", href: "/our-nooks" },
+  { label: "Contact Us", href: "https://api.whatsapp.com/send/?phone=254740763453&text&type=phone_number&app_absent=0" },
 ];
 
 export default function FloatingFooterNav() {
@@ -67,7 +66,7 @@ export default function FloatingFooterNav() {
               ))}
 
               <a
-                href="#get-started"
+                href="/book"
                 onClick={handleItemClick}
                 className="ml-1 inline-flex items-center gap-2 bg-[#123C2E] text-white text-sm font-medium hover:brightness-110 transition px-4 py-2 rounded-full"
               >
@@ -123,7 +122,7 @@ export default function FloatingFooterNav() {
         ))}
 
         <a
-          href="#get-started"
+          href="/book"
           className="ml-2 inline-flex items-center gap-2 rounded-full bg-[#123C2E] text-white text-sm font-medium px-6 py-3 hover:brightness-110 transition-all duration-200 shadow-sm focus:outline-none focus:ring-2 focus:ring-[#123C2E] focus:ring-offset-2 focus:ring-offset-white"
         >
           Get Started <ArrowRight size={16} />

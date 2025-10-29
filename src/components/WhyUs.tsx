@@ -43,11 +43,11 @@ const WhyUs = () => {
     <section className="my-6">
       <div className="flex flex-col justify-center items-center gap-8 p-12 lg:px-56">
         {/* title */}
-        <div className="text-4xl lg:text-5xl font-bold text-center">
+        <div className="text-3xl lg:text-5xl text-center font-serif">
           Why Nooks of Eden?
         </div>
         {/* description */}
-        <div className="text-center text-lg lg:w-2/3 text-gray-500">
+        <div className="text-center text-lg lg:w-2/3">
           At Nooks of Eden, we offer more than just spaces. We provide sanctuaries designed for focus, connection and rejuvenation. Whether you're seeking a quiet corner for reflection, a vibrant space for collaboration or a peaceful haven to recharge, our nooks are thoughtfully curated to meet your needs.
         </div>
         {/* reasons */}

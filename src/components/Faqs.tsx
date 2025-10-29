@@ -12,17 +12,13 @@ import {
 export default function FAQHero() {
 
   return (
-    <section className="relative py-24 md:py-36 bg-[#ecebe4] w-full">
-      <div className="container mx-auto max-w-6xl px-4">
-        <div className="text-center">
-          <h1 className="text-4xl lg:text-5xl font-bold ">
-            Your Questions, Answered Clearly
-          </h1>
-          <p className="mt-4 max-w-2xl mx-auto text-lg md:text-base text-gray-600">
-            Find answers to common questions about our spaces, bookings, and what
-            to expect during your visit. If you don't find what you're looking
-            for, please get in touch!
-          </p>
+    <section className="w-full bg-[#ecebe4]">
+      <div className="flex flex-col justify-center items-center gap-8 md:p-8 p-4 py-10 lg:px-56 lg:py-24">
+        <h1 className="text-3xl lg:text-5xl font-serif">
+          Your Questions, Answered Clearly
+        </h1>
+        <div className="text-center text-sm lg:text-lg lg:w-2/3">
+          Find answers to common questions about our nooks, booking process, amenities, and more. We're here to help you make the most of your serene experience at Nooks of Eden.
         </div>
 
         <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
@@ -31,7 +27,7 @@ export default function FAQHero() {
             <div className="rounded-2xl overflow-hidden shadow-2xl">
               <div className="relative h-80 md:h-[420px] bg-black backdrop-blur-md">
                 <Image
-                  src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1756453318/Lounge_agqdhy.jpg"
+                  src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428725/DSC06679_tlgy2a.jpg"
                   alt="quote bg"
                   fill
                   style={{ objectFit: "cover", filter: "brightness(0.55)" }}
@@ -39,23 +35,12 @@ export default function FAQHero() {
 
                 {/* Overlay content */}
                 <div className="absolute inset-0 flex flex-col items-center justify-center text-center px-8">
-                  <span className="text-white font-bold text-5xl">"</span>
-                  <div className="text-white text-2xl md:text-3xl">
+                  <span className="text-white font-bold font-serif text-5xl">"</span>
+                  <div className="text-white font-serif text-2xl md:text-3xl">
                     "Solitude is the furnace
                     <br /> of transformation"
-                  </div>
-
-                  <div className="mt-6 flex items-center gap-3 text-sm text-white">
-                    <div className="w-8 h-8 rounded-full overflow-hidden border-2 border-gray-200 contain-layout">
-                      <Image
-                        src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1756453318/Lounge_agqdhy.jpg"
-                        alt="avatar"
-                        width={32}
-                        height={32}
-                      />
-                    </div>
-                    <div className="text-lg text-white">Henri Nouwel</div>
-                  </div>
+                  </div>                  
+                  <div className="text-lg text-white">Henri Nouwel</div>
                 </div>
               </div>
             </div>

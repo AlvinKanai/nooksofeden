@@ -3,9 +3,7 @@
 import React from 'react'
 import Image from "next/image";
 import Link from "next/link";
-import { FaStar } from "react-icons/fa";
 import { PiArrowUpRightBold } from "react-icons/pi";
-import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 
 const NooksPage = () => {
   return (
@@ -14,8 +12,9 @@ const NooksPage = () => {
         <div className='bg-linear-180 from-[#ecebe4e7] to-[#f7f4f200] rounded-4xl p-4 py-10 md:p-7 lg:p-28'>
           {/* header text */}
           <div className='flex flex-col gap-4 items-center'>
-            <h1 className='text-3xl lg:text-6xl font-bold gap-2 font-serif'>Explore Our Nooks</h1>
-            <p className='text-sm lg:text-lg text-center mb-10 lg:w-2/3'>Every room is thoughtfully designed to blend serenity, ambience, and function. Inspired by earth tones and natural textures, our spaces are equipped with cozy recliner seats, floor pillows, soft blankets, stress balls, concentration mazes, coloring activities, puzzles, and word searches, all to encourage calm, creativity, and reflection.
+            <h1 className='text-3xl lg:text-5xl gap-2 font-serif'>Explore Our Nooks</h1>
+            <p className='text-sm lg:text-lg text-center mb-10 lg:w-2/3'>
+            Every room is thoughtfully designed to blend serenity, ambience, and function. Inspired by earth tones and natural textures, our spaces are equipped with cozy recliner seats, floor pillows, soft blankets, stress balls, concentration mazes, coloring activities, puzzles, and word searches, all to encourage calm, creativity, and reflection.
             </p>
           </div>
           {/* cards */}

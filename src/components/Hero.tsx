@@ -1,12 +1,11 @@
 "use client";
 
-import Image from 'next/image'
 import React from 'react'
 import Link from 'next/link'
 import { FaArrowRight, FaStar } from 'react-icons/fa'
-import {GoVerified} from 'react-icons/go'
 import { AnimatedTooltip } from "./ui/animated-tooltip";
 import LazyVideo from './LazyVideo';
+import { PiSealCheckDuotone } from "react-icons/pi";
 
 const people = [
   {
@@ -47,11 +46,11 @@ const Hero = () => {
         <div className="flex flex-col gap-6 w-full lg:w-1/2 bg-prmimary">
           <div className="flex gap-2 items-center p-2 rounded-full border-1 border-grey-50 w-fit">
             <div>
-              <GoVerified />
+              <PiSealCheckDuotone />
             </div>
             <span className="uppercase tracking-wide">Nooks of Eden</span>
           </div>
-          <div className='text-3xl lg:text-6xl font-bold flex items-center gap-2 font-serif'>
+          <div className='text-3xl lg:text-6xl flex items-center gap-2 font-serif'>
             Where serenity meets inner peace
           </div>
           {/* description */}
