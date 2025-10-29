@@ -56,7 +56,7 @@ const Testimonials = () => {
           Trusted by our clients
         </h1>
         {/* description */}
-        <div className="text-center text-lg lg:w-2/3">
+        <div className="text-center text-sm lg:text-lg lg:w-2/3">
           Our commitment to excellence has earned us the trust and satisfaction of our valued clients. Here's what they have to say about their experiences with us.
         </div>
         <div

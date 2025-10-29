@@ -5,6 +5,7 @@ import { CgEditBlackPoint } from "react-icons/cg";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import LazyVideo from '@/components/LazyVideo';
 import { FaArrowRight, FaStar } from 'react-icons/fa'
+import { RxArrowRight } from 'react-icons/rx';
 
 const BarakaPage = () => {
   return (
@@ -14,7 +15,7 @@ const BarakaPage = () => {
           {/* header text */}
           <div className="w-full flex flex-col lg:flex-row gap-4 justify-between items-center mb-4">
             <div className='flex flex-col items-start w-full lg:w-1/2'>
-              <h1 className="text-3xl lg:text-4xl font-bold font-serif text-center">
+              <h1 className="text-3xl lg:text-4xl font-serif text-center">
                 Baraka (Blessing)
               </h1>
               {/* description */}
@@ -181,14 +182,14 @@ const BarakaPage = () => {
                   To experience the uplifting ambiance of the Baraka nook, simply <Link href="/book" className="text-green-900 underline">book your session </Link> through our website. Baraka is available for individual use, providing a bright and inspiring space for your personal growth and creativity.
                 </div>
                 <div className='flex gap-4 my-4'>
-                  <button className='text-white text-sm lg:text-lg px-4 lg:px-6 py-3 rounded-full flex gap-2 items-center p-4 bg-green-900 hover:gap-3 transition-all duration-300 ease-in-out'>
-                    <Link href="/book">Book now</Link>
-                    <FaArrowRight />
-                  </button>
-                  <button className='text-white text-sm lg:text-lg px-4 lg:px-6 py-3 rounded-full flex gap-2 items-center bg-[#BA6D4E] hover:gap-3 transition-all duration-300 ease-in-out'>
-                    <Link href="/our-nooks">See All Nooks</Link>
-                    <FaArrowRight />
-                  </button>
+                  <Link href="/book" className='text-white text-sm lg:text-lg px-6 py-3 rounded-full flex gap-2 items-center p-4 bg-green-900 border-white border-2 shadow-md hover:gap-3 transition-all duration-300 ease-in-out'>
+                    Book now
+                    <RxArrowRight />
+                  </Link>
+                  <Link href="/our-nooks" className='text-green-900 shadow-md border-2 border-white text-sm lg:text-lg px-6 py-3 rounded-full flex gap-2 items-center bg-[#f6f4ed] hover:gap-3 transition-all duration-300 ease-in-out'>
+                    See more nooks
+                    <RxArrowRight />
+                  </Link>
                 </div>
 
               </div>

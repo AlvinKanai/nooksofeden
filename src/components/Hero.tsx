@@ -2,10 +2,11 @@
 
 import React from 'react'
 import Link from 'next/link'
-import { FaArrowRight, FaStar } from 'react-icons/fa'
+import { FaStar } from 'react-icons/fa'
 import { AnimatedTooltip } from "./ui/animated-tooltip";
 import LazyVideo from './LazyVideo';
 import { PiSealCheckDuotone } from "react-icons/pi";
+import { RxArrowRight } from "react-icons/rx";
 
 const people = [
   {
@@ -43,12 +44,12 @@ const Hero = () => {
     <section className="md:mx-10 lg:mx-36 mx-4">
       <div className="rounded-4xl flex flex-col lg:flex-row justify-between items-center lg:gap-24 gap-10 p-4 py-10 md:p-7 lg:p-28 bg-linear-180 from-[#ecebe4e7] to-[#f7f4f200] w-full">
         {/* content */}
-        <div className="flex flex-col gap-6 w-full lg:w-1/2 bg-prmimary">
-          <div className="flex gap-2 items-center p-2 rounded-full border-1 border-grey-50 w-fit">
+        <div className="flex flex-col gap-6 w-full lg:w-1/2">
+          <div className="flex gap-2 items-center p-2 rounded-full border-1 border-white shadow-md bg-[#f6f4ed] w-fit">
             <div>
-              <PiSealCheckDuotone />
+              <PiSealCheckDuotone className='text-xl' />
             </div>
-            <span className="uppercase tracking-wide">Nooks of Eden</span>
+            <span className="uppercase tracking-wider font-semibold">Nooks of Eden</span>
           </div>
           <div className='text-3xl lg:text-6xl flex items-center gap-2 font-serif'>
             Where serenity meets inner peace
@@ -60,14 +61,14 @@ const Hero = () => {
           </div>
           {/* buttons */}
           <div className='flex gap-4'>
-            <button className='text-white text-sm lg:text-lg px-4 lg:px-6 py-3 rounded-full flex gap-2 items-center p-4 bg-green-900 hover:gap-3 transition-all duration-300 ease-in-out'>
-              <Link href="/book">Book now</Link>
-              <FaArrowRight />
-            </button>
-            <button className='text-white text-sm lg:text-lg px-4 lg:px-6 py-3 rounded-full flex gap-2 items-center bg-[#BA6D4E] hover:gap-3 transition-all duration-300 ease-in-out'>
-              <Link href="#services">Our Services</Link>
-              <FaArrowRight />
-            </button>
+            <Link href="/book" className='text-white text-sm lg:text-lg px-6 py-3 rounded-full flex gap-2 items-center p-4 bg-green-900 border-white border-2 shadow-md hover:gap-3 transition-all duration-300 ease-in-out'>
+              Get started
+              <RxArrowRight />
+            </Link>
+            <Link href="/#services" className='text-green-900 shadow-md border-2 border-white text-sm lg:text-lg px-6 py-3 rounded-full flex gap-2 items-center bg-[#f6f4ed] hover:gap-3 transition-all duration-300 ease-in-out'>
+              Our Services
+              <RxArrowRight />
+            </Link>
           </div>
           {/* line */}
           <div>

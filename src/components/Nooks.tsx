@@ -2,17 +2,17 @@ import * as React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { PiArrowUpRightBold } from "react-icons/pi";
-import { FaArrowRight } from 'react-icons/fa'
+import { RxArrowRight } from "react-icons/rx";
 
 const Nooks = () => {
   return (
     <section id="nooks" className="w-full">
-      <div className="flex flex-col justify-center items-center gap-8 md:p-8 p-4 py-10 lg:px-96 lg:py-24">
+      <div className="flex flex-col justify-center items-center gap-4 md:p-8 p-4 py-10 lg:px-72 lg:py-24">
         {/* title */}
         <div className="text-3xl lg:text-5xl font-serif">Explore our Nooks</div>
         {/* description */}
         <div className="text-center text-sm lg:text-lg lg:w-2/3">
-          Discover our collection of serene nooks, each thoughtfully designed to provide a unique ambiance that nurtures focus, creativity, and tranquility. Whether you're seeking a bright space to inspire new ideas or a calming retreat for deep concentration, our nooks offer the perfect environment to suit your needs.
+          Discover our carefully curated nooks, each designed to provide a unique atmosphere that caters to different moods and needs. Whether you're looking for a bright and energizing space or a calm and serene environment, our nooks offer the perfect setting for your personal or professional activities.
         </div>
         {/* cards */}
         <div className="w-full">
@@ -201,13 +201,13 @@ const Nooks = () => {
           </div>
         </div>
         <div className='flex gap-4'>
-          <Link href="/book" className='text-white text-sm lg:text-lg px-6 py-3 rounded-full flex gap-2 items-center p-4 bg-green-900 hover:gap-3 transition-all duration-300 ease-in-out'>
+          <Link href="/book" className='text-white text-sm lg:text-lg px-6 py-3 rounded-full flex gap-2 items-center p-4 bg-green-900 border-white border-2 shadow-md hover:gap-3 transition-all duration-300 ease-in-out'>
             Book now
-            <FaArrowRight />
+            <RxArrowRight />
           </Link>
-          <Link href="/our-nooks" className='text-white text-sm lg:text-lg px-6 py-3 rounded-full flex gap-2 items-center bg-[#BA6D4E] hover:gap-3 transition-all duration-300 ease-in-out'>
+          <Link href="/our-nooks" className='text-green-900 shadow-md border-2 border-white text-sm lg:text-lg px-6 py-3 rounded-full flex gap-2 items-center bg-[#f6f4ed] hover:gap-3 transition-all duration-300 ease-in-out'>
             See more nooks
-            <FaArrowRight />
+            <RxArrowRight />
           </Link>
         </div>
       </div>
