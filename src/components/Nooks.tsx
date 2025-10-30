@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { PiArrowUpRightBold } from "react-icons/pi";
 import { RxArrowRight } from "react-icons/rx";
+import LazyVideo from "./LazyVideo";
 
 const Nooks = () => {
   return (
@@ -38,7 +39,7 @@ const Nooks = () => {
                 {/* Content */}
                 <div className="w-full flex flex-col my-2">
                   <div className="p-2 lg:p-4">
-                    <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428815/DSC06683_vfjnim.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300} height={200} loading="lazy" />
+                    <LazyVideo src="https://res.cloudinary.com/dz7zc7qvb/video/upload/v1761803857/Mwanga_with_person_-_Made_with_Clipchamp_1_pcgeo5.mp4" className="w-full object-cover rounded-xl h-48 lg:h-96" width={200} height={400} autoPlay muted loop playsInline />
                   </div>
                   {/* content */}
                   <div className="flex flex-col gap-2 p-2 lg:p-4">
@@ -82,7 +83,7 @@ const Nooks = () => {
                 {/* Content */}
                 <div className="w-full flex flex-col my-2">
                   <div className="p-2 lg:p-4">
-                    <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761492272/DSC06616_gfalnb.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300} height={200} loading="lazy" />
+                    <LazyVideo src="https://res.cloudinary.com/dz7zc7qvb/video/upload/v1761803779/Amani_-_Made_with_Clipchamp_1_wa9rzn.mp4" className="w-full object-cover rounded-xl h-48 lg:h-96" width={200} height={400} autoPlay muted loop playsInline />
                   </div>
                   {/* content */}
                   <div className="flex flex-col gap-2 p-2 lg:p-4">
@@ -127,8 +128,7 @@ const Nooks = () => {
                 <div className="w-full flex flex-col my-2">
                   
                   <div className="p-2 lg:p-4">
-
-                    <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428837/DSC06562_y8l5py.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300} height={200} loading="lazy" />
+                    <LazyVideo src="https://res.cloudinary.com/dz7zc7qvb/video/upload/v1761803829/Playdate_-_Made_with_Clipchamp_sourxu.mp4" className="w-full object-cover rounded-xl h-48 lg:h-96" width={200} height={400} autoPlay muted loop playsInline />
                   </div>
                   {/* content */}
                   <div className="flex flex-col gap-2 p-2 lg:p-4">
@@ -173,7 +173,7 @@ const Nooks = () => {
                 {/* Content */}
                 <div className="w-full flex flex-col my-2">
                   <div className="p-2 lg:p-4">
-                    <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428810/DSC06547_jfjw4g.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300} height={200} loading="lazy" />
+                    <LazyVideo src="https://res.cloudinary.com/dz7zc7qvb/video/upload/v1761803795/Baraka_with_person_-_Made_with_Clipchamp_1_hv8gid.mp4" className="w-full object-cover rounded-xl h-48 lg:h-96" width={200} height={400} autoPlay muted loop playsInline />
                   </div>
                   {/* content */}
                   <div className="flex flex-col gap-2 p-2 lg:p-4">

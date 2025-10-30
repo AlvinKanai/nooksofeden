@@ -57,7 +57,7 @@ const CozyLounge = () => {
               {/* Content */}
               <div className="w-full my-2">
                 <div className="p-2 lg:p-4 flex flex-col gap-4 lg:flex-row">
-                  <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428922/DSC06745_heylbh.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300}height={200} loading="lazy" />
+                  <LazyVideo src="https://res.cloudinary.com/dz7zc7qvb/video/upload/v1761803833/Cozy_Lounge_-_Made_with_Clipchamp_1_qbdtw6.mp4" className='w-full object-cover rounded-xl h-48 lg:h-96'  width={300}height={200} autoPlay muted loop playsInline />
                   <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428941/DSC06711_gkp5ot.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300} height={200} loading="lazy" />
                 </div>
               </div>

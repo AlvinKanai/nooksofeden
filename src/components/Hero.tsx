@@ -92,8 +92,8 @@ const Hero = () => {
         <div className="w-full lg:w-1/2 gap-4 flex flex-col items-start">
           {/* videos */}
           <div className='flex gap-4 w-1/2 lg:w-full'>
-            <LazyVideo src="https://res.cloudinary.com/dz7zc7qvb/video/upload/v1761299042/nooks2_-_Made_with_Clipchamp_c2edbp.mp4" className="rounded-2xl lg:w-1/2" width={200} height={400} autoPlay muted loop playsInline />
-            <LazyVideo src="https://res.cloudinary.com/dz7zc7qvb/video/upload/v1761299050/nooks1_-_Made_with_Clipchamp_qygxhp.mp4" className="rounded-2xl lg:w-1/2" width={200} height={400} autoPlay muted loop playsInline />
+            <LazyVideo src="https://res.cloudinary.com/dz7zc7qvb/video/upload/v1761804105/General_-_Made_with_Clipchamp_1_lyxpl5.mp4" className="rounded-2xl lg:w-1/2" width={200} height={400} autoPlay muted loop playsInline />
+            <LazyVideo src="https://res.cloudinary.com/dz7zc7qvb/video/upload/v1761803984/Imani_-_Made_with_Clipchamp_igxwpk.mp4" className="rounded-2xl lg:w-1/2" width={200} height={400} autoPlay muted loop playsInline />
           </div>
           {/* clients section */}
           <div className="flex items-center gap-8 mt-6 text-gray-500 w-full">

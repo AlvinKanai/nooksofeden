@@ -57,7 +57,7 @@ const MwangaPage = () => {
               {/* Content */}
               <div className="w-full my-2">
                 <div className="p-2 lg:p-4 flex flex-col gap-4 lg:flex-row">
-                  <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428733/DSC06629_tec6rb.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300}height={200} loading="lazy" />
+                  <LazyVideo src="https://res.cloudinary.com/dz7zc7qvb/video/upload/v1761803779/Amani_-_Made_with_Clipchamp_1_wa9rzn.mp4" className='w-full object-cover rounded-xl h-48 lg:h-96'  width={300}height={200} autoPlay muted loop playsInline />
                   <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428815/DSC06683_vfjnim.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300} height={200} loading="lazy" />
                 </div>
               </div>
@@ -121,7 +121,7 @@ const MwangaPage = () => {
               <div className="w-full my-2">
                 <div className="p-2 lg:p-4 flex flex-col gap-4 lg:flex-row">
                   <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428894/DSC06624_es1fxt.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300}height={200} loading="lazy" />
-                  <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428892/DSC06625_obw6lz.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300} height={200} loading="lazy" />
+                  <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428733/DSC06629_tec6rb.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300} height={200} loading="lazy" />
                 </div>
               </div>
             </div>

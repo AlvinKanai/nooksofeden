@@ -57,7 +57,7 @@ const AmaniPage = () => {
               {/* Content */}
               <div className="w-full my-2">
                 <div className="p-2 lg:p-4 flex flex-col gap-4 lg:flex-row">
-                  <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428893/DSC06632_lfakca.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300}height={200} loading="lazy" />
+                  <LazyVideo src="https://res.cloudinary.com/dz7zc7qvb/video/upload/v1761803784/Mwanga_-_Made_with_Clipchamp_st0o6m.mp4" className='w-full object-cover rounded-xl h-48 lg:h-96'  width={300}height={200} autoPlay muted loop playsInline />
                   <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761542950/DSC06639_wlbith.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300} height={200} loading="lazy" />
                 </div>
               </div>
