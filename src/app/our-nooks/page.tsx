@@ -45,7 +45,7 @@ const NooksPage = () => {
                   </div>
                   {/* content */}
                   <div className="flex flex-col gap-2 p-2 lg:p-4">
-                    <div className="text-md lg:text-xl font-bold font-serif">
+                    <div className="text-md lg:text-xl font-serif">
                       Mwanga (Light)
                     </div>
                     <div className="text-sm lg:text-lg">
@@ -53,10 +53,10 @@ const NooksPage = () => {
                     </div>
                     {/* button */}
                     <div className='my-2 flex items-center justify-center'>
-                      <button className="w-full border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
-                        <Link href="/mwanga">View Mwanga </Link>
+                      <Link href="/mwanga" className="w-full border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
+                        View Mwanga
                         <PiArrowUpRightBold className='text-center' />
-                      </button>
+                      </Link>
                     </div>
                     {/* button end */}
                   </div>
@@ -91,7 +91,7 @@ const NooksPage = () => {
                   </div>
                   {/* content */}
                   <div className="flex flex-col gap-2 p-2 lg:p-4">
-                    <div className="text-md lg:text-xl font-bold font-serif">
+                    <div className="text-md lg:text-xl font-serif">
                       Amani (Peace)
                     </div>
                     <div className="text-sm lg:text-lg">
@@ -99,10 +99,10 @@ const NooksPage = () => {
                     </div>
                     {/* button */}
                     <div className='my-2 flex items-center justify-center'>
-                      <button className="w-full border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
-                        <Link href="/amani">View Amani</Link> 
+                      <Link href="/amani" className="w-full border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
+                        View Amani
                         <PiArrowUpRightBold className='text-center' />
-                      </button>
+                      </Link>
                     </div>
                     {/* button end */}
                   </div>
@@ -139,7 +139,7 @@ const NooksPage = () => {
                   </div>
                   {/* content */}
                   <div className="flex flex-col gap-2 p-2 lg:p-4">
-                    <div className="text-md lg:text-xl font-bold font-serif">
+                    <div className="text-md lg:text-xl font-serif">
                       Imani (Faith)
                     </div>
                     <div className="text-sm lg:text-lg">
@@ -148,10 +148,10 @@ const NooksPage = () => {
 
                     {/* button */}
                     <div className='my-2 flex items-center justify-center'>
-                      <button className="w-full border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
-                        <Link href="/imani">View Imani</Link> 
+                      <Link href="/imani" className="w-full border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
+                        View Imani
                         <PiArrowUpRightBold className='text-center' />
-                      </button>
+                      </Link>
                     </div>
                     {/* button end */}
                   </div>
@@ -186,7 +186,7 @@ const NooksPage = () => {
                   </div>
                   {/* content */}
                   <div className="flex flex-col gap-2 p-2 lg:p-4">
-                    <div className="text-md lg:text-xl font-bold font-serif">
+                    <div className="text-md lg:text-xl font-serif">
                       Baraka (Blessing)
                     </div>
                     <div className="text-sm lg:text-lg">
@@ -195,10 +195,10 @@ const NooksPage = () => {
 
                     {/* button */}
                     <div className='my-2 flex items-center justify-center'>
-                      <button className="w-full border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
-                        <Link href="/baraka">View Baraka</Link> 
+                      <Link href="/baraka" className="w-full border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
+                        View Baraka 
                         <PiArrowUpRightBold className='text-center' />
-                      </button>
+                      </Link>
                     </div>
                     {/* button end */}
                   </div>
@@ -233,7 +233,7 @@ const NooksPage = () => {
                   </div>
                   {/* content */}
                   <div className="flex flex-col gap-2 p-2 lg:p-4">
-                    <div className="text-md lg:text-xl font-bold font-serif">
+                    <div className="text-md lg:text-xl font-serif">
                       Shangwe (Joy)
                     </div>
                     <div className="text-sm lg:text-lg">
@@ -241,10 +241,10 @@ const NooksPage = () => {
                     </div>
                     {/* button */}
                     <div className='my-2 flex items-center justify-center'>
-                      <button className="w-full border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
-                        <Link href="/shangwe">View Shangwe</Link> 
+                      <Link href="/shangwe" className="w-full border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
+                        View Shangwe
                         <PiArrowUpRightBold className='text-center' />
-                      </button>
+                      </Link>
                     </div>
                     {/* button end */}
                   </div>
@@ -279,7 +279,7 @@ const NooksPage = () => {
                   </div>
                   {/* content */}
                   <div className="flex flex-col gap-2 p-2 lg:p-4">
-                    <div className="text-md lg:text-xl font-bold font-serif">
+                    <div className="text-md lg:text-xl font-serif">
                       Tumaini (Hope)
                     </div>
                     <div className="text-sm lg:text-lg">
@@ -287,10 +287,10 @@ const NooksPage = () => {
                     </div>
                     {/* button */}
                     <div className='my-2 flex items-center justify-center'>
-                      <button className="w-full border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
-                        <Link href="/tumaini">View Tumaini</Link> 
+                      <Link href="/tumaini" className="w-full border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
+                        View Tumaini
                         <PiArrowUpRightBold className='text-center' />
-                      </button>
+                      </Link>
                     </div>
                     {/* button end */}
                   </div>
@@ -325,7 +325,7 @@ const NooksPage = () => {
                   </div>
                   {/* content */}
                   <div className="flex flex-col gap-2 p-2 lg:p-4">
-                    <div className="text-md lg:text-xl font-bold font-serif">
+                    <div className="text-md lg:text-xl font-serif">
                       The Cozy Lounge
                     </div>
                     <div className="text-sm lg:text-lg">
@@ -334,10 +334,10 @@ const NooksPage = () => {
 
                     {/* button */}
                     <div className='my-2 flex items-center justify-center'>
-                      <button className="w-full border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
-                        <Link href="/cozy-lounge">View The Cozy Lounge</Link> 
+                      <Link href="/cozy-lounge" className="w-full border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
+                        View The Cozy Lounge
                         <PiArrowUpRightBold className='text-center' />
-                      </button>
+                      </Link>
                     </div>
                     {/* button end */}
                   </div>
@@ -372,7 +372,7 @@ const NooksPage = () => {
                   </div>
                   {/* content */}
                   <div className="flex flex-col gap-2 p-2 lg:p-4">
-                    <div className="text-md lg:text-xl font-bold font-serif">
+                    <div className="text-md lg:text-xl font-serif">
                       Additional Amenities
                     </div>
                     <div className="text-sm lg:text-lg">
@@ -381,10 +381,10 @@ const NooksPage = () => {
 
                     {/* button */}
                     <div className='my-2 flex items-center justify-center'>
-                      <button className="w-full border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
-                        <Link href="/additional-amenities">View Additional Amenities</Link> 
+                      <Link href="/additional-amenities" className="w-full border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
+                        View Additional Amenities
                         <PiArrowUpRightBold className='text-center' />
-                      </button>
+                      </Link>
                     </div>
                     {/* button end */}
                   </div>

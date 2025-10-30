@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import { FaFacebook, FaInstagram, FaTiktok, FaWhatsapp } from 'react-icons/fa';
+import { PiTiktokLogoDuotone, PiWhatsappLogoDuotone, PiInstagramLogoDuotone   } from "react-icons/pi";
+import { TbBrandFacebook } from "react-icons/tb";
 
 const Header = () => {
   return (
@@ -14,25 +15,25 @@ const Header = () => {
           </Link>  
         </div>
         {/* socials */}
-        <div className="hidden md:flex lg:gap-6 text-2xl md:text-xl text-gray-700">
-          <div className="border-r-1 border-l-1 px-4">
+        <div className="hidden md:flex md:gap-10 text-2xl text-green-900">
+          <div className="">
             <a href='https://www.instagram.com/nooksofeden' target='_blank'>
-              <FaInstagram />
+              <PiInstagramLogoDuotone />
             </a>            
           </div>
-          <div className="border-r-1 pr-4">
+          <div className="">
             <a href='https://www.tiktok.com/@nooks.of.eden' target='_blank'>
-              <FaTiktok />
+              <PiTiktokLogoDuotone />
             </a> 
           </div>
-          <div className="border-r-1 pr-4">
+          <div className="">
             <a href='https://www.facebook.com/nooksofeden/' target='_blank'>
-              <FaFacebook />
+              <TbBrandFacebook />
             </a>
           </div>
-          <div className="border-r-1 pr-4">
+          <div className="">
             <a href='https://api.whatsapp.com/send/?phone=254740763453&text&type=phone_number&app_absent=0' target='_blank'> 
-              <FaWhatsapp />
+              <PiWhatsappLogoDuotone />
             </a>
           </div>
         </div>

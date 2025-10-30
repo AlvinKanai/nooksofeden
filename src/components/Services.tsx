@@ -2,7 +2,7 @@ import * as React from "react"
 import Image from "next/image"
 import { FaCouch, FaBaby, FaUsers, FaBrain } from "react-icons/fa";
 import { IoGameController } from "react-icons/io5";
-import { FaArrowRight } from 'react-icons/fa'
+import { RxArrowRight } from "react-icons/rx";
 import TagsCarousel from "./TagsCarousel";
 import Link from "next/link"
 
@@ -136,13 +136,13 @@ const Services = () => {
           <div className="flex flex-col items-center gap-4">
             <span className="text-3xl lg:text-4xl flex items-center gap-2 text-center font-serif">Reach out for custom enquiries</span>
             <div className='flex gap-4'>
-              <Link href="/book" className='text-white text-sm lg:text-lg px-6 py-3 rounded-full flex gap-2 items-center p-4 bg-green-900 hover:gap-3 transition-all duration-300 ease-in-out'>
+              <Link href="/book" className='text-white border-white border-2 shadow-md text-sm lg:text-lg px-6 py-3 rounded-full flex gap-2 items-center p-4 bg-green-900 hover:gap-3 transition-all duration-300 ease-in-out'>
                 Book now
-                <FaArrowRight />
+                <RxArrowRight />
               </Link>
-              <Link href="#nooks" className='text-green-900 text-sm lg:text-lg px-6 py-3 rounded-full flex gap-2 items-center bg-green-100 hover:gap-3 transition-all duration-300 ease-in-out'>
+              <Link href="#nooks" className='text-green-900 border-white border-2 shadow-md text-sm lg:text-lg px-6 py-3 rounded-full flex gap-2 items-center bg-[#ecebe4] hover:gap-3 transition-all duration-300 ease-in-out'>
                 Our Nooks
-                <FaArrowRight />
+                <RxArrowRight />
               </Link>
             </div>
           </div>
