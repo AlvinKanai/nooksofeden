@@ -157,7 +157,7 @@ const BookingPage = () => {
                           Monday - Saturday
                         </p>
                         <p className="text-lg font-bold sm:text-base">
-                          8:00 AM - 6:00 PM
+                          9:00 AM - 6:00 PM
                         </p>
                       </div>
                       <div className="p-2 w-full flex justify-between items-center">
