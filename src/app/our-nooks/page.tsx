@@ -53,7 +53,7 @@ const NooksPage = () => {
                     </div>
                     {/* button */}
                     <div className='my-2 flex items-center justify-center'>
-                      <Link href="/mwanga" className="w-full border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
+                      <Link href="/our-nooks/mwanga" className="w-full border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
                         View Mwanga
                         <PiArrowUpRightBold className='text-center' />
                       </Link>
@@ -99,7 +99,7 @@ const NooksPage = () => {
                     </div>
                     {/* button */}
                     <div className='my-2 flex items-center justify-center'>
-                      <Link href="/amani" className="w-full border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
+                      <Link href="/our-nooks/amani" className="w-full border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
                         View Amani
                         <PiArrowUpRightBold className='text-center' />
                       </Link>
@@ -148,7 +148,7 @@ const NooksPage = () => {
 
                     {/* button */}
                     <div className='my-2 flex items-center justify-center'>
-                      <Link href="/imani" className="w-full border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
+                      <Link href="/our-nooks/imani" className="w-full border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
                         View Imani
                         <PiArrowUpRightBold className='text-center' />
                       </Link>
@@ -195,7 +195,7 @@ const NooksPage = () => {
 
                     {/* button */}
                     <div className='my-2 flex items-center justify-center'>
-                      <Link href="/baraka" className="w-full border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
+                      <Link href="/our-nooks/baraka" className="w-full border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
                         View Baraka 
                         <PiArrowUpRightBold className='text-center' />
                       </Link>
@@ -241,7 +241,7 @@ const NooksPage = () => {
                     </div>
                     {/* button */}
                     <div className='my-2 flex items-center justify-center'>
-                      <Link href="/shangwe" className="w-full border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
+                      <Link href="/our-nooks/shangwe" className="w-full border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
                         View Shangwe
                         <PiArrowUpRightBold className='text-center' />
                       </Link>
@@ -287,7 +287,7 @@ const NooksPage = () => {
                     </div>
                     {/* button */}
                     <div className='my-2 flex items-center justify-center'>
-                      <Link href="/tumaini" className="w-full border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
+                      <Link href="/our-nooks/tumaini" className="w-full border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
                         View Tumaini
                         <PiArrowUpRightBold className='text-center' />
                       </Link>
@@ -334,7 +334,7 @@ const NooksPage = () => {
 
                     {/* button */}
                     <div className='my-2 flex items-center justify-center'>
-                      <Link href="/cozy-lounge" className="w-full border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
+                      <Link href="/our-nooks/cozy-lounge" className="w-full border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
                         View The Cozy Lounge
                         <PiArrowUpRightBold className='text-center' />
                       </Link>
@@ -381,7 +381,7 @@ const NooksPage = () => {
 
                     {/* button */}
                     <div className='my-2 flex items-center justify-center'>
-                      <Link href="/additional-amenities" className="w-full border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
+                      <Link href="/our-nooks/additional-amenities" className="w-full border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
                         View Additional Amenities
                         <PiArrowUpRightBold className='text-center' />
                       </Link>

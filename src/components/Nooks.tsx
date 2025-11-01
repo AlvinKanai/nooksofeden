@@ -51,7 +51,7 @@ const Nooks = () => {
                     </div>
                     {/* button */}
                     <div className='my-2 flex items-center justify-center'>
-                      <Link href="/mwanga" className="w-full border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
+                      <Link href="/our-nooks/mwanga" className="w-full border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
                         Learn more about Mwanga
                         <PiArrowUpRightBold className='text-center' />
                       </Link>
@@ -95,7 +95,7 @@ const Nooks = () => {
                     </div>
                     {/* button */}
                     <div className='my-2 flex items-center justify-center'>
-                      <Link href="/amani" className="w-full border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
+                      <Link href="/our-nooks/amani" className="w-full border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
                         Learn more about Amani 
                         <PiArrowUpRightBold className='text-center' />
                       </Link>
@@ -186,7 +186,7 @@ const Nooks = () => {
 
                     {/* button */}
                     <div className='my-2 flex items-center justify-center'>
-                      <Link href="/baraka" className="w-full border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
+                      <Link href="/our-nooks/baraka" className="w-full border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
                         Learn more about Baraka
                         <PiArrowUpRightBold className='text-center' />
                       </Link>
