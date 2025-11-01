@@ -5,8 +5,9 @@ import "./globals.css";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import FloatingFooterNav from "@/components/FloatingFooterNav";
-import { SpeedInsights } from "@vercel/speed-insights/next"
-import { Analytics } from "@vercel/analytics/next"
+import { SpeedInsights } from "@vercel/speed-insights/next";
+import { Analytics } from "@vercel/analytics/next";
+import { Toaster } from "sonner";
 
 const montserrat = Montserrat({
   variable: "--font-montserrat",
@@ -113,14 +114,15 @@ export default function RootLayout({
         {/* End Google Tag Manager (noscript) */}
         <Header />
         {children}
-       <div 
-          id="footer-sentry" 
-          className="h-px w-full relative -mb-px" 
-          style={{ top: '-200px' }}
-          aria-hidden="true" 
+        <Toaster position="top-right" richColors />
+        <div
+          id="footer-sentry"
+          className="h-px w-full relative -mb-px"
+          style={{ top: "-200px" }}
+          aria-hidden="true"
         />
-        <SpeedInsights/>
-        <Analytics/>        
+        <SpeedInsights />
+        <Analytics />
         <Footer />
         <FloatingFooterNav />
       </body>

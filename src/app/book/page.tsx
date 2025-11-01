@@ -26,10 +26,11 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
-import { PiMapTrifoldFill, PiPhoneDuotone, PiChatDotsDuotone  } from "react-icons/pi";
-
-
-
+import {
+  PiMapTrifoldFill,
+  PiPhoneDuotone,
+  PiChatDotsDuotone,
+} from "react-icons/pi";
 
 const FormSchema = z.object({
   name: z
@@ -46,9 +47,24 @@ const FormSchema = z.object({
   message: z.string().optional(),
 });
 
+function pad2(n: number) {
+  return n < 10 ? `0${n}` : String(n);
+}
+
+function toDateYmd(d: Date) {
+  return `${d.getFullYear()}-${pad2(d.getMonth() + 1)}-${pad2(d.getDate())}`;
+}
+
+function to24hHHmm(t: string) {
+  if (!t) return "";
+  const [h = "00", m = "00"] = t.split(":");
+  return `${pad2(Number(h) || 0)}:${pad2(Number(m) || 0)}`;
+}
+
 const BookingPage = () => {
   const CONTACT_EMAIL = "hello@nooksofeden.com";
   const CONTACT_PHONE = "0740763453";
+
   const form = useForm<z.infer<typeof FormSchema>>({
     resolver: zodResolver(FormSchema),
     defaultValues: {
@@ -56,16 +72,37 @@ const BookingPage = () => {
       email: "",
       phone: "",
       nook: "",
-      timeFrom: "10:30:00",
-      timeTo: "12:30:00",
+      timeFrom: "09:00:00",
+      timeTo: "18:00:00",
       message: "",
     },
   });
 
   const onSubmit = async (data: z.infer<typeof FormSchema>) => {
+    const dateObj = data.date ?? new Date();
+    const dateYmd = toDateYmd(dateObj);
+    const timeFrom24 = to24hHHmm(data.timeFrom);
+    const timeTo24 = to24hHHmm(data.timeTo);
+
+    const receiptPreview =
+      `Booking Request\n` +
+      `Name: ${data.name}\n` +
+      `Email: ${data.email}\n` +
+      `Phone: ${data.phone}\n` +
+      `Nook: ${data.nook}\n` +
+      `Date: ${dateYmd}\n` +
+      `Time: ${timeFrom24}–${timeTo24}\n` +
+      (data.message ? `Message: ${data.message}\n` : "");
+
     const payload = {
       ...data,
-      date: data.date ? data.date.toISOString() : new Date().toISOString(),
+      date: dateObj.toISOString(),
+      dateYmd,
+      timeFrom24,
+      timeTo24,
+      sendReceipt: true,
+      receiptEmail: data.email,
+      receiptPreview,
     };
 
     const t = toast.loading("Sending your booking…");
@@ -77,13 +114,13 @@ const BookingPage = () => {
       });
       const json = await res.json();
 
-      if (!res.ok || !json.ok) {
+      if (!res.ok || !json?.ok) {
         throw new Error(json?.error || "Failed to send");
       }
 
       toast.success("Thanks! Your request has been emailed to Nooks of Eden.", {
         id: t,
-        description: new Date().toLocaleString(),
+        description: ``,
       });
       form.reset();
     } catch (err: any) {
@@ -115,9 +152,7 @@ const BookingPage = () => {
                       <PiChatDotsDuotone className="text-green-700 text-3xl" />
                     </div>
                     <h4 className="font-bold text-lg">Reach Out to Us</h4>
-                    <span className="text-md">
-                      Drop us a message anytime
-                    </span>
+                    <span className="text-md">Drop us a message anytime</span>
                     <a
                       href={`mailto:${CONTACT_EMAIL}`}
                       aria-label={`Email ${CONTACT_EMAIL}`}
@@ -130,8 +165,6 @@ const BookingPage = () => {
                   <div className="flex-1 min-w-[220px] flex flex-col gap-2">
                     <div className="flex items-center justify-center w-16 h-16 p-2 bg-[#ecebe4] rounded-lg">
                       <PiPhoneDuotone className="text-green-900 text-3xl" />
-
-                      
                     </div>
                     <h4 className="font-bold text-lg">Call Us</h4>
                     <span className="text-md">
@@ -153,18 +186,16 @@ const BookingPage = () => {
                       <h4 className="font-bold text-lg">Business Hours</h4>
                       <div className="border-t border-[#e0dfd8] my-2" />
                       <div>
-                        <p className="text-md">
-                          Monday - Saturday
-                        </p>
+                        <p className="text-md">Monday - Saturday</p>
                         <p className="text-lg font-bold sm:text-base">
                           9:00 AM - 6:00 PM
                         </p>
                       </div>
                       <div className="p-2 w-full flex justify-between items-center">
                         <div className="w-4/5 h-0.5 bg-[#e0dfd8]"></div>
-                        <div className="flex gap-2"> 
+                        <div className="flex gap-2">
                           <div className="w-4 lg:w-6 h-4 lg:h-6 rounded-full bg-[#e0dfd8]"></div>
-                          <div className="w-4 lg:w-6 h-4 lg:h-6 rounded-full bg-[#e0dfd8]"></div>                  
+                          <div className="w-4 lg:w-6 h-4 lg:h-6 rounded-full bg-[#e0dfd8]"></div>
                         </div>
                       </div>
                       <a
@@ -175,7 +206,6 @@ const BookingPage = () => {
                       >
                         Map Location
                         <PiMapTrifoldFill className="text-2xl" />
-
                       </a>
                     </div>
 
@@ -191,7 +221,6 @@ const BookingPage = () => {
                       />
                     </div>
                   </div>
-                  
                 </div>
               </div>
             </div>
@@ -209,7 +238,11 @@ const BookingPage = () => {
                       <FormItem>
                         <FormLabel>Full Name</FormLabel>
                         <FormControl>
-                          <Input placeholder="Your full name" className="bg-white ring-0 border-0 outline-0" {...field} />
+                          <Input
+                            placeholder="Your full name"
+                            className="bg-white ring-0 border-0 outline-0"
+                            {...field}
+                          />
                         </FormControl>
                         <FormMessage />
                       </FormItem>
@@ -323,7 +356,11 @@ const BookingPage = () => {
                           <FormItem>
                             <FormLabel>Start Time</FormLabel>
                             <FormControl>
-                              <Input type="time" className="w-fit bg-white ring-0 border-0 outline-0" {...field} />
+                              <Input
+                                type="time"
+                                className="w-fit bg-white ring-0 border-0 outline-0"
+                                {...field}
+                              />
                             </FormControl>
                             <FormMessage />
                           </FormItem>
@@ -336,7 +373,11 @@ const BookingPage = () => {
                           <FormItem>
                             <FormLabel>End Time</FormLabel>
                             <FormControl>
-                              <Input type="time" className="w-fit bg-white ring-0 border-0 outline-0" {...field} />
+                              <Input
+                                type="time"
+                                className="w-fit bg-white ring-0 border-0 outline-0"
+                                {...field}
+                              />
                             </FormControl>
                             <FormMessage />
                           </FormItem>
@@ -350,7 +391,9 @@ const BookingPage = () => {
                     name="message"
                     render={({ field }) => (
                       <FormItem>
-                        <FormLabel>How would you like to use your nook?</FormLabel>
+                        <FormLabel>
+                          How would you like to use your nook?
+                        </FormLabel>
                         <FormControl>
                           <Textarea
                             placeholder="Your message goes here"
