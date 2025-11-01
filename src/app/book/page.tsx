@@ -270,7 +270,7 @@ const BookingPage = () => {
                               <SelectValue placeholder="Select a nook" />
                             </SelectTrigger>
                           </FormControl>
-                          <SelectContent className="bg-white ring-0 border-0 outline-0">
+                          <SelectContent className="bg-gray-100">
                             <SelectItem value="Mwanga">
                               Mwanga (Light)
                             </SelectItem>

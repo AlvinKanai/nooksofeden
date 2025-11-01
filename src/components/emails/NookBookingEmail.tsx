@@ -126,24 +126,35 @@ export default function NookBookingEmail({
               <Text className="m-0 text-sm">
                 Follow us:{" "}
                 <EmailLink
-                  href="https://instagram.com"
+                  href="https://www.instagram.com/nooksofeden"
+                  target="_blank"
                   className="text-[#0b3d2c] underline"
                 >
                   Instagram
                 </EmailLink>
                 {"  •  "}
                 <EmailLink
-                  href="https://x.com"
-                  className="text-[#0b3d2c] underline"
-                >
-                  X
-                </EmailLink>
-                {"  •  "}
-                <EmailLink
-                  href="https://facebook.com"
+                  href="https://www.facebook.com/nooksofeden/"
+                  target="_blank"
                   className="text-[#0b3d2c] underline"
                 >
                   Facebook
+                </EmailLink>
+                {"  •  "}
+                <EmailLink
+                  href="https://api.whatsapp.com/send/?phone=254740763453&text&type=phone_number&app_absent=0"
+                  target="_blank"
+                  className="text-[#0b3d2c] underline"
+                >
+                  WhatsApp
+                </EmailLink>
+                {"  •  "}
+                <EmailLink
+                  href="https://www.tiktok.com/@nooks.of.eden"
+                  target="_blank"
+                  className="text-[#0b3d2c] underline"
+                >
+                  TikTok
                 </EmailLink>
               </Text>
               <Text className="m-0 mt-2 text-xs text-[#666]">
