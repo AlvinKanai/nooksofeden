@@ -141,7 +141,7 @@ const Nooks = () => {
 
                     {/* button */}
                     <div className='my-2 flex items-center justify-center'>
-                      <Link href="/imani" className="w-full border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
+                      <Link href="/our-nooks/imani" className="w-full border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
                         Learn more about Imani
                         <PiArrowUpRightBold className='text-center' />
                       </Link>

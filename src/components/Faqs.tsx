@@ -81,7 +81,7 @@ export default function FAQHero() {
                       <br/>
                       Half-Day Rate (4 hours): Kes. 3,500
                       <br/>
-                      Full-Day Rate (8 hours): $Kes. 7,500
+                      Full-Day Rate (8 hours): Kes. 7,500
                     </p>
                     
                   </AccordionContent>

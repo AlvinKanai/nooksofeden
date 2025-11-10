@@ -74,7 +74,7 @@ export async function POST(req: Request) {
       : to24hHHmmHrs(data.timeTo);
 
     const toEmail = process.env.BOOKINGS_TO_EMAIL || "hello@nooksofeden.com";
-    const fromEmail = process.env.SMTP_FROM_EMAIL || "bookings@nooksofeden.com";
+    const fromEmail = process.env.SMTP_FROM_EMAIL || "hello@nooksofeden.com";
     const siteUrl = process.env.PUBLIC_SITE_URL || "https://nooksofeden.com";
 
     const htmlAdmin = await render(
