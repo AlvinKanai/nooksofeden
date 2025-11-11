@@ -2,12 +2,13 @@
 import { notFound } from "next/navigation";
 import NookView from "@/components/NookView";
 import { NOOKS, NOOK_IDS } from "@/lib/nooks";
+import { use } from "react";
 
-type PageProps = { params: { id: string } };
+type PageProps = { params: Promise<{ id: string }> };
 
 export default function Page({ params }: PageProps) {
-  const id = params.id?.toLowerCase();
-  const nook = id ? NOOKS[id] : undefined;
+  const { id } = use(params);
+  const nook = id ? NOOKS[id.toLowerCase()] : undefined;
 
   if (!nook) return notFound();
   return <NookView nook={nook} />;
@@ -19,9 +20,9 @@ export function generateStaticParams() {
 }
 
 // Per-page SEO
-export function generateMetadata({ params }: PageProps) {
-  const id = params.id?.toLowerCase();
-  const nook = id ? NOOKS[id] : undefined;
+export async function generateMetadata({ params }: PageProps) {
+  const { id } = await params;
+  const nook = id ? NOOKS[id.toLowerCase()] : undefined;
 
   if (!nook) return {};
   const { title, description } = nook;
