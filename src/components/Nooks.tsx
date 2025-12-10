@@ -1,6 +1,7 @@
 import * as React from "react";
 import Image from "next/image";
 import Link from "next/link";
+import Script from "next/script";
 import { PiArrowUpRightBold } from "react-icons/pi";
 import { RxArrowRight } from "react-icons/rx";
 import LazyVideo from "./LazyVideo";
@@ -15,25 +16,123 @@ const Nooks = () => {
         <div className="text-center text-sm lg:text-lg lg:w-2/3">
           Discover our carefully curated nooks, each designed to provide a unique atmosphere that caters to different moods and needs. Whether you're looking for a bright and energizing space or a calm and serene environment, our nooks offer the perfect setting for your personal or professional activities.
         </div>
+        {/* Video structured data for listing page videos */}
+        <Script
+          id="video-structured-data-nooks"
+          type="application/ld+json"
+          strategy="afterInteractive"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify([
+              {
+                "@context": "https://schema.org",
+                "@type": "VideoObject",
+                name: "Mwanga Nook Highlight",
+                description: "Mwanga (Light) nook video highlight at Nooks of Eden.",
+                thumbnailUrl: "https://res.cloudinary.com/dz7zc7qvb/video/upload/v1761803857/Mwanga_with_person_-_Made_with_Clipchamp_1_pcgeo5.jpg",
+                uploadDate: "2024-01-01",
+                duration: "PT0M30S",
+                contentUrl: "https://res.cloudinary.com/dz7zc7qvb/video/upload/v1761803857/Mwanga_with_person_-_Made_with_Clipchamp_1_pcgeo5.mp4",
+                embedUrl: "https://res.cloudinary.com/dz7zc7qvb/video/upload/v1761803857/Mwanga_with_person_-_Made_with_Clipchamp_1_pcgeo5.mp4",
+                isFamilyFriendly: true,
+                publisher: {
+                  "@type": "Organization",
+                  name: "Nooks of Eden",
+                  logo: {
+                    "@type": "ImageObject",
+                    url: "https://nooksofeden.com/logo.png",
+                    width: 512,
+                    height: 512,
+                  },
+                },
+              },
+              {
+                "@context": "https://schema.org",
+                "@type": "VideoObject",
+                name: "Amani Nook Highlight",
+                description: "Amani (Peace) nook video highlight at Nooks of Eden.",
+                thumbnailUrl: "https://res.cloudinary.com/dz7zc7qvb/video/upload/v1761803779/Amani_-_Made_with_Clipchamp_1_wa9rzn.jpg",
+                uploadDate: "2024-01-01",
+                duration: "PT0M30S",
+                contentUrl: "https://res.cloudinary.com/dz7zc7qvb/video/upload/v1761803779/Amani_-_Made_with_Clipchamp_1_wa9rzn.mp4",
+                embedUrl: "https://res.cloudinary.com/dz7zc7qvb/video/upload/v1761803779/Amani_-_Made_with_Clipchamp_1_wa9rzn.mp4",
+                isFamilyFriendly: true,
+                publisher: {
+                  "@type": "Organization",
+                  name: "Nooks of Eden",
+                  logo: {
+                    "@type": "ImageObject",
+                    url: "https://nooksofeden.com/logo.png",
+                    width: 512,
+                    height: 512,
+                  },
+                },
+              },
+              {
+                "@context": "https://schema.org",
+                "@type": "VideoObject",
+                name: "Imani Nook Highlight",
+                description: "Imani (Faith) nook video highlight at Nooks of Eden.",
+                thumbnailUrl: "https://res.cloudinary.com/dz7zc7qvb/video/upload/v1761803829/Playdate_-_Made_with_Clipchamp_sourxu.jpg",
+                uploadDate: "2024-01-01",
+                duration: "PT0M30S",
+                contentUrl: "https://res.cloudinary.com/dz7zc7qvb/video/upload/v1761803829/Playdate_-_Made_with_Clipchamp_sourxu.mp4",
+                embedUrl: "https://res.cloudinary.com/dz7zc7qvb/video/upload/v1761803829/Playdate_-_Made_with_Clipchamp_sourxu.mp4",
+                isFamilyFriendly: true,
+                publisher: {
+                  "@type": "Organization",
+                  name: "Nooks of Eden",
+                  logo: {
+                    "@type": "ImageObject",
+                    url: "https://nooksofeden.com/logo.png",
+                    width: 512,
+                    height: 512,
+                  },
+                },
+              },
+              {
+                "@context": "https://schema.org",
+                "@type": "VideoObject",
+                name: "Baraka Nook Highlight",
+                description: "Baraka (Blessing) nook video highlight at Nooks of Eden.",
+                thumbnailUrl: "https://res.cloudinary.com/dz7zc7qvb/video/upload/v1761803795/Baraka_with_person_-_Made_with_Clipchamp_1_hv8gid.jpg",
+                uploadDate: "2024-01-01",
+                duration: "PT0M30S",
+                contentUrl: "https://res.cloudinary.com/dz7zc7qvb/video/upload/v1761803795/Baraka_with_person_-_Made_with_Clipchamp_1_hv8gid.mp4",
+                embedUrl: "https://res.cloudinary.com/dz7zc7qvb/video/upload/v1761803795/Baraka_with_person_-_Made_with_Clipchamp_1_hv8gid.mp4",
+                isFamilyFriendly: true,
+                publisher: {
+                  "@type": "Organization",
+                  name: "Nooks of Eden",
+                  logo: {
+                    "@type": "ImageObject",
+                    url: "https://nooksofeden.com/logo.png",
+                    width: 512,
+                    height: 512,
+                  },
+                },
+              },
+            ])
+          }}
+        />
         {/* cards */}
         <div className="w-full">
           <div className="grid md:grid-cols-2 gap-4">
             {/* card 1 */}
             <div
-            className="w-full bg-white rounded-3xl border-2 border-gray-300 p-1"
-            id="spaces"
+              className="w-full bg-white rounded-3xl border-2 border-gray-300 p-1"
+              id="spaces"
             >
               <div className="flex flex-col gap-2 m-1 bg-[#ecebe4] rounded-xl p-1">
 
                 {/* divider start */}
                 <div className="p-2 w-full flex justify-between items-center">
                   <div className="w-4/5 h-0.5 bg-[#e0dfd8]"></div>
-                  <div className="flex gap-2"> 
+                  <div className="flex gap-2">
                     <div className="w-4 lg:w-6 h-4 lg:h-6 rounded-full bg-[#e0dfd8]"></div>
-                    <div className="w-4 lg:w-6 h-4 lg:h-6 rounded-full bg-[#e0dfd8]"></div>                  
+                    <div className="w-4 lg:w-6 h-4 lg:h-6 rounded-full bg-[#e0dfd8]"></div>
                   </div>
                 </div>
-                
+
                 {/* divider end */}
 
                 {/* Content */}
@@ -64,20 +163,20 @@ const Nooks = () => {
             </div>
             {/* card 2 */}
             <div
-            className="w-full bg-white rounded-3xl border-2 border-gray-300 p-1"
-            id="spaces"
+              className="w-full bg-white rounded-3xl border-2 border-gray-300 p-1"
+              id="spaces"
             >
               <div className="flex flex-col gap-2 m-1 bg-[#ecebe4] rounded-xl p-1">
 
                 {/* divider start */}
                 <div className="p-2 w-full flex justify-between items-center">
                   <div className="w-4/5 h-0.5 bg-[#e0dfd8]"></div>
-                  <div className="flex gap-2"> 
+                  <div className="flex gap-2">
                     <div className="w-4 lg:w-6 h-4 lg:h-6 rounded-full bg-[#e0dfd8]"></div>
-                    <div className="w-4 lg:w-6 h-4 lg:h-6 rounded-full bg-[#e0dfd8]"></div>                  
+                    <div className="w-4 lg:w-6 h-4 lg:h-6 rounded-full bg-[#e0dfd8]"></div>
                   </div>
                 </div>
-                
+
                 {/* divider end */}
 
                 {/* Content */}
@@ -96,7 +195,7 @@ const Nooks = () => {
                     {/* button */}
                     <div className='my-2 flex items-center justify-center'>
                       <Link href="/our-nooks/amani" className="w-full border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
-                        Learn more about Amani 
+                        Learn more about Amani
                         <PiArrowUpRightBold className='text-center' />
                       </Link>
                     </div>
@@ -108,25 +207,25 @@ const Nooks = () => {
             </div>
             {/* card 3 */}
             <div
-            className="w-full bg-white rounded-3xl border-2 border-gray-300 p-1"
-            id="spaces"
+              className="w-full bg-white rounded-3xl border-2 border-gray-300 p-1"
+              id="spaces"
             >
               <div className="flex flex-col gap-2 m-1 bg-[#ecebe4] rounded-xl p-1">
 
                 {/* divider start */}
                 <div className="p-2 w-full flex justify-between items-center">
                   <div className="w-4/5 h-0.5 bg-[#e0dfd8]"></div>
-                  <div className="flex gap-2"> 
+                  <div className="flex gap-2">
                     <div className="w-4 lg:w-6 h-4 lg:h-6 rounded-full bg-[#e0dfd8]"></div>
-                    <div className="w-4 lg:w-6 h-4 lg:h-6 rounded-full bg-[#e0dfd8]"></div>                  
+                    <div className="w-4 lg:w-6 h-4 lg:h-6 rounded-full bg-[#e0dfd8]"></div>
                   </div>
                 </div>
-                
+
                 {/* divider end */}
 
                 {/* Content */}
                 <div className="w-full flex flex-col my-2">
-                  
+
                   <div className="p-2 lg:p-4">
                     <LazyVideo src="https://res.cloudinary.com/dz7zc7qvb/video/upload/v1761803829/Playdate_-_Made_with_Clipchamp_sourxu.mp4" className="w-full object-cover rounded-xl h-48 lg:h-96" width={200} height={400} autoPlay muted loop playsInline />
                   </div>
@@ -154,20 +253,20 @@ const Nooks = () => {
             </div>
             {/* card 4 */}
             <div
-            className="w-full bg-white rounded-3xl border-2 border-gray-300 p-1"
-            id="spaces"
+              className="w-full bg-white rounded-3xl border-2 border-gray-300 p-1"
+              id="spaces"
             >
               <div className="flex flex-col gap-2 m-1 bg-[#ecebe4] rounded-xl p-1">
 
                 {/* divider start */}
                 <div className="p-2 w-full flex justify-between items-center">
                   <div className="w-4/5 h-0.5 bg-[#e0dfd8]"></div>
-                  <div className="flex gap-2"> 
+                  <div className="flex gap-2">
                     <div className="w-4 lg:w-6 h-4 lg:h-6 rounded-full bg-[#e0dfd8]"></div>
-                    <div className="w-4 lg:w-6 h-4 lg:h-6 rounded-full bg-[#e0dfd8]"></div>                  
+                    <div className="w-4 lg:w-6 h-4 lg:h-6 rounded-full bg-[#e0dfd8]"></div>
                   </div>
                 </div>
-                
+
                 {/* divider end */}
 
                 {/* Content */}
