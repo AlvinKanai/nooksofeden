@@ -135,7 +135,14 @@ const NooksPage = () => {
 
                   <div className="p-2 lg:p-4">
 
-                    <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428837/DSC06562_y8l5py.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300} height={200} loading="lazy" />
+                    <Image
+                      src="https://res.cloudinary.com/dz7zc7qvb/image/upload/f_auto,q_auto,w_800/v1761428837/DSC06562_y8l5py.jpg"
+                      className='w-full object-cover rounded-xl h-48 lg:h-96'
+                      alt='Imani (Faith) Nook - Nurturing space'
+                      width={800}
+                      height={600}
+                      loading="lazy"
+                    />
                   </div>
                   {/* content */}
                   <div className="flex flex-col gap-2 p-2 lg:p-4">
@@ -328,7 +335,14 @@ const NooksPage = () => {
                 {/* Content */}
                 <div className="w-full flex flex-col my-2">
                   <div className="p-2 lg:p-4">
-                    <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428813/DSC06696_bb0jvd.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300} height={200} loading="lazy" />
+                    <Image
+                      src="https://res.cloudinary.com/dz7zc7qvb/image/upload/f_auto,q_auto,w_800/v1761428813/DSC06696_bb0jvd.jpg"
+                      className='w-full object-cover rounded-xl h-48 lg:h-96'
+                      alt='Cozy Lounge - Welcome space'
+                      width={800}
+                      height={600}
+                      loading="lazy"
+                    />
                   </div>
                   {/* content */}
                   <div className="flex flex-col gap-2 p-2 lg:p-4">
@@ -375,7 +389,14 @@ const NooksPage = () => {
                 {/* Content */}
                 <div className="w-full flex flex-col my-2">
                   <div className="p-2 lg:p-4">
-                    <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428902/DSC06604_c49am9.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300} height={200} loading="lazy" />
+                    <Image
+                      src="https://res.cloudinary.com/dz7zc7qvb/image/upload/f_auto,q_auto,w_800/v1761428902/DSC06604_c49am9.jpg"
+                      className='w-full object-cover rounded-xl h-48 lg:h-96'
+                      alt='Additional amenities - Nooks of Eden'
+                      width={800}
+                      height={600}
+                      loading="lazy"
+                    />
                   </div>
                   {/* content */}
                   <div className="flex flex-col gap-2 p-2 lg:p-4">
