@@ -14,7 +14,7 @@ const NooksPage = () => {
           <div className='flex flex-col gap-4 items-center'>
             <h1 className='text-3xl lg:text-5xl gap-2 font-serif'>Explore Our Nooks</h1>
             <p className='text-sm lg:text-lg text-center mb-10 lg:w-2/3'>
-            Every room is thoughtfully designed to blend serenity, ambience, and function. Inspired by earth tones and natural textures, our spaces are equipped with cozy recliner seats, floor pillows, soft blankets, stress balls, concentration mazes, coloring activities, puzzles, and word searches, all to encourage calm, creativity, and reflection.
+              Every room is thoughtfully designed to blend serenity, ambience, and function. Inspired by earth tones and natural textures, our spaces are equipped with cozy recliner seats, floor pillows, soft blankets, stress balls, concentration mazes, coloring activities, puzzles, and word searches, all to encourage calm, creativity, and reflection.
             </p>
           </div>
           {/* cards */}
@@ -22,26 +22,26 @@ const NooksPage = () => {
 
             {/* card 1 */}
             <div
-            className="w-full bg-white rounded-3xl border-2 border-gray-300 p-1"
-            id="spaces"
+              className="w-full bg-white rounded-3xl border-2 border-gray-300 p-1"
+              id="spaces"
             >
               <div className="flex flex-col gap-2 m-1 bg-[#ecebe4] rounded-xl p-1">
 
                 {/* divider start */}
                 <div className="p-2 w-full flex justify-between items-center">
                   <div className="w-4/5 h-0.5 bg-[#e0dfd8]"></div>
-                  <div className="flex gap-2"> 
+                  <div className="flex gap-2">
                     <div className="w-4 lg:w-6 h-4 lg:h-6 rounded-full bg-[#e0dfd8]"></div>
-                    <div className="w-4 lg:w-6 h-4 lg:h-6 rounded-full bg-[#e0dfd8]"></div>                  
+                    <div className="w-4 lg:w-6 h-4 lg:h-6 rounded-full bg-[#e0dfd8]"></div>
                   </div>
                 </div>
-                
+
                 {/* divider end */}
 
                 {/* Content */}
                 <div className="w-full flex flex-col my-2">
                   <div className="p-2 lg:p-4">
-                    <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428815/DSC06683_vfjnim.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300} height={200} loading="lazy" />
+                    <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/f_auto,q_auto,w_800/v1761428815/DSC06683_vfjnim.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Mwanga (Light) Nook - Serene retreat space' width={800} height={600} loading="lazy" />
                   </div>
                   {/* content */}
                   <div className="flex flex-col gap-2 p-2 lg:p-4">
@@ -68,26 +68,26 @@ const NooksPage = () => {
 
             {/* card 2 */}
             <div
-            className="w-full bg-white rounded-3xl border-2 border-gray-300 p-1"
-            id="spaces"
+              className="w-full bg-white rounded-3xl border-2 border-gray-300 p-1"
+              id="spaces"
             >
               <div className="flex flex-col gap-2 m-1 bg-[#ecebe4] rounded-xl p-1">
 
                 {/* divider start */}
                 <div className="p-2 w-full flex justify-between items-center">
                   <div className="w-4/5 h-0.5 bg-[#e0dfd8]"></div>
-                  <div className="flex gap-2"> 
+                  <div className="flex gap-2">
                     <div className="w-4 lg:w-6 h-4 lg:h-6 rounded-full bg-[#e0dfd8]"></div>
-                    <div className="w-4 lg:w-6 h-4 lg:h-6 rounded-full bg-[#e0dfd8]"></div>                  
+                    <div className="w-4 lg:w-6 h-4 lg:h-6 rounded-full bg-[#e0dfd8]"></div>
                   </div>
                 </div>
-                
+
                 {/* divider end */}
 
                 {/* Content */}
                 <div className="w-full flex flex-col my-2">
                   <div className="p-2 lg:p-4">
-                    <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761492272/DSC06616_gfalnb.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300} height={200} loading="lazy" />
+                    <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/f_auto,q_auto,w_800/v1761492272/DSC06616_gfalnb.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Serene Nook - Peaceful retreat space' width={800} height={600} loading="lazy" />
                   </div>
                   {/* content */}
                   <div className="flex flex-col gap-2 p-2 lg:p-4">
@@ -114,25 +114,25 @@ const NooksPage = () => {
 
             {/* card 3 */}
             <div
-            className="w-full bg-white rounded-3xl border-2 border-gray-300 p-1"
-            id="spaces"
+              className="w-full bg-white rounded-3xl border-2 border-gray-300 p-1"
+              id="spaces"
             >
               <div className="flex flex-col gap-2 m-1 bg-[#ecebe4] rounded-xl p-1">
 
                 {/* divider start */}
                 <div className="p-2 w-full flex justify-between items-center">
                   <div className="w-4/5 h-0.5 bg-[#e0dfd8]"></div>
-                  <div className="flex gap-2"> 
+                  <div className="flex gap-2">
                     <div className="w-4 lg:w-6 h-4 lg:h-6 rounded-full bg-[#e0dfd8]"></div>
-                    <div className="w-4 lg:w-6 h-4 lg:h-6 rounded-full bg-[#e0dfd8]"></div>                  
+                    <div className="w-4 lg:w-6 h-4 lg:h-6 rounded-full bg-[#e0dfd8]"></div>
                   </div>
                 </div>
-                
+
                 {/* divider end */}
 
                 {/* Content */}
                 <div className="w-full flex flex-col my-2">
-                  
+
                   <div className="p-2 lg:p-4">
 
                     <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428837/DSC06562_y8l5py.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300} height={200} loading="lazy" />
@@ -163,26 +163,26 @@ const NooksPage = () => {
 
             {/* card 4 */}
             <div
-            className="w-full bg-white rounded-3xl border-2 border-gray-300 p-1"
-            id="spaces"
+              className="w-full bg-white rounded-3xl border-2 border-gray-300 p-1"
+              id="spaces"
             >
               <div className="flex flex-col gap-2 m-1 bg-[#ecebe4] rounded-xl p-1">
 
                 {/* divider start */}
                 <div className="p-2 w-full flex justify-between items-center">
                   <div className="w-4/5 h-0.5 bg-[#e0dfd8]"></div>
-                  <div className="flex gap-2"> 
+                  <div className="flex gap-2">
                     <div className="w-4 lg:w-6 h-4 lg:h-6 rounded-full bg-[#e0dfd8]"></div>
-                    <div className="w-4 lg:w-6 h-4 lg:h-6 rounded-full bg-[#e0dfd8]"></div>                  
+                    <div className="w-4 lg:w-6 h-4 lg:h-6 rounded-full bg-[#e0dfd8]"></div>
                   </div>
                 </div>
-                
+
                 {/* divider end */}
 
                 {/* Content */}
                 <div className="w-full flex flex-col my-2">
                   <div className="p-2 lg:p-4">
-                    <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428810/DSC06547_jfjw4g.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300} height={200} loading="lazy" />
+                    <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/f_auto,q_auto,w_800/v1761428810/DSC06547_jfjw4g.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Cozy Nook - Perfect for personal reflection' width={800} height={600} loading="lazy" />
                   </div>
                   {/* content */}
                   <div className="flex flex-col gap-2 p-2 lg:p-4">
@@ -196,7 +196,7 @@ const NooksPage = () => {
                     {/* button */}
                     <div className='my-2 flex items-center justify-center'>
                       <Link href="/our-nooks/baraka" className="w-full border-2 text-sm lg:text-lg border-white bg-[#f6f4ed] text-center text-green-900 px-6 py-3 rounded-full flex justify-center gap-2 items-center hover:gap-3 transition-all duration-300 ease-in-out">
-                        View Baraka 
+                        View Baraka
                         <PiArrowUpRightBold className='text-center' />
                       </Link>
                     </div>
@@ -210,26 +210,33 @@ const NooksPage = () => {
 
             {/* card 5 */}
             <div
-            className="w-full bg-white rounded-3xl border-2 border-gray-300 p-1"
-            id="spaces"
+              className="w-full bg-white rounded-3xl border-2 border-gray-300 p-1"
+              id="spaces"
             >
               <div className="flex flex-col gap-2 m-1 bg-[#ecebe4] rounded-xl p-1">
 
                 {/* divider start */}
                 <div className="p-2 w-full flex justify-between items-center">
                   <div className="w-4/5 h-0.5 bg-[#e0dfd8]"></div>
-                  <div className="flex gap-2"> 
+                  <div className="flex gap-2">
                     <div className="w-4 lg:w-6 h-4 lg:h-6 rounded-full bg-[#e0dfd8]"></div>
-                    <div className="w-4 lg:w-6 h-4 lg:h-6 rounded-full bg-[#e0dfd8]"></div>                  
+                    <div className="w-4 lg:w-6 h-4 lg:h-6 rounded-full bg-[#e0dfd8]"></div>
                   </div>
                 </div>
-                
+
                 {/* divider end */}
 
                 {/* Content */}
                 <div className="w-full flex flex-col my-2">
                   <div className="p-2 lg:p-4">
-                    <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428731/DSC06569_rbybww.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300} height={200} loading="lazy" />
+                    <Image
+                      src="https://res.cloudinary.com/dz7zc7qvb/image/upload/f_auto,q_auto,w_800/v1761428731/DSC06569_rbybww.jpg"
+                      className="w-full object-cover rounded-xl h-48 lg:h-96"
+                      alt="Sanctuary Nook - Quiet retreat space"
+                      width={800}
+                      height={600}
+                      loading="lazy"
+                    />
                   </div>
                   {/* content */}
                   <div className="flex flex-col gap-2 p-2 lg:p-4">
@@ -256,26 +263,26 @@ const NooksPage = () => {
 
             {/* card 6 */}
             <div
-            className="w-full bg-white rounded-3xl border-2 border-gray-300 p-1"
-            id="spaces"
+              className="w-full bg-white rounded-3xl border-2 border-gray-300 p-1"
+              id="spaces"
             >
               <div className="flex flex-col gap-2 m-1 bg-[#ecebe4] rounded-xl p-1">
 
                 {/* divider start */}
                 <div className="p-2 w-full flex justify-between items-center">
                   <div className="w-4/5 h-0.5 bg-[#e0dfd8]"></div>
-                  <div className="flex gap-2"> 
+                  <div className="flex gap-2">
                     <div className="w-4 lg:w-6 h-4 lg:h-6 rounded-full bg-[#e0dfd8]"></div>
-                    <div className="w-4 lg:w-6 h-4 lg:h-6 rounded-full bg-[#e0dfd8]"></div>                  
+                    <div className="w-4 lg:w-6 h-4 lg:h-6 rounded-full bg-[#e0dfd8]"></div>
                   </div>
                 </div>
-                
+
                 {/* divider end */}
 
                 {/* Content */}
                 <div className="w-full flex flex-col my-2">
                   <div className="p-2 lg:p-4">
-                    <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428958/DSC02306_dks6lt.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Nook Image' width={300} height={200} loading="lazy" />
+                    <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/f_auto,q_auto,w_800/v1761428958/DSC02306_dks6lt.jpg" className='w-full object-cover rounded-xl h-48 lg:h-96' alt='Peaceful Nook - Mindfulness retreat space' width={800} height={600} loading="lazy" />
                   </div>
                   {/* content */}
                   <div className="flex flex-col gap-2 p-2 lg:p-4">
@@ -302,20 +309,20 @@ const NooksPage = () => {
 
             {/* card 7 */}
             <div
-            className="w-full bg-white rounded-3xl border-2 border-gray-300 p-1"
-            id="spaces"
+              className="w-full bg-white rounded-3xl border-2 border-gray-300 p-1"
+              id="spaces"
             >
               <div className="flex flex-col gap-2 m-1 bg-[#ecebe4] rounded-xl p-1">
 
                 {/* divider start */}
                 <div className="p-2 w-full flex justify-between items-center">
                   <div className="w-4/5 h-0.5 bg-[#e0dfd8]"></div>
-                  <div className="flex gap-2"> 
+                  <div className="flex gap-2">
                     <div className="w-4 lg:w-6 h-4 lg:h-6 rounded-full bg-[#e0dfd8]"></div>
-                    <div className="w-4 lg:w-6 h-4 lg:h-6 rounded-full bg-[#e0dfd8]"></div>                  
+                    <div className="w-4 lg:w-6 h-4 lg:h-6 rounded-full bg-[#e0dfd8]"></div>
                   </div>
                 </div>
-                
+
                 {/* divider end */}
 
                 {/* Content */}
@@ -349,20 +356,20 @@ const NooksPage = () => {
 
             {/* card 8 */}
             <div
-            className="w-full bg-white rounded-3xl border-2 border-gray-300 p-1"
-            id="spaces"
+              className="w-full bg-white rounded-3xl border-2 border-gray-300 p-1"
+              id="spaces"
             >
               <div className="flex flex-col gap-2 m-1 bg-[#ecebe4] rounded-xl p-1">
 
                 {/* divider start */}
                 <div className="p-2 w-full flex justify-between items-center">
                   <div className="w-4/5 h-0.5 bg-[#e0dfd8]"></div>
-                  <div className="flex gap-2"> 
+                  <div className="flex gap-2">
                     <div className="w-4 lg:w-6 h-4 lg:h-6 rounded-full bg-[#e0dfd8]"></div>
-                    <div className="w-4 lg:w-6 h-4 lg:h-6 rounded-full bg-[#e0dfd8]"></div>                  
+                    <div className="w-4 lg:w-6 h-4 lg:h-6 rounded-full bg-[#e0dfd8]"></div>
                   </div>
                 </div>
-                
+
                 {/* divider end */}
 
                 {/* Content */}
@@ -396,7 +403,7 @@ const NooksPage = () => {
 
           </div>
         </div>
-    
+
       </div>
     </section>
   )

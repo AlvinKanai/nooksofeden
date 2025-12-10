@@ -28,16 +28,40 @@ export async function generateMetadata({ params }: PageProps) {
   const { title, description } = nook;
 
   return {
-    title: `${title} | Nooks of Eden`,
-    description,
+    title: `${title} - Serene Retreat Space at Nooks of Eden Nairobi`,
+    description: `${description} Book this peaceful sanctuary in Kilimani, Nairobi for meditation, therapy, or personal reflection.`,
+    keywords: [
+      `${title.toLowerCase()} nook`,
+      `${title.toLowerCase()} retreat space nairobi`,
+      `${title.toLowerCase()} sanctuary kilimani`,
+      "wellness retreat nairobi",
+      "meditation space kilimani",
+      "therapy room nairobi",
+      "quiet space kenya",
+    ],
     alternates: {
-      canonical: `/our-nooks/${id}`,
+      canonical: `https://nooksofeden.com/our-nooks/${id}`,
     },
     openGraph: {
-      title: `${title} | Nooks of Eden`,
-      description,
-      url: `/our-nooks/${id}`,
+      title: `${title} - Serene Retreat Space at Nooks of Eden`,
+      description: `${description} Book this peaceful sanctuary in Kilimani, Nairobi.`,
+      url: `https://nooksofeden.com/our-nooks/${id}`,
       type: "article",
+      siteName: "Nooks of Eden",
+      images: [
+        {
+          url: "/og-image.jpg",
+          width: 1200,
+          height: 630,
+          alt: `${title} - Nooks of Eden`,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${title} - Serene Retreat Space at Nooks of Eden`,
+      description: `${description} Book your peaceful escape today.`,
+      images: ["/og-image.jpg"],
     },
   };
 }

@@ -137,9 +137,9 @@ const BookingPage = () => {
         <div className="bg-linear-180 from-[#ecebe4e7] to-[#f7f4f200] rounded-4xl p-4 py-10 md:p-7 lg:p-28">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 xl:gap-24">
             <div className="flex flex-col">
-              <h2 className="text-2xl sm:text-3xl mb-3 font-serif">
-                Let's book your Nook
-              </h2>
+              <h1 className="text-2xl sm:text-3xl mb-3 font-serif">
+                Book Your Serene Sanctuary in Nairobi
+              </h1>
               <p className="text-md mb-6 sm:mb-8">
                 Fill out the form and we'll get back to you within 24 hours to
                 discuss your booking or answer your questions

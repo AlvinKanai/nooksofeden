@@ -15,9 +15,13 @@ const montserrat = Montserrat({
 });
 
 export const metadata: Metadata = {
-  title: "Nooks of Eden",
+  metadataBase: new URL("https://nooksofeden.com"),
+  title: {
+    default: "Nooks of Eden - Serene Sanctuary & Wellness Retreat in Nairobi, Kenya",
+    template: "%s | Nooks of Eden"
+  },
   description:
-    "Nooks of Eden are serene sanctuaries for the soul designed to help you step away from life’s demands and embrace solitude and stillness.",
+    "Discover tranquil wellness retreats in Kilimani, Nairobi. Nooks of Eden offers serene sanctuaries for mindfulness, meditation, therapy sessions, co-working, and personal reflection. Book your peaceful escape today.",
   keywords: [
     "serene sanctuaries nairobi",
     "retreat centers in nairobi",
@@ -93,8 +97,59 @@ export const metadata: Metadata = {
     "Disconnect spaces",
     "Retreat space",
     "Retreat center",
-    "Retreat centre",
+    "Retreat centre",
   ],
+  authors: [{ name: "Nooks of Eden" }],
+  creator: "Nooks of Eden",
+  publisher: "Nooks of Eden",
+  formatDetection: {
+    email: false,
+    address: false,
+    telephone: false,
+  },
+  openGraph: {
+    type: "website",
+    locale: "en_KE",
+    url: "https://nooksofeden.com",
+    siteName: "Nooks of Eden",
+    title: "Nooks of Eden - Serene Sanctuary & Wellness Retreat in Nairobi",
+    description:
+      "Discover tranquil wellness retreats in Kilimani, Nairobi. Nooks of Eden offers serene sanctuaries for mindfulness, meditation, therapy sessions, co-working, and personal reflection.",
+    images: [
+      {
+        url: "/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Nooks of Eden - Serene Sanctuary in Nairobi",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Nooks of Eden - Serene Sanctuary & Wellness Retreat in Nairobi",
+    description:
+      "Discover tranquil wellness retreats in Kilimani, Nairobi. Book your peaceful escape today.",
+    images: ["/og-image.jpg"],
+    creator: "@nooksofeden",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
+  verification: {
+    google: "ZAwOVU_L-CNxxQemDuIxXM51024mGK1r50G4bNpusAI",
+  },
+  alternates: {
+    canonical: "https://nooksofeden.com",
+  },
+  category: "Wellness and Retreats",
 };
 
 export default function RootLayout({
@@ -105,6 +160,12 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
+        {/* DNS Prefetch & Preconnect for faster asset loading */}
+        <link rel="dns-prefetch" href="https://res.cloudinary.com" />
+        <link rel="preconnect" href="https://res.cloudinary.com" crossOrigin="anonymous" />
+        <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
+        <link rel="dns-prefetch" href="https://www.google-analytics.com" />
+
         {/* Google Tag Manager */}
         <Script id="google-tag-manager" strategy="afterInteractive">
           {`
@@ -135,6 +196,184 @@ export default function RootLayout({
           }}
         />
         {/* End Google Analytics */}
+
+        {/* Structured Data for Local Business */}
+        <Script
+          id="structured-data"
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "HealthAndBeautyBusiness",
+              "name": "Nooks of Eden",
+              "description": "Serene sanctuaries for mindfulness, meditation, therapy sessions, co-working, and personal reflection in Nairobi, Kenya.",
+              "url": "https://nooksofeden.com",
+              "logo": "https://nooksofeden.com/logo.png",
+              "image": "https://nooksofeden.com/og-image.jpg",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Kilimani",
+                "addressLocality": "Nairobi",
+                "addressRegion": "Nairobi",
+                "postalCode": "00200",
+                "addressCountry": "KE"
+              },
+              "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": "-1.2864",
+                "longitude": "36.7828"
+              },
+              "priceRange": "2,000 KES per hour",
+              "telephone": "+254-740-763453",
+              "openingHoursSpecification": [
+                {
+                  "@type": "OpeningHoursSpecification",
+                  "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+                  "opens": "09:00",
+                  "closes": "18:00"
+                }
+              ],
+              "sameAs": [
+                "https://www.facebook.com/nooksofeden",
+                "https://www.instagram.com/nooksofeden",
+                "https://twitter.com/nooksofeden"
+              ],
+              "aggregateRating": {
+                "@type": "AggregateRating",
+                "ratingValue": "5.0",
+                "reviewCount": "25"
+              }
+            })
+          }}
+        />
+
+        {/* Organization Structured Data */}
+        <Script
+          id="organization-data"
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "Organization",
+              "name": "Nooks of Eden",
+              "url": "https://nooksofeden.com",
+              "logo": "https://nooksofeden.com/logo.png",
+              "description": "Premier wellness retreat center in Nairobi offering serene sanctuaries for meditation, therapy, and personal growth.",
+              "contactPoint": {
+                "@type": "ContactPoint",
+                "contactType": "customer service",
+                "telephone": "+254-740-763453",
+                "email": "hello@nooksofeden.com"
+              }
+            })
+          }}
+        />
+
+        {/* WebSite structured data with SearchAction for sitelinks search box & Gemini consumption */}
+        <Script
+          id="website-data"
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "WebSite",
+              "url": "https://nooksofeden.com",
+              "name": "Nooks of Eden",
+              "inLanguage": "en",
+              "potentialAction": {
+                "@type": "SearchAction",
+                "target": "https://nooksofeden.com/search?q={search_term_string}",
+                "query-input": "required name=search_term_string"
+              }
+            })
+          }}
+        />
+
+        {/* FAQPage schema to enrich snippets and assist AI/LLM consumption */}
+        <Script
+          id="faq-data"
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "FAQPage",
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "What is Nooks of Eden?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Nooks of Eden is a serene wellness retreat in Kilimani, Nairobi offering tranquil spaces for meditation, therapy sessions, quiet co-working, and personal reflection."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Where is Nooks of Eden located?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "We are located in Kilimani, Nairobi, Kenya."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What services can I book?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "You can book serene nooks for meditation, therapy sessions, private meetings, quiet co-working, and personal retreats."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How do I book a nook?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Use the online booking form at https://nooksofeden.com/book to select your date, time, and preferred nook."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What are your hours?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "We are open daily from 9:00 AM to 6:00 PM EAT."
+                  }
+                }
+              ]
+            })
+          }}
+        />
+
+        {/* Breadcrumb List */}
+        <Script
+          id="breadcrumb-data"
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://nooksofeden.com"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Our Nooks",
+                  "item": "https://nooksofeden.com/our-nooks"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Book",
+                  "item": "https://nooksofeden.com/book"
+                }
+              ]
+            })
+          }}
+        />
       </head>
       <body className={`${montserrat.variable} antialiased `}>
         {/* Google Tag Manager (noscript) */}

@@ -1,14 +1,16 @@
 
 'use client'
 
-import React, { useRef, useEffect } from 'react';
+import React, { useRef, useEffect, useState } from 'react';
 
 interface LazyVideoProps extends React.VideoHTMLAttributes<HTMLVideoElement> {
   src: string;
+  poster?: string;
 }
 
-const LazyVideo: React.FC<LazyVideoProps> = ({ src, ...props }) => {
+const LazyVideo: React.FC<LazyVideoProps> = ({ src, poster, ...props }) => {
   const videoRef = useRef<HTMLVideoElement>(null);
+  const [isLoaded, setIsLoaded] = useState(false);
 
   useEffect(() => {
     const videoElement = videoRef.current;
@@ -16,16 +18,20 @@ const LazyVideo: React.FC<LazyVideoProps> = ({ src, ...props }) => {
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
-          if (entry.isIntersecting) {
+          if (entry.isIntersecting && !isLoaded) {
             if (videoElement) {
               videoElement.src = src;
-              videoElement.play();
+              videoElement.load();
+              videoElement.play().catch(() => {
+                // Handle autoplay failure silently
+              });
+              setIsLoaded(true);
               observer.unobserve(videoElement);
             }
           }
         });
       },
-      { threshold: 0.1 }
+      { threshold: 0.1, rootMargin: '50px' }
     );
 
     if (videoElement) {
@@ -37,9 +43,16 @@ const LazyVideo: React.FC<LazyVideoProps> = ({ src, ...props }) => {
         observer.unobserve(videoElement);
       }
     };
-  }, [src]);
+  }, [src, isLoaded]);
 
-  return <video ref={videoRef} {...props} />;
+  return (
+    <video
+      ref={videoRef}
+      poster={poster}
+      preload="metadata"
+      {...props}
+    />
+  );
 };
 
 export default LazyVideo;

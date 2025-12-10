@@ -14,28 +14,28 @@ const people = [
     name: "George Muli",
     designation: "Architect",
     image:
-      "https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761423602/20915504_wru8sd.jpg",
+      "https://res.cloudinary.com/dz7zc7qvb/image/upload/f_auto,q_auto,w_200/v1761423602/20915504_wru8sd.jpg",
   },
   {
     id: 2,
     name: "Alex Wekesa",
     designation: "Social Worker",
     image:
-      "https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761423603/26177_lrlpq7.jpg",
+      "https://res.cloudinary.com/dz7zc7qvb/image/upload/f_auto,q_auto,w_200/v1761423603/26177_lrlpq7.jpg",
   },
   {
     id: 3,
     name: "Ruth Cherono",
     designation: "Human Resources Manager",
     image:
-      "https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761423601/2148440619_ygx4tr.jpg",
+      "https://res.cloudinary.com/dz7zc7qvb/image/upload/f_auto,q_auto,w_200/v1761423601/2148440619_ygx4tr.jpg",
   },
   {
     id: 4,
     name: "Esther Anyango",
     designation: "Therapist",
     image:
-      "https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761423604/87700_msxwet.jpg",
+      "https://res.cloudinary.com/dz7zc7qvb/image/upload/f_auto,q_auto,w_200/v1761423604/87700_msxwet.jpg",
   },
 ];
 
@@ -51,13 +51,13 @@ const Hero = () => {
             </div>
             <span className="uppercase tracking-wider font-semibold">Nooks of Eden</span>
           </div>
-          <div className='text-3xl lg:text-6xl flex items-center gap-2 font-serif'>
-            Where serenity meets inner peace
-          </div>
+          <h1 className='text-3xl lg:text-6xl flex items-center gap-2 font-serif'>
+            Where Serenity Meets Inner Peace - Wellness Retreat in Nairobi
+          </h1>
           {/* description */}
           <div className="text-sm lg:text-lg text-justify text-gray-700">
             Nooks of Eden are serene sanctuaries in Kilimani, Nairobi, designed to help you pause and reconnect with yourself. Each thoughtfully curated nook offers a peaceful space for reflection, creativity, meditation, or quiet rest, a perfect balance of calm and ambience that invites mindfulness and stillness amid life’s demands.
-            
+
           </div>
           {/* buttons */}
           <div className='flex gap-4'>
@@ -92,8 +92,8 @@ const Hero = () => {
         <div className="w-full lg:w-1/2 gap-4 flex flex-col items-start">
           {/* videos */}
           <div className='flex gap-4 w-1/2 lg:w-full'>
-            <LazyVideo src="https://res.cloudinary.com/dz7zc7qvb/video/upload/v1761804105/General_-_Made_with_Clipchamp_1_lyxpl5.mp4" className="rounded-2xl lg:w-1/2" width={200} height={400} autoPlay muted loop playsInline />
-            <LazyVideo src="https://res.cloudinary.com/dz7zc7qvb/video/upload/v1761803984/Imani_-_Made_with_Clipchamp_igxwpk.mp4" className="rounded-2xl lg:w-1/2" width={200} height={400} autoPlay muted loop playsInline />
+            <LazyVideo src="https://res.cloudinary.com/dz7zc7qvb/video/upload/q_auto:low,f_auto/v1761804105/General_-_Made_with_Clipchamp_1_lyxpl5.mp4" className="rounded-2xl lg:w-1/2" width={200} height={400} autoPlay muted loop playsInline />
+            <LazyVideo src="https://res.cloudinary.com/dz7zc7qvb/video/upload/q_auto:low,f_auto/v1761803984/Imani_-_Made_with_Clipchamp_igxwpk.mp4" className="rounded-2xl lg:w-1/2" width={200} height={400} autoPlay muted loop playsInline />
           </div>
           {/* clients section */}
           <div className="flex items-center gap-8 mt-6 text-gray-500 w-full">
