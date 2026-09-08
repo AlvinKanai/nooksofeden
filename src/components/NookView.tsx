@@ -3,6 +3,7 @@
 
 import Link from "next/link";
 import { CgEditBlackPoint } from "react-icons/cg";
+import SetmoreButton from './SetmoreButton';
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { FaStar } from "react-icons/fa";
 import type { Nook } from "@/lib/nooks";
@@ -150,20 +151,19 @@ export default function NookView({ nook }: { nook: Nook }) {
 
                 <div className="text-sm lg:text-lg">
                   To experience the ambiance of the {title.split(" ")[0]} nook,
-                  simply{" "}
-                  <Link href="/book" className="text-green-900 underline">
-                    book your session
-                  </Link>{" "}
-                  through our website.
+                  simply book your session through our website.
                 </div>
 
                 <div className="flex gap-4 my-4">
-                  <Link
+                  {/* <Link
                     href="/book"
                     className="text-white text-sm lg:text-lg px-6 py-3 rounded-full flex gap-2 items-center p-4 bg-green-900 border-white border-2 shadow-md hover:gap-3 transition-all"
                   >
                     Book now
-                  </Link>
+                  </Link> */}
+                  <SetmoreButton className="text-white text-sm lg:text-lg px-6 py-3 rounded-full flex gap-2 items-center p-4 bg-green-900 border-white border-2 shadow-md hover:gap-3 transition-all">
+                    Book now
+                  </SetmoreButton>
                   <Link
                     href="/our-nooks"
                     className="text-green-900 shadow-md border-2 border-white text-sm lg:text-lg px-6 py-3 rounded-full flex gap-2 items-center bg-[#f6f4ed] hover:gap-3 transition-all"

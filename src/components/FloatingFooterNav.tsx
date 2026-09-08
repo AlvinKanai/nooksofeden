@@ -1,7 +1,8 @@
 "use client";
-import { ArrowRight, Menu, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { useFloatingById } from "@/hooks/useFooterFloating";
 import { useState, useEffect } from "react";
+import SetmoreButton from "./SetmoreButton";
 
 const items = [
   { label: "Home", href: "/" },
@@ -51,7 +52,7 @@ export default function FloatingFooterNav() {
               maxHeight: isMenuOpen ? 320 : 0,
             }}
             aria-hidden={!isMenuOpen}
-            onClick={(e) => e.stopPropagation()} 
+            onClick={(e) => e.stopPropagation()}
           >
             <div className="px-4 py-3 flex flex-wrap gap-3 items-center justify-center">
               {items.map((item) => (
@@ -65,13 +66,17 @@ export default function FloatingFooterNav() {
                 </a>
               ))}
 
-              <a
+              {/* <a
                 href="/book"
                 onClick={handleItemClick}
                 className="ml-1 inline-flex items-center gap-2 bg-[#123C2E] text-white text-sm font-medium hover:brightness-110 transition px-4 py-2 rounded-full"
               >
                 Get Started <ArrowRight size={16} aria-hidden />
-              </a>
+              </a> */}
+              <SetmoreButton
+                onClick={handleItemClick}
+                className="ml-1 inline-flex items-center gap-2 bg-[#123C2E] text-white text-sm font-medium hover:brightness-110 transition px-4 py-2 rounded-full"
+              />
             </div>
           </nav>
 
@@ -121,12 +126,13 @@ export default function FloatingFooterNav() {
           </a>
         ))}
 
-        <a
+        {/* <a
           href="/book"
           className="ml-2 inline-flex items-center gap-2 rounded-full bg-[#123C2E] text-white text-sm font-medium px-6 py-3 hover:brightness-110 transition-all duration-200 shadow-sm focus:outline-none focus:ring-2 focus:ring-[#123C2E] focus:ring-offset-2 focus:ring-offset-white"
         >
           Get Started <ArrowRight size={16} />
-        </a>
+        </a> */}
+        <SetmoreButton className="ml-2 inline-flex items-center gap-2 rounded-full bg-[#123C2E] text-white text-sm font-medium px-6 py-3 hover:brightness-110 transition-all duration-200 shadow-sm focus:outline-none focus:ring-2 focus:ring-[#123C2E] focus:ring-offset-2 focus:ring-offset-white" />
       </nav>
     </div>
   );

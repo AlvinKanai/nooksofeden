@@ -5,6 +5,7 @@ import { IoGameController } from "react-icons/io5";
 import { RxArrowRight } from "react-icons/rx";
 import TagsCarousel from "./TagsCarousel";
 import Link from "next/link"
+import SetmoreButton from './SetmoreButton';
 
 
 const Services = () => {
@@ -17,7 +18,7 @@ const Services = () => {
         </div>
         {/* description */}
         <div className="text-center text-sm lg:text-lg lg:w-2/3">
-          We provide versatile, calming spaces designed to nurture wellbeing, foster connection, and encourage mindful living. Each nook is thoughtfully curated to adapt to your needs while maintaining an atmosphere of serenity, peace and ambience.      
+          We provide versatile, calming spaces designed to nurture wellbeing, foster connection, and encourage mindful living. Each nook is thoughtfully curated to adapt to your needs while maintaining an atmosphere of serenity, peace and ambience.
         </div>
         {/* cards */}
         <div>
@@ -35,12 +36,12 @@ const Services = () => {
               </div>
               <div className="w-full flex flex-col md:flex-row my-5 gap-4">
                 <div className="">
-                  <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428815/DSC06683_vfjnim.jpg" className='w-full object-cover rounded-xl h-48 lg:h-64' alt='Nook Image' width={300}height={200} loading="lazy" />
-                                    
+                  <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428815/DSC06683_vfjnim.jpg" className='w-full object-cover rounded-xl h-48 lg:h-64' alt='Nook Image' width={300} height={200} loading="lazy" />
+
                 </div>
                 <div className="">
                   <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428941/DSC06711_gkp5ot.jpg" className='w-full object-cover rounded-xl h-48 lg:h-64' alt='Nook Image' width={300} height={200} loading="lazy" />
-                </div>                
+                </div>
               </div>
             </div>
             {/* card 2 */}
@@ -56,12 +57,12 @@ const Services = () => {
               </div>
               <div className="w-full flex flex-col md:flex-row my-5 gap-4">
                 <div className="">
-                  <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428922/DSC06745_heylbh.jpg" className='w-full object-cover rounded-xl h-48 lg:h-64' alt='Nook Image' width={300}height={200} loading="lazy" />
-                                    
+                  <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428922/DSC06745_heylbh.jpg" className='w-full object-cover rounded-xl h-48 lg:h-64' alt='Nook Image' width={300} height={200} loading="lazy" />
+
                 </div>
                 <div className="">
                   <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428902/DSC06604_c49am9.jpg" className='w-full object-cover rounded-xl h-48 lg:h-64' alt='Nook Image' width={300} height={200} loading="lazy" />
-                </div>                
+                </div>
               </div>
             </div>
             {/* card 3 */}
@@ -70,19 +71,19 @@ const Services = () => {
                 <IoGameController />
               </div>
               <div className="text-md lg:text-xl font-semibold">
-                Game Dates & Connection Spaces 
+                Game Dates & Connection Spaces
               </div>
               <div className="lg:text-lg text-sm">
                 Inviting atmospheres designed for board game nights, social gatherings, or casual meetups with friends.
               </div>
               <div className="w-full flex flex-col md:flex-row my-5 gap-4">
                 <div className="">
-                  <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428953/DSC02437_nt69pb.jpg" className='w-full object-cover rounded-xl h-48 lg:h-64' alt='Nook Image' width={300}height={200} loading="lazy" />
-                                    
+                  <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428953/DSC02437_nt69pb.jpg" className='w-full object-cover rounded-xl h-48 lg:h-64' alt='Nook Image' width={300} height={200} loading="lazy" />
+
                 </div>
                 <div className="">
                   <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761750492/DSC06777_ojeyq2.jpg" className='w-full object-cover rounded-xl h-48 lg:h-64' alt='Nook Image' width={300} height={200} loading="lazy" />
-                </div>                
+                </div>
               </div>
             </div>
             {/* card 4 */}
@@ -91,19 +92,19 @@ const Services = () => {
                 <FaBrain />
               </div>
               <div className="text-md lg:text-xl font-semibold">
-                Coaching & Therapy Sessions 
+                Coaching & Therapy Sessions
               </div>
               <div className="lg:text-lg text-sm">
                 Safe, serene spaces designed to facilitate personal growth, healing, and transformative conversations.
               </div>
               <div className="w-full flex flex-col md:flex-row my-5 gap-4">
                 <div className="">
-                  <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428953/DSC02401_pqbsr8.jpg" className='w-full object-cover rounded-xl h-48 lg:h-64' alt='Nook Image' width={300}height={200} loading="lazy" />
-                                    
+                  <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428953/DSC02401_pqbsr8.jpg" className='w-full object-cover rounded-xl h-48 lg:h-64' alt='Nook Image' width={300} height={200} loading="lazy" />
+
                 </div>
                 <div className="">
                   <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428958/DSC02306_dks6lt.jpg" className='w-full object-cover rounded-xl h-48 lg:h-64' alt='Nook Image' width={300} height={200} loading="lazy" />
-                </div>                
+                </div>
               </div>
             </div>
             {/* card 5 */}
@@ -115,16 +116,16 @@ const Services = () => {
                 Resting Nooks for Caregivers & Nursing Mothers
               </div>
               <div className="lg:text-lg text-sm">
-                Quiet, comfortable areas designed to support caregivers and nursing mothers in need of a peaceful retreat.              
+                Quiet, comfortable areas designed to support caregivers and nursing mothers in need of a peaceful retreat.
               </div>
               <div className="w-full flex flex-col md:flex-row my-5 gap-4">
                 <div className="">
-                  <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428896/DSC06651_xnfzso.jpg" className='w-full object-cover rounded-xl h-48 lg:h-64' alt='Nook Image' width={300}height={200} loading="lazy" />
-                                    
+                  <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761428896/DSC06651_xnfzso.jpg" className='w-full object-cover rounded-xl h-48 lg:h-64' alt='Nook Image' width={300} height={200} loading="lazy" />
+
                 </div>
                 <div className="">
                   <Image src="https://res.cloudinary.com/dz7zc7qvb/image/upload/v1761750410/DSC06673_kpvgyu.jpg" className='w-full object-cover rounded-xl h-48 lg:h-64' alt='Nook Image' width={300} height={200} loading="lazy" />
-                </div>                
+                </div>
               </div>
             </div>
           </div>
@@ -136,10 +137,13 @@ const Services = () => {
           <div className="flex flex-col items-center gap-4">
             <span className="text-3xl lg:text-4xl flex items-center gap-2 text-center font-serif">Reach out for custom enquiries</span>
             <div className='flex gap-4'>
-              <Link href="/book" className='text-white border-white border-2 shadow-md text-sm lg:text-lg px-6 py-3 rounded-full flex gap-2 items-center p-4 bg-green-900 hover:gap-3 transition-all duration-300 ease-in-out'>
+              {/* <Link href="/book" className='text-white border-white border-2 shadow-md text-sm lg:text-lg px-6 py-3 rounded-full flex gap-2 items-center p-4 bg-green-900 hover:gap-3 transition-all duration-300 ease-in-out'>
                 Book now
                 <RxArrowRight />
-              </Link>
+              </Link> */}
+              <SetmoreButton className='text-white border-white border-2 shadow-md text-sm lg:text-lg px-6 py-3 rounded-full flex gap-2 items-center p-4 bg-green-900 hover:gap-3 transition-all duration-300 ease-in-out'>
+                Book now
+              </SetmoreButton>
               <Link href="#nooks" className='text-green-900 border-white border-2 shadow-md text-sm lg:text-lg px-6 py-3 rounded-full flex gap-2 items-center bg-[#ecebe4] hover:gap-3 transition-all duration-300 ease-in-out'>
                 Our Nooks
                 <RxArrowRight />

@@ -4,6 +4,7 @@ import Link from "next/link";
 import Script from "next/script";
 import { PiArrowUpRightBold } from "react-icons/pi";
 import { RxArrowRight } from "react-icons/rx";
+import SetmoreButton from './SetmoreButton';
 import LazyVideo from "./LazyVideo";
 
 const Nooks = () => {
@@ -300,10 +301,13 @@ const Nooks = () => {
           </div>
         </div>
         <div className='flex gap-4'>
-          <Link href="/book" className='text-white text-sm lg:text-lg px-6 py-3 rounded-full flex gap-2 items-center p-4 bg-green-900 border-white border-2 shadow-md hover:gap-3 transition-all duration-300 ease-in-out'>
+          {/* <Link href="/book" className='text-white text-sm lg:text-lg px-6 py-3 rounded-full flex gap-2 items-center p-4 bg-green-900 border-white border-2 shadow-md hover:gap-3 transition-all duration-300 ease-in-out'>
             Book now
             <RxArrowRight />
-          </Link>
+          </Link> */}
+          <SetmoreButton className='text-white text-sm lg:text-lg px-6 py-3 rounded-full flex gap-2 items-center p-4 bg-green-900 border-white border-2 shadow-md hover:gap-3 transition-all duration-300 ease-in-out'>
+            Book now
+          </SetmoreButton>
           <Link href="/our-nooks" className='text-green-900 shadow-md border-2 border-white text-sm lg:text-lg px-6 py-3 rounded-full flex gap-2 items-center bg-[#f6f4ed] hover:gap-3 transition-all duration-300 ease-in-out'>
             See more nooks
             <RxArrowRight />

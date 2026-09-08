@@ -1,6 +1,6 @@
 "use client";
 import React, { useEffect, useRef, useState } from "react";
-import { ArrowRight } from "lucide-react";
+import SetmoreButton from "./SetmoreButton";
 
 const footerItems = [
   { label: "Home", href: "/" },
@@ -11,6 +11,11 @@ const footerItems = [
 export default function Footer() {
   const revealRef = useRef<HTMLDivElement | null>(null);
   const [revealed, setRevealed] = useState(false);
+  const [currentYear, setCurrentYear] = useState<number | null>(null);
+
+  useEffect(() => {
+    setCurrentYear(new Date().getFullYear());
+  }, []);
 
   useEffect(() => {
     if (!revealRef.current) return;
@@ -33,7 +38,7 @@ export default function Footer() {
           revealed ? "opacity-100 translate-y-0" : "",
         ].join(" ")}
       >
-          <div className="flex-1 h-px bg-neutral-200 mb-8" />
+        <div className="flex-1 h-px bg-neutral-200 mb-8" />
 
         <div className="flex sm:flex-row gap-3 items-center">
           <span className="text-sm sm:text-base text-neutral-600">
@@ -85,7 +90,7 @@ export default function Footer() {
             ))}
 
             {/* CTA */}
-            <a
+            {/* <a
               href="/book"
               className={[
                 "ml-2 inline-flex items-center gap-2 rounded-full text-sm sm:text-base font-medium px-5 py-2",
@@ -100,14 +105,27 @@ export default function Footer() {
               }}
             >
               Get Started <ArrowRight size={16} aria-hidden />
-            </a>
+            </a> */}
+            <SetmoreButton
+              className={[
+                "ml-2 inline-flex items-center gap-2 rounded-full text-sm sm:text-base font-medium px-5 py-2",
+                "bg-[#123C2E] text-white hover:brightness-105 transition duration-200",
+                revealed ? `opacity-100 translate-y-0` : `opacity-0 translate-y-2`,
+              ].join(" ")}
+              style={{
+                transitionProperty: "opacity, transform",
+                transitionDuration: "420ms",
+                transitionTimingFunction: "ease-out",
+                transitionDelay: `${footerItems.length * 40}ms`,
+              }}
+            />
 
             <span className="hidden md:inline-block w-20 h-[2px] bg-neutral-200" />
           </nav>
         </div>
 
         <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-6 text-sm text-neutral-600">
-          <span>©{new Date().getFullYear()} Nooks of Eden</span>
+          <span>©{currentYear ?? ""} Nooks of Eden</span>
           <span className="hidden sm:inline-block w-24 h-px bg-neutral-300" />
           <span>All Rights Reserved</span>
         </div>

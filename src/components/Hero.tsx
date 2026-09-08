@@ -5,6 +5,7 @@ import Link from 'next/link'
 import { FaStar } from 'react-icons/fa'
 import { AnimatedTooltip } from "./ui/animated-tooltip";
 import LazyVideo from './LazyVideo';
+import SetmoreButton from './SetmoreButton';
 import { PiSealCheckDuotone } from "react-icons/pi";
 import { RxArrowRight } from "react-icons/rx";
 
@@ -61,10 +62,13 @@ const Hero = () => {
           </div>
           {/* buttons */}
           <div className='flex gap-4'>
-            <Link href="/book" className='text-white text-sm lg:text-lg px-6 py-3 rounded-full flex gap-2 items-center p-4 bg-green-900 border-white border-2 shadow-md hover:gap-3 transition-all duration-300 ease-in-out'>
+            {/* <Link href="/book" className='text-white text-sm lg:text-lg px-6 py-3 rounded-full flex gap-2 items-center p-4 bg-green-900 border-white border-2 shadow-md hover:gap-3 transition-all duration-300 ease-in-out'>
               Get started
               <RxArrowRight />
-            </Link>
+            </Link> */}
+            <SetmoreButton className="text-white text-sm lg:text-lg px-6 py-3 rounded-full flex gap-2 items-center p-4 bg-green-900 border-white border-2 shadow-md hover:gap-3 transition-all duration-300 ease-in-out">
+              Get started
+            </SetmoreButton>
             <Link href="/#services" className='text-green-900 shadow-md border-2 border-white text-sm lg:text-lg px-6 py-3 rounded-full flex gap-2 items-center bg-[#f6f4ed] hover:gap-3 transition-all duration-300 ease-in-out'>
               Our Services
               <RxArrowRight />
